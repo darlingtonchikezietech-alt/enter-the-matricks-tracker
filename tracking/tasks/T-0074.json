@@ -1,0 +1,21 @@
+{
+  "id": "T-0074",
+  "title": "Bring the Gatebreaker out at the end of Level 1's stand-in waves",
+  "milestone": "M2",
+  "area": "encounters",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/Core/**"
+  ],
+  "acceptance": [
+    "Clearing Level 1's waves brings the boss to the blast door",
+    "Failing retries the boss, not the waves",
+    "Its death completes the level"
+  ],
+  "description": "Owner request in the headset, 2026-12-26: 'for end of level one, should bring him out so that I can test him out'. Uses the existing prototype boss (T-0021) and the stand-in waves; the full schedule is still T-0026.",
+  "assignee": null,
+  "history": []
+}
