@@ -1,0 +1,19 @@
+{
+  "id": "T-0070",
+  "title": "HUD: remove the stray word Text from the rig frame",
+  "milestone": "M2",
+  "area": "ui",
+  "repo": "game",
+  "status": "todo",
+  "priority": 2,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/UI/HUDPresenterComponent.cpp"
+  ],
+  "acceptance": [
+    "The frame shows no placeholder text before an objective line is set"
+  ],
+  "description": "Seen in a headset screenshot, 2026-12-26.",
+  "assignee": null,
+  "history": []
+}
