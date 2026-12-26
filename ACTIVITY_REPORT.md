@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 21:59Z** · `claude-code-dartonx-pc` · T-0076 · _claim_
+  Claimed T-0076: Full missile reload in 5 seconds
 - **2026-12-26 21:58Z** · `claude-code-dartonx-pc` · T-0075 · _complete_ · commits: 6936be4
   Pause panel: a thumbstick click asks 'go to main menu?', a second click leaves; any other choice goes back. The world stays paused until the title loads and an abandoned level records no result.
   Verified: 107/107 automation tests on the combined local tree, including new Interruptions.PauseToMainMenu
@@ -112,9 +114,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: None
 - **2026-12-26 15:53Z** · `claude-code-dartonx-pc` · T-0059 · _claim_
   Claimed T-0059: Pause screen: panel with Resume, Recenter and Forward re-anchor, reason and resume countdown
-- **2026-12-26 15:48Z** · `claude-code-dartonx-pc` · T-0047 · _complete_ · commits: e95b786
-  Quest 3 device check: Meta_Quest_3 profile selected, 72 Hz held, Touch Plus controls all respond (owner retest). Recenter via system recenter only; in-game Recenter/Forward need a pause screen.
-  Verified: VrApi logcat FPS samples, device ETM.log, owner control retest on Quest 3 2026-12-26
-  Remaining: Pause screen with Recenter/Forward buttons; Quest 2 install under T-0057
 
-_107 older entries in `tracking/reports/`._
+_108 older entries in `tracking/reports/`._
