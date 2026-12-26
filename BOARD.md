@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T18:22:48Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T18:22:52Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 37/70 done (53%) · todo: 26 · in_progress: 1 · review: 5 · blocked: 1 · done: 37
+**Progress:** 37/70 done (53%) · todo: 25 · in_progress: 2 · review: 5 · blocked: 1 · done: 37
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -18,12 +18,14 @@ _Generated 2026-12-26T18:22:48Z by `tools/agent.py render`. Do not edit by hand.
 | Task | Agent | Since | Last heartbeat | Stale? |
 |---|---|---|---|---|
 | T-0066 Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | claude-code-dartonx-pc | 2026-12-26T17:30:07Z | 2026-12-26T17:30:07Z |  |
+| T-0070 HUD: remove the stray word Text from the rig frame | claude-code-dartonx-pc | 2026-12-26T18:22:52Z | 2026-12-26T18:22:52Z |  |
 
-## In Progress (1)
+## In Progress (2)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
+| T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
 
 ## Review (5)
 
@@ -41,7 +43,7 @@ _Generated 2026-12-26T18:22:48Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (26)
+## Todo (25)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -56,7 +58,6 @@ _Generated 2026-12-26T18:22:48Z by `tools/agent.py render`. Do not edit by hand.
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
 | T-0067 | 1 | M2 | gameplay | game | Missiles lock and home on the boss's open target instead of its immune hull | T-0064 |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
-| T-0070 🟢 ready | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - |  |
 | T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |

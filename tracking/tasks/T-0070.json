@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "ui",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -14,6 +14,12 @@
     "The frame shows no placeholder text before an objective line is set"
   ],
   "description": "Seen in a headset screenshot, 2026-12-26.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T18:22:52Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
