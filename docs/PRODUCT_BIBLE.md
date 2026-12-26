@@ -273,7 +273,7 @@ Presentation follows the cannon's rules: launch flash and pod recoil, strong hap
 
 Reload for the cannons needs no new control: there is no magazine. Gripping vents at any time and passive cooling starts on its own (P-01), so the player never has to "finish the bullets" first.
 
-**Balance check before tuning is final:** `tools/balance_sim.py` must confirm that with missiles each boss core still takes 2–3 exposures at 70% accuracy (P-34), and missile damage or reload is adjusted if not.
+**Balance check (T-0060, `tools/balance_sim.py`):** with full pods at every opening, each boss core still takes 2 exposures at 70% accuracy, so the 2–3 target holds (without missiles: Gatebreaker 3, or 2 if interrupted; Conductor 3). **Open point for the owner:** homing missiles rarely miss. If all four hit during an *interrupted* Gatebreaker opening (6 s) with the cannons at 70%, the core falls in **one** exposure. A direct hit of 250 instead of 300 restores 2 exposures and needs no more missiles per common enemy. The table stays at 300 until the owner decides after the missile playtest (T-0065).
 
 ### Split aim and concentrated fire
 

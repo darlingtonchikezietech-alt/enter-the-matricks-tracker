@@ -46,7 +46,8 @@ Severity: **Blocker** = the plan contradicts itself or can't ship as written · 
 
 - *(Superseded by P-34.)* A cold cannon overheats after **9.9 s / 100 shots**. Overheat recovery takes **4.0 s** (passive only).
 - Sustained output per cannon (P-34): trigger held **169 dps**, burst + vent **204 dps**. Both cannons ≈ **408 dps** against a 500 dps theoretical peak. Encounter designers should plan around about 180, not 320.
-- Gatebreaker core: **~2.2 exposures** at 70% accuracy. Conductor core: **~2.7** at 70% and **~3.8** at 50% (so the P-06 fallback is needed).
+- Cannons only: Gatebreaker core **~2.3 exposures** at 70% accuracy. Conductor core **~2.3** at 70% and **~3.2** at 50% (so the P-06 fallback is needed).
+- With missiles (P-35, T-0060): 2 whole exposures for each core at 70% accuracy. If every homing missile hits, an interrupted Gatebreaker opening can kill the core in one; 250 direct damage would prevent that. Owner decision pending after T-0065.
 
 ## Open questions for the owner (not decided by this review)
 
