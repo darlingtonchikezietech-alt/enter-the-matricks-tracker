@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 16:26Z** · `claude-code-dartonx-pc` · T-0061 · _complete_ · commits: 837f62d
+  UMissileLockComponent per cannon (rig LeftMissileLock/RightMissileLock): 4 degree aim cone, 60 m, line of sight blocked by world only; lock after 0.5 s, holds through <0.3 s wobble, breaks after 0.3 s off target, clears when the target dies. GetLockedTarget, GetLockProgress (reticle), OnLockChanged.
+  Verified: 93/93 automation tests incl. new ETM.Weapons.MissileLock.Rules and .Component (cone, range, wall, kill)
+  Remaining: Nothing visible in the headset until the missile (T-0062) and the reticle (T-0063)
 - **2026-12-26 16:22Z** · `claude-code-dartonx-pc` · T-0061 · _claim_
   Claimed T-0061: Missile lock-on: hold a cannon's aim on an enemy 0.5 s to lock, break after 0.3 s off target
 - **2026-12-26 16:21Z** · `owner` · T-0027 · _review_
@@ -105,7 +109,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner retest on the headset
 - **2026-11-18 01:17Z** · `claude-code-dartonx-pc` · T-0055 · _claim_
   Owner's headset feedback
-- **2026-11-18 00:41Z** · `claude-code-dartonx-pc` · T-0053 · _note_
-  T-0053 branch now also carries T-0054's Android build fixes for the sandbox; review them together.
 
-_76 older entries in `tracking/reports/`._
+_77 older entries in `tracking/reports/`._

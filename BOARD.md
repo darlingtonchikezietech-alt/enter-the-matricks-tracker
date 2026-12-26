@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T16:22:10Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T16:26:19Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 35/65 done (54%) · todo: 28 · in_progress: 1 · review: 0 · blocked: 1 · done: 35
+**Progress:** 35/65 done (54%) · todo: 28 · in_progress: 0 · review: 1 · blocked: 1 · done: 35
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,11 +15,9 @@ _Generated 2026-12-26T16:22:10Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0061 Missile lock-on: hold a cannon's aim on an enemy 0.5 s to lock, break after 0.3 s off target | claude-code-dartonx-pc | 2026-12-26T16:22:10Z | 2026-12-26T16:22:10Z |  |
+_None. Every task is free._
 
-## In Progress (1)
+## Review (1)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -49,7 +47,7 @@ _Generated 2026-12-26T16:22:10Z by `tools/agent.py render`. Do not edit by hand.
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
 | T-0064 | 2 | M2 | vfx | game | Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | T-0062 |  |
-| T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
+| T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 |  |

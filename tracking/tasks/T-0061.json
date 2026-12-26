@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "weapons",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -23,6 +23,19 @@
       "time": "2026-12-26T16:22:10Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T16:26:19Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "UMissileLockComponent per cannon (rig LeftMissileLock/RightMissileLock): 4 degree aim cone, 60 m, line of sight blocked by world only; lock after 0.5 s, holds through <0.3 s wobble, breaks after 0.3 s off target, clears when the target dies. GetLockedTarget, GetLockProgress (reticle), OnLockChanged.",
+    "commits": "837f62d",
+    "verification": "93/93 automation tests incl. new ETM.Weapons.MissileLock.Rules and .Component (cone, range, wall, kill)",
+    "remaining": "Nothing visible in the headset until the missile (T-0062) and the reticle (T-0063)",
+    "next": "",
+    "completed_at": "2026-12-26T16:26:19Z"
+  }
 }
