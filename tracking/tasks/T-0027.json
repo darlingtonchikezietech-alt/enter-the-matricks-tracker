@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "level",
   "repo": "game",
-  "status": "review",
+  "status": "done",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -30,6 +30,12 @@
       "time": "2026-12-26T16:21:27Z",
       "agent": "claude-code-dartonx-pc",
       "event": "completed"
+    },
+    {
+      "time": "2026-12-26T16:21:30Z",
+      "agent": "owner",
+      "event": "approved",
+      "note": "Owner in chat on 2026-12-26 after playing it on Quest 3: 'the stage looks nice, so we can move to the next level'. Recorded on the owner's behalf by claude-code-dartonx-pc."
     }
   ],
   "result": {

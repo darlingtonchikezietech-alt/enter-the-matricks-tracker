@@ -1,27 +1,21 @@
 # Task Board
 
-_Generated 2026-12-26T16:21:27Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T16:21:30Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 34/65 done (52%) · todo: 29 · in_progress: 0 · review: 1 · blocked: 1 · done: 34
+**Progress:** 35/65 done (54%) · todo: 29 · in_progress: 0 · review: 0 · blocked: 1 · done: 35
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
 | M2 | 11 | 21 | `█████░░░░░` |
-| M3 | 2 | 8 | `██░░░░░░░░` |
+| M3 | 3 | 8 | `████░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
 
 ## Active claims
 
 _None. Every task is free._
-
-## Review (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0027 | 1 | M3 | level | game | Level 2 arena greybox | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
 
@@ -63,7 +57,7 @@ _None. Every task is free._
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (34)
+## Done (35)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -99,6 +93,7 @@ _None. Every task is free._
 | T-0023 | 2 | M2 | save | game | Save system: settings, checkpoints incl. boss presets (P-04), results | T-0018, T-0017 | claude-code-dartonx-pc |
 | T-0050 | 2 | M2 | ui | game | Wire the HUD presenter into the rig pawn (for T-0019) | - | claude-code-dartonx-pc |
 | T-0051 | 2 | M2 | objective | game | Mission state: resume from a saved checkpoint after an app restart (for T-0023) | - | claude-code-dartonx-pc |
+| T-0027 | 1 | M3 | level | game | Level 2 arena greybox | - | claude-code-dartonx-pc |
 | T-0030 | 1 | M3 | platform | game | Pause, tracking loss, headset removal, resume countdown | T-0023 | claude-code-dartonx-pc |
 | T-0031 | 2 | M3 | flow | game | Campaign flow: menus, relocation fade, results, ending | T-0019 | claude-code-dartonx-pc |
 

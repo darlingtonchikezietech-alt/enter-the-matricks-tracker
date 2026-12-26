@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 16:21Z** · `owner` · T-0027 · _review_
+  Approved. Owner in chat on 2026-12-26 after playing it on Quest 3: 'the stage looks nice, so we can move to the next level'. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 16:21Z** · `claude-code-dartonx-pc` · T-0027 · _complete_ · commits: 21d90de
   Level 2 greybox L2_Junction from Tools/LevelGen/make_l2_greybox.py: railway service trench left with the evacuation train beyond a safety barrier, relay shaft with the Conductor silhouette centre, power junction in the lower foreground (P-22), damaged transformer balcony and drone gantry right. Campaign plays it as Level 2 with stand-in waves; cooked.
   Verified: 91/91 automation tests incl. new ETM.Level2.GreyboxLayout (train beyond and above barrier, every carriage visible, Conductor in view); APK installed on Quest 3; owner played stage 2 on 2026-12-26
@@ -108,7 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Verified: Android arm64 Development C++ compiles (the build reaches Gradle, which then fails on Java 25: a toolchain issue, not code). Editor build clean; all 78 ETM tests pass.
   Remaining: Packaging needs JDK 21 (T-0006). Merge with T-0053 (same branch).
   Next: Review with T-0053.
-- **2026-11-18 00:41Z** · `claude-code-dartonx-pc` · T-0054 · _claim_
-  Re-claimed: previous completion recorded before the commit existed
 
-_74 older entries in `tracking/reports/`._
+_75 older entries in `tracking/reports/`._
