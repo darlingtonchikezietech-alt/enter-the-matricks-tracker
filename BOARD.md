@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-11-18T22:34:29Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T15:48:04Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 32/58 done (55%) · todo: 24 · in_progress: 1 · review: 0 · blocked: 1 · done: 32
+**Progress:** 32/58 done (55%) · todo: 24 · in_progress: 0 · review: 1 · blocked: 1 · done: 32
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,11 +15,9 @@ _Generated 2026-11-18T22:34:29Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0047 Verify on a physical Quest 3 or 3S: install, tracking, Touch Plus input, 72 Hz, short combat test (P-31) | claude-code-dartonx-pc | 2026-11-18T22:34:29Z | 2026-11-18T22:34:29Z |  |
+_None. Every task is free._
 
-## In Progress (1)
+## Review (1)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|

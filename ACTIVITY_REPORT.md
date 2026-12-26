@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 15:48Z** · `claude-code-dartonx-pc` · T-0047 · _complete_ · commits: e95b786
+  Quest 3 device check: Meta_Quest_3 profile selected, 72 Hz held, Touch Plus controls all respond (owner retest). Recenter via system recenter only; in-game Recenter/Forward need a pause screen.
+  Verified: VrApi logcat FPS samples, device ETM.log, owner control retest on Quest 3 2026-12-26
+  Remaining: Pause screen with Recenter/Forward buttons; Quest 2 install under T-0057
 - **2026-11-18 22:34Z** · `claude-code-dartonx-pc` · T-0047 · _claim_
   Claimed T-0047: Verify on a physical Quest 3 or 3S: install, tracking, Touch Plus input, 72 Hz, short combat test (P-31)
 - **2026-11-18 22:19Z** · `owner` · T-0058 · _review_
@@ -108,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Claimed T-0053: Sandbox game mode: rig pawn, floor and distance markers, practice encounter (first playable for VR Preview and the first APK)
 - **2026-11-17 14:30Z** · `owner` · T-0010 · _review_
   Approved. Approved by the owner in chat on 2026-11-17 (approve T-0010). Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-11-17 14:16Z** · `owner` · T-0030 · _review_
-  Approved. Approved by the owner in chat on 2026-11-17 (Approve both). Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_67 older entries in `tracking/reports/`._
+_68 older entries in `tracking/reports/`._
