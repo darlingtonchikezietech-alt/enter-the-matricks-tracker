@@ -4,7 +4,7 @@
   "milestone": "M1",
   "area": "platform",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0030"
@@ -21,6 +21,12 @@
     "Automation tests cover the pause-menu input and the panel lifecycle"
   ],
   "description": "Owner headset test 2026-12-26: menu button only froze the game. Closes the partial Recenter/Forward check in T-0047.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T15:53:27Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

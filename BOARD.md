@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T15:53:19Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T15:53:27Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 32/59 done (54%) · todo: 25 · in_progress: 0 · review: 1 · blocked: 1 · done: 32
+**Progress:** 32/59 done (54%) · todo: 24 · in_progress: 1 · review: 1 · blocked: 1 · done: 32
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,7 +15,15 @@ _Generated 2026-12-26T15:53:19Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-_None. Every task is free._
+| Task | Agent | Since | Last heartbeat | Stale? |
+|---|---|---|---|---|
+| T-0059 Pause screen: panel with Resume, Recenter and Forward re-anchor, reason and resume countdown | claude-code-dartonx-pc | 2026-12-26T15:53:27Z | 2026-12-26T15:53:27Z |  |
+
+## In Progress (1)
+
+| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
+|---|---|---|---|---|---|---|---|
+| T-0059 | 1 | M1 | platform | game | Pause screen: panel with Resume, Recenter and Forward re-anchor, reason and resume countdown | T-0030 | claude-code-dartonx-pc |
 
 ## Review (1)
 
@@ -29,7 +37,7 @@ _None. Every task is free._
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (25)
+## Todo (24)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -39,11 +47,10 @@ _None. Every task is free._
 | T-0008 🟢 ready | 2 | M0 | art | game | Open-frame rig blockout mesh (seat, knee guard, weapon arms) | T-0006 |  |
 | T-0016 | 1 | M1 | qa | tracker | M1 gate: 3-minute combat test on Quest 2 (comfort, readability, perf capture) | T-0014, T-0015, T-0012, T-0010 |  |
 | T-0057 🟢 ready | 1 | M1 | platform | game | Deploy the packaged build to a physical Quest 2: install, 72 Hz, tracking, input (split from T-0006) | - |  |
-| T-0059 🟢 ready | 1 | M1 | platform | game | Pause screen: panel with Resume, Recenter and Forward re-anchor, reason and resume countdown | T-0030 |  |
 | T-0025 | 1 | M2 | qa | tracker | M2 gate: vertical slice validated on hardware | T-0020, T-0021, T-0022, T-0023, T-0024, T-0019 |  |
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
-| T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
+| T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0027 | 1 | M3 | level | game | Level 2 arena greybox | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |

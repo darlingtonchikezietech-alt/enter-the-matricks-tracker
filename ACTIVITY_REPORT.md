@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 15:53Z** · `claude-code-dartonx-pc` · T-0059 · _claim_
+  Claimed T-0059: Pause screen: panel with Resume, Recenter and Forward re-anchor, reason and resume countdown
 - **2026-12-26 15:48Z** · `claude-code-dartonx-pc` · T-0047 · _complete_ · commits: e95b786
   Quest 3 device check: Meta_Quest_3 profile selected, 72 Hz held, Touch Plus controls all respond (owner retest). Recenter via system recenter only; in-game Recenter/Forward need a pause screen.
   Verified: VrApi logcat FPS samples, device ETM.log, owner control retest on Quest 3 2026-12-26
@@ -110,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Next: Review T-0053. Then T-0006: package this as the first APK once the engine's Android target is installed.
 - **2026-11-18 00:21Z** · `claude-code-dartonx-pc` · T-0053 · _claim_
   Claimed T-0053: Sandbox game mode: rig pawn, floor and distance markers, practice encounter (first playable for VR Preview and the first APK)
-- **2026-11-17 14:30Z** · `owner` · T-0010 · _review_
-  Approved. Approved by the owner in chat on 2026-11-17 (approve T-0010). Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_68 older entries in `tracking/reports/`._
+_69 older entries in `tracking/reports/`._
