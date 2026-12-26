@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "vfx",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 2,
   "depends_on": [
     "T-0062"
@@ -19,6 +19,12 @@
     "Within the Quest effects budget"
   ],
   "description": "From P-35.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T17:54:27Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
