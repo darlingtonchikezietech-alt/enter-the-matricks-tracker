@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "ui",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -23,6 +23,19 @@
       "time": "2026-12-26T18:29:43Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T18:34:03Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Each cannon shows OVERHEAT with seconds left, VENTING or BLOCKED; the log records those and every trigger press and release with analog values.",
+    "commits": "f24da2a",
+    "verification": "104/104 automation tests on the combined local tree; new GunSaysWhyItIsSilent covers overheat and venting. BLOCKED and the trigger log lines have no test",
+    "remaining": "The cause of the right gun stopping in the headset is not confirmed yet: needs a run with this build and its log",
+    "next": "",
+    "completed_at": "2026-12-26T18:34:03Z"
+  }
 }

@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 18:34Z** · `claude-code-dartonx-pc` · T-0071 · _complete_ · commits: f24da2a
+  Each cannon shows OVERHEAT with seconds left, VENTING or BLOCKED; the log records those and every trigger press and release with analog values.
+  Verified: 104/104 automation tests on the combined local tree; new GunSaysWhyItIsSilent covers overheat and venting. BLOCKED and the trigger log lines have no test
+  Remaining: The cause of the right gun stopping in the headset is not confirmed yet: needs a run with this build and its log
 - **2026-12-26 18:29Z** · `claude-code-dartonx-pc` · T-0071 · _claim_
   Claimed T-0071: Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked
 - **2026-12-26 18:23Z** · `claude-code-dartonx-pc` · T-0070 · _complete_ · commits: 00bad44
@@ -110,7 +114,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Packaged Android build (NDK API 32, JDK 21) deployed to a physical Quest 3: installs and launches, 72/72 FPS, no stale frames, CPU+GPU 11.8 ms, tracking and input good per the owner. Quest 2 check moved to its own task at the owner's request.
   Verified: Device install and runs on Quest 3 across four owner sessions (OVR metrics and device logs); full campaign loop played
   Remaining: Quest 2 deploy check (new task)
-- **2026-11-18 18:55Z** · `owner` · T-0056 · _review_
-  Approved. Owner checked the changes on the Quest 3 and approved in chat. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_95 older entries in `tracking/reports/`._
+_96 older entries in `tracking/reports/`._
