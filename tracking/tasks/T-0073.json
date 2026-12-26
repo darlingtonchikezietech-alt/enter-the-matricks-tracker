@@ -1,6 +1,6 @@
 {
   "id": "T-0073",
-  "title": "Five missiles per arm (was two), flying twice as fast",
+  "title": "Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm",
   "milestone": "M2",
   "area": "gameplay",
   "repo": "game",
@@ -15,9 +15,10 @@
   ],
   "acceptance": [
     "Each pod holds 5 missiles and reads MSL 5 when full",
-    "Reload stays one missile every 7 s",
     "Owner decides the boss health that goes with it",
-    "Missiles fly at 50 m/s (was 25) and turn at 300 deg/s, so the homing curve keeps its 9.5 m radius; still visibly slower than the cannon shots"
+    "Missiles fly at 50 m/s (was 25) and turn at 300 deg/s, so the homing curve keeps its 9.5 m radius; still visibly slower than the cannon shots",
+    "Some left: one missile back every 7 s. Run empty: all five together after 10 s",
+    "Left lock cyan and [L LOCK], right lock magenta and [R LOCK]; each gun label matches its lock"
   ],
   "description": "Owner request in the headset, 2026-12-26: 'I want the missile to be 5, before it finishes'. Depends on T-0064, whose tests count missiles. balance_sim: with 5 per arm at 300 damage the Gatebreaker core falls in one opening, so boss health needs an owner decision before the bible and sim change.",
   "assignee": null,
