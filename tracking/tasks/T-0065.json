@@ -6,7 +6,11 @@
   "repo": "tracker",
   "status": "todo",
   "priority": 1,
-  "depends_on": [],
+  "depends_on": [
+    "T-0060",
+    "T-0063",
+    "T-0064"
+  ],
   "paths": [
     "docs/reports/missile-playtest.md"
   ],

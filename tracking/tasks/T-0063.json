@@ -6,7 +6,9 @@
   "repo": "game",
   "status": "todo",
   "priority": 1,
-  "depends_on": [],
+  "depends_on": [
+    "T-0062"
+  ],
   "paths": [
     "Source/ETM/Input/**",
     "Source/ETM/UI/**",
