@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "weapons",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -24,6 +24,19 @@
       "time": "2026-12-26T21:59:04Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T22:02:14Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "The whole pod comes back 4 s after the last shot while some are left, or 5 s after running empty. Every shot restarts the wait.",
+    "commits": "c7a1b38",
+    "verification": "107/107 automation tests on the combined local tree",
+    "remaining": "Owner to try it in the headset. Stacked on t-0073: merge that first. Bible P-35 still says 7 s for each missile.",
+    "next": "",
+    "completed_at": "2026-12-26T22:02:14Z"
+  }
 }
