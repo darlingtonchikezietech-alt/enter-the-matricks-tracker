@@ -11,13 +11,16 @@
   ],
   "paths": [
     "Content/ETM/Maps/L2_**",
-    "Content/ETM/Environments/L2/**"
+    "Content/ETM/Environments/L2/**",
+    "Tools/LevelGen/**",
+    "Source/ETM/Core/**",
+    "Config/DefaultGame.ini"
   ],
   "acceptance": [
     "Train visible beyond barrier",
     "Junction in lower foreground"
   ],
-  "description": "",
+  "description": "Brought forward ahead of the M2 gate at the owner's request on 2026-12-26 (stage 2 still ran on the flat practice range). Greybox only: layout per bible section 10, stand-in waves until the Level 2 schedule (T-0029).",
   "assignee": null,
   "history": []
 }
