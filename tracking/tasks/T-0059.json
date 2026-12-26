@@ -1,0 +1,26 @@
+{
+  "id": "T-0059",
+  "title": "Pause screen: panel with Resume, Recenter and Forward re-anchor, reason and resume countdown",
+  "milestone": "M1",
+  "area": "platform",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [
+    "T-0030"
+  ],
+  "paths": [
+    "Source/ETM/Platform/**",
+    "Source/ETM/Input/**"
+  ],
+  "acceptance": [
+    "Menu button shows a world-space pause panel in front of the player instead of a silent freeze",
+    "Panel works while the world is paused: trigger resumes, A/X recenters, B/Y Forward re-anchors (P-11)",
+    "Panel names the pause reason (menu, headset off, controller lost, system) and shows the resume countdown",
+    "Nothing reaches the rig while paused (no brace, no shots)",
+    "Automation tests cover the pause-menu input and the panel lifecycle"
+  ],
+  "description": "Owner headset test 2026-12-26: menu button only froze the game. Closes the partial Recenter/Forward check in T-0047.",
+  "assignee": null,
+  "history": []
+}
