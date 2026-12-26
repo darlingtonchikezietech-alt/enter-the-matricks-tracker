@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "input",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0062"
@@ -21,6 +21,12 @@
     "Automation tests for the mapping"
   ],
   "description": "From P-35. Owner chose B/Y on 2026-12-26.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T17:36:38Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 17:36Z** · `claude-code-dartonx-pc` · T-0063 · _claim_
+  Claimed T-0063: Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD
 - **2026-12-26 17:36Z** · `owner` · T-0062 · _review_
   Approved. Owner answered 'Yeah, man.' in chat on 2026-12-26 when asked whether they approve the guided missile. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 17:30Z** · `claude-code-dartonx-pc` · T-0066 · _claim_
@@ -107,7 +109,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Verified: ETM.Weapons.HeatParity.Quest72Hz passes at the tightened tolerance; owner headset test
 - **2026-11-18 08:25Z** · `claude-code-dartonx-pc` · T-0043 · _claim_
   Closing: fix shipped in T-0055 (9586ea3, PR #21)
-- **2026-11-18 08:25Z** · `owner` · T-0054 · _review_
-  Approved. Approved by the owner in chat after the headset tests; merged via PR #21. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_82 older entries in `tracking/reports/`._
+_83 older entries in `tracking/reports/`._
