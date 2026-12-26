@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 17:42Z** · `claude-code-dartonx-pc` · T-0063 · _complete_ · commits: c628f04
+  Router maps B to the right pod and Y to the left in both schemes (once per press); B/Y confirm only while SetInteractionPromptActive is on; paused they drive only the pause panel. Rig FireMissile(bLeft). UMissileHudComponent: MSL count + reload countdown on each housing, world-space lock reticle that closes and reads [LOCK].
+  Verified: 98/98 automation tests incl. new ETM.Input.Router.MissileButtons (both schemes, prompt, held-through changes, pause) and ETM.UI.Hud.Missiles (count, countdown, reticle closing, LOCK, target death); existing confirm test now sets a prompt
+  Remaining: Headset check of B/Y and the reticle; lock haptic, launch flash, trail and blast are T-0064
 - **2026-12-26 17:36Z** · `claude-code-dartonx-pc` · T-0063 · _claim_
   Claimed T-0063: Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD
 - **2026-12-26 17:36Z** · `owner` · T-0062 · _review_
@@ -107,7 +111,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
 - **2026-11-18 08:25Z** · `claude-code-dartonx-pc` · T-0043 · _complete_ · commits: 9586ea3
   Fix shipped inside T-0055: StepHeat carries the fire-cooldown remainder; 72 Hz parity test tightened to one frame and 1%.
   Verified: ETM.Weapons.HeatParity.Quest72Hz passes at the tightened tolerance; owner headset test
-- **2026-11-18 08:25Z** · `claude-code-dartonx-pc` · T-0043 · _claim_
-  Closing: fix shipped in T-0055 (9586ea3, PR #21)
 
-_83 older entries in `tracking/reports/`._
+_84 older entries in `tracking/reports/`._
