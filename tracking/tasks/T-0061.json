@@ -8,7 +8,8 @@
   "priority": 1,
   "depends_on": [],
   "paths": [
-    "Source/ETM/Weapons/**"
+    "Source/ETM/Weapons/**",
+    "Source/ETM/Player/**"
   ],
   "acceptance": [
     "Lock acquires after 0.5 s on an enemy and breaks after 0.3 s off it",
