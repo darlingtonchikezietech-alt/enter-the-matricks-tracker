@@ -1,10 +1,11 @@
 # ENTER THE MATRICKS
-### VR Game Product Bible · Version 1.4
+### VR Game Product Bible · Version 1.5
 
 > v1.1 (2026-11-16) applies the patches logged in `docs/PLAN_REVIEW.md`. Patched passages carry a `[P-xx]` tag. The original is preserved at `docs/archive/PRODUCT_BIBLE_v1.0.md`.
 > v1.2 (2026-11-17) adds P-31: Quest 3 and 3S ship in the first release, from the same build as Quest 2.
 > v1.3 (2026-11-17) adds P-32 (Gatebreaker artillery) and P-33 (early-transition rule in boss phases).
 > v1.4 (2026-11-18) adds P-34: rapid-fire cannons (10 shots/s, 25 damage, about 100 shots before overheat) and boss cores retuned to match.
+> v1.5 (2026-12-26) adds P-35: guided missile pods on both cannon arms (B and Y), provisional until the balance check.
 **Quest 2, 3 and 3S · Quest 2 sets the performance floor · Unreal Engine · Single-player survival shooter** **[P-31]**
 
 > **Two cannons. One evacuation. Hold until the last signal.**
@@ -167,7 +168,7 @@ The frame establishes scale and a stable reference without surrounding the playe
 | Left grip | Vent left cannon while held |
 | Right grip | Vent right cannon while held |
 | A / equivalent primary button | Activate defensive brace |
-| B / equivalent secondary button | Confirm contextual objective interaction |
+| B / Y | Fire the right / left missile pod **[P-35]**; confirms a contextual objective interaction only while its prompt is shown |
 | Left stick | Unassigned in combat **[P-11]** |
 | Right stick | Unassigned in initial release |
 | Menu button | Pause and comfort/settings menu |
@@ -251,6 +252,28 @@ A temporary protection field anchored to the frame:
 - Does not protect the mission objective.
 - Does not cancel attacks or reflect damage.
 - Provides a clear audio and visual activation cue.
+
+### Secondary weapon: guided missile pods **[P-35]**
+
+Each cannon arm carries a small launcher pod. Missiles are the heavy answer to clustered or armoured threats; the cannons and their heat loop stay the primary weapon.
+
+| Parameter | Starting value (provisional) |
+|---|---:|
+| Pod capacity | 2 missiles per arm |
+| Fire | B fires the right pod, Y the left; the missile leaves along that cannon's aim |
+| Lock-on | Hold the cannon's aim on an enemy for 0.5 s; the reticle closes and a short haptic pulse confirms. A lock breaks if aim leaves the target for 0.3 s |
+| Guidance | Locked: homes on the locked target (turn rate limited so it reads as a curve). Unlocked: flies straight |
+| Speed | 25 m/s, with a bright trail so the flight is easy to follow |
+| Detonation | On impact with an enemy or world geometry, or after 60 m |
+| Damage | 300 direct; 120 splash within 3 m, linear falloff. Weak-point ×2 on direct hits only; armour multipliers and boss immunity apply as for cannon shots **[P-02]** |
+| Friendly fire | None: never damages the rig or the mission objective |
+| Reload | Automatic, one missile every 7 s per pod, independent of heat. Firing with one missile left is allowed |
+
+Presentation follows the cannon's rules: launch flash and pod recoil, strong haptic on launch, an explosion larger than an enemy death burst, and **no camera motion** (§11).
+
+Reload for the cannons needs no new control: there is no magazine. Gripping vents at any time and passive cooling starts on its own (P-01), so the player never has to "finish the bullets" first.
+
+**Balance check before tuning is final:** `tools/balance_sim.py` must confirm that with missiles each boss core still takes 2–3 exposures at 70% accuracy (P-34), and missile damage or reload is adjusted if not.
 
 ### Split aim and concentrated fire
 
