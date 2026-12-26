@@ -8,7 +8,8 @@
   "priority": 1,
   "depends_on": [],
   "paths": [
-    "Source/ETM/Core/**"
+    "Source/ETM/Core/Game/ETMSandboxGameMode.*",
+    "Source/ETM/Core/Flow/**"
   ],
   "acceptance": [
     "Clearing Level 1's waves brings the boss to the blast door",
