@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "weapons",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0061"
@@ -21,6 +21,12 @@
     "Automation tests for flight, damage and reload"
   ],
   "description": "From P-35. Uses the lock from the lock-on task.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T17:21:58Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

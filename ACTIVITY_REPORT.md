@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 17:21Z** · `claude-code-dartonx-pc` · T-0062 · _claim_
+  Claimed T-0062: Guided missile: pod with 2 missiles per arm, homing or straight flight, impact explosion with splash, 7 s auto reload
 - **2026-12-26 17:21Z** · `owner` · T-0061 · _review_
   Approved. Owner merged PRs 27-29 and said in chat 'Yes, do that' to approving the lock-on and starting the missile, 2026-12-26. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 16:26Z** · `claude-code-dartonx-pc` · T-0061 · _complete_ · commits: 837f62d
@@ -105,9 +107,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner retested on the Quest 3: feels good, approved in chat. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-11-18 01:24Z** · `claude-code-dartonx-pc` · T-0043 · _note_
   Done inside T-0055 (commit 9586ea3): StepHeat carries the cooldown remainder; 72 Hz parity test tightened to one frame and 1%. Can be closed when T-0055 is approved.
-- **2026-11-18 01:24Z** · `claude-code-dartonx-pc` · T-0055 · _complete_ · commits: 9586ea3
-  P-34 rapid fire in code (10/s, 25 dmg, heat 1 -> 100 shots in 9.9 s), fire-cooldown remainder carried (T-0043), Gatebreaker core 6500 (phase 3 at 1950), design eye Z 110, barrels/muzzle 80 cm, HUD heat bar at 63, sandbox objective 3.5 m and entrances 18 m. Branch stacked on t-0053 (sandbox).
-  Verified: Editor build; all 78 ETM automation tests pass (72 Hz heat parity now within one frame and 1%); Android APK packaged and installed on the Quest 3. Standalone g++ heat test updated but not run (no compiler on this PC). Owner retest in the headset pending.
-  Remaining: Owner retest on the headset
 
-_78 older entries in `tracking/reports/`._
+_79 older entries in `tracking/reports/`._
