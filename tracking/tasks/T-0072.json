@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "input",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -16,6 +16,12 @@
     "The button scheme is unchanged"
   ],
   "description": "Headset log 2026-12-26: right grip at 1.00 for 12.6 s, five trigger pulls, no shots, label VENTING at 58 percent heat. This is the P-12 risk happening.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T21:05:51Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

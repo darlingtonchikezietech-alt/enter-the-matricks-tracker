@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 21:05Z** · `claude-code-dartonx-pc` · T-0072 · _claim_
+  Claimed T-0072: Trigger beats grip: a firm hold never stops a cannon from firing
 - **2026-12-26 18:34Z** · `claude-code-dartonx-pc` · T-0071 · _complete_ · commits: f24da2a
   Each cannon shows OVERHEAT with seconds left, VENTING or BLOCKED; the log records those and every trigger press and release with analog values.
   Verified: 104/104 automation tests on the combined local tree; new GunSaysWhyItIsSilent covers overheat and venting. BLOCKED and the trigger log lines have no test
@@ -110,9 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Owner chose to split T-0006 and move on to the Level 1 greybox
 - **2026-11-18 19:41Z** · `owner` · T-0006 · _review_
   Approved. Owner chose in chat to close T-0006 on the Quest 3 evidence and split the Quest 2 check into its own task. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-11-18 19:41Z** · `claude-code-dartonx-pc` · T-0006 · _complete_ · commits: bc6ed2d,890a0ba
-  Packaged Android build (NDK API 32, JDK 21) deployed to a physical Quest 3: installs and launches, 72/72 FPS, no stale frames, CPU+GPU 11.8 ms, tracking and input good per the owner. Quest 2 check moved to its own task at the owner's request.
-  Verified: Device install and runs on Quest 3 across four owner sessions (OVR metrics and device logs); full campaign loop played
-  Remaining: Quest 2 deploy check (new task)
 
-_96 older entries in `tracking/reports/`._
+_97 older entries in `tracking/reports/`._
