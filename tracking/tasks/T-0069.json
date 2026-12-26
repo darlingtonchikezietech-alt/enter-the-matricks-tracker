@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "enemies",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -15,6 +15,12 @@
     "Both cannons can hit a draining Siphon"
   ],
   "description": "Headset feedback 2026-12-26: DRAIN shown but no enemy anywhere. The Siphon stopped behind the 90 cm equipment and was hidden from the seat.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T18:19:52Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
