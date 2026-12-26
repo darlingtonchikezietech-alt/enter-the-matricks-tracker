@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "input",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -22,6 +22,19 @@
       "time": "2026-12-26T21:05:51Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T21:07:38Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "In the grip scheme a held trigger always fires; the grip vents only while that hand's trigger is released. Cause confirmed from the headset log: grip at 1.00 for 12.6 s, five pulls, no shots.",
+    "commits": "77dd953",
+    "verification": "105/105 automation tests on the combined local tree; new Router.TriggerBeatsGrip replays the headset case",
+    "remaining": "Owner to confirm in the headset, and to approve the rule change to P-12 (bible sections 4 and 5 still say the grip blocks firing)",
+    "next": "",
+    "completed_at": "2026-12-26T21:07:38Z"
+  }
 }
