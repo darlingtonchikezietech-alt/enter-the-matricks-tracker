@@ -12,7 +12,8 @@
     "Source/ETM/Enemies/Base/EnemyDeathBurst.h",
     "Source/ETM/Enemies/Base/EnemyDeathBurst.cpp",
     "Source/ETM/Core/Game/ETMSandboxGameMode.h",
-    "Source/ETM/Core/Game/ETMSandboxGameMode.cpp"
+    "Source/ETM/Core/Game/ETMSandboxGameMode.cpp",
+    "Source/ETM/Platform/Tests/InterruptionTest.cpp"
   ],
   "acceptance": [
     "The furnace visibly charges, then a fireball reaches the rig as its damage lands",
