@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "gameplay",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0064"
@@ -21,6 +21,12 @@
     "Common enemies behave as before"
   ],
   "description": "Found in T-0060: missiles home on the middle of all collision parts, which on the Gatebreaker is immune hull, so locked missiles deflect.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T21:34:35Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
