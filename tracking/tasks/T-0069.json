@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "enemies",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -21,6 +21,19 @@
       "time": "2026-12-26T18:19:52Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T18:22:45Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Siphons climb onto the junction equipment to latch (LatchRange 180 -> 60 cm), so a draining Siphon is in view and in reach of both cannons.",
+    "commits": "10496b4",
+    "verification": "103/103 automation tests on the combined local tree; new Siphon.LatchesInView did not pass with the old range and passes with the new one, for three lanes in both arenas' equipment boxes",
+    "remaining": "Owner to confirm in the headset",
+    "next": "",
+    "completed_at": "2026-12-26T18:22:45Z"
+  }
 }

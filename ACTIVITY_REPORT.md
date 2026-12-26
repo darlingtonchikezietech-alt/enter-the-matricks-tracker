@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 18:22Z** · `claude-code-dartonx-pc` · T-0069 · _complete_ · commits: 10496b4
+  Siphons climb onto the junction equipment to latch (LatchRange 180 -> 60 cm), so a draining Siphon is in view and in reach of both cannons.
+  Verified: 103/103 automation tests on the combined local tree; new Siphon.LatchesInView did not pass with the old range and passes with the new one, for three lanes in both arenas' equipment boxes
+  Remaining: Owner to confirm in the headset
 - **2026-12-26 18:19Z** · `claude-code-dartonx-pc` · T-0069 · _claim_
   Claimed T-0069: Siphons latch on top of the junction, in view, instead of hidden behind it
 - **2026-12-26 18:07Z** · `claude-code-dartonx-pc` · T-0068 · _complete_ · commits: 4bf69c8
@@ -108,9 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Owner asked to fix all three
 - **2026-11-18 18:44Z** · `owner` · T-0031 · _review_
   Approved. Owner played the full loop on the Quest 3 and approved in chat. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-11-18 18:39Z** · `claude-code-dartonx-pc` · T-0031 · _complete_ · commits: 9e22f91,909c365,a14c5ab,18f33a7
-  Campaign flow (9e22f91) plus three fixes from the owner's headset tests: panel text lit (909c365), rig placed on the range instead of the Entry map's player start so panels are reachable (a14c5ab), rig on a 1 m mount with a lower objective bulk so all lanes are visible (18f33a7).
-  Verified: All 83 ETM tests pass (incl. cannon reach to every button and a clear centre-lane sightline); owner on Quest 3: START button works, all lanes visible.
-  Remaining: Owner run through the whole loop (results, relocation fade, Level 2, ending, campaign results); visible pause indicator; failure screen
 
-_91 older entries in `tracking/reports/`._
+_92 older entries in `tracking/reports/`._
