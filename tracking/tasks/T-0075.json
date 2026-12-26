@@ -1,0 +1,26 @@
+{
+  "id": "T-0075",
+  "title": "Main menu option on the pause panel",
+  "milestone": "M2",
+  "area": "ui",
+  "repo": "game",
+  "status": "todo",
+  "priority": 2,
+  "depends_on": [
+    "T-0059"
+  ],
+  "paths": [
+    "Source/ETM/Platform/**",
+    "Source/ETM/Input/**",
+    "Source/ETM/Core/Flow/CampaignFlow.h",
+    "Source/ETM/Core/Flow/CampaignFlow.cpp"
+  ],
+  "acceptance": [
+    "While paused in a level, a thumbstick click offers the main menu and a second click goes there",
+    "Any other choice at the question returns to the pause panel",
+    "The world stays paused until the title loads, and an abandoned level records no result"
+  ],
+  "description": "Owner asked on 2026-12-26 for a way from the pause menu to the main menu. Before this, pause only offered resume, recenter and re-anchor.",
+  "assignee": null,
+  "history": []
+}
