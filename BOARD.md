@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T17:54:27Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T17:59:37Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 37/66 done (56%) · todo: 25 · in_progress: 2 · review: 1 · blocked: 1 · done: 37
+**Progress:** 37/66 done (56%) · todo: 25 · in_progress: 1 · review: 2 · blocked: 1 · done: 37
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -17,21 +17,20 @@ _Generated 2026-12-26T17:54:27Z by `tools/agent.py render`. Do not edit by hand.
 
 | Task | Agent | Since | Last heartbeat | Stale? |
 |---|---|---|---|---|
-| T-0064 Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | claude-code-dartonx-pc | 2026-12-26T17:54:27Z | 2026-12-26T17:54:27Z |  |
 | T-0066 Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | claude-code-dartonx-pc | 2026-12-26T17:30:07Z | 2026-12-26T17:30:07Z |  |
 
-## In Progress (2)
+## In Progress (1)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
-| T-0064 | 2 | M2 | vfx | game | Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | T-0062 | claude-code-dartonx-pc |
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 
-## Review (1)
+## Review (2)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0063 | 1 | M2 | input | game | Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD | T-0062 | claude-code-dartonx-pc |
+| T-0064 | 2 | M2 | vfx | game | Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | T-0062 | claude-code-dartonx-pc |
 
 ## Blocked (1)
 
@@ -54,7 +53,7 @@ _Generated 2026-12-26T17:54:27Z by `tools/agent.py render`. Do not edit by hand.
 | T-0060 🟢 ready | 1 | M2 | weapons | tracker | P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures | - |  |
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
-| T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
+| T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 |  |

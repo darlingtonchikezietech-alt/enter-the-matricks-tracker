@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 17:59Z** · `claude-code-dartonx-pc` · T-0064 · _complete_ · commits: 1a10e7f
+  UMissileFeedbackComponent per arm: launcher pod with recoil, launch flash, launch/lock/empty haptics and tones; HUD reads EMPTY; missile glows with a pooled puff trail and a fireball blast with boom; fixed missile body flying upright.
+  Verified: 100/100 automation tests incl. new ETM.Weapons.Missile.Feedback (flash, recoil, haptics per hand, dry fire, lock pulse, camera unmoved) and .Trail
+  Remaining: Not yet seen in the headset: readability at 5-45 m, loudness, and 72 Hz with effects need the owner's test
 - **2026-12-26 17:54Z** · `claude-code-dartonx-pc` · T-0064 · _claim_
   Claimed T-0064: Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio
 - **2026-12-26 17:42Z** · `claude-code-dartonx-pc` · T-0063 · _complete_ · commits: c628f04
@@ -108,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner headset run of the full loop; text facing and readability on device; failure screen, pause-menu quit, continue-from-checkpoint on the title, interrupted-attack damage for P-30, real arena maps and a fade that works with baked lighting
 - **2026-11-18 08:33Z** · `claude-code-dartonx-pc` · T-0031 · _claim_
   Owner picked T-0031 next; T-0006 waits on a Quest 2
-- **2026-11-18 08:25Z** · `owner` · T-0043 · _review_
-  Approved. Owner asked in chat to close it. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_85 older entries in `tracking/reports/`._
+_86 older entries in `tracking/reports/`._
