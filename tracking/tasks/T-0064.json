@@ -1,0 +1,22 @@
+{
+  "id": "T-0064",
+  "title": "Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio",
+  "milestone": "M2",
+  "area": "vfx",
+  "repo": "game",
+  "status": "todo",
+  "priority": 2,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/Weapons/**",
+    "Content/ETM/VFX/**"
+  ],
+  "acceptance": [
+    "Launch, flight and explosion read clearly at 5-45 m",
+    "No camera motion",
+    "Within the Quest effects budget"
+  ],
+  "description": "From P-35.",
+  "assignee": null,
+  "history": []
+}

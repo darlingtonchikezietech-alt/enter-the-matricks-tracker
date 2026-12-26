@@ -2,13 +2,13 @@
 
 _Generated 2026-12-26T16:20:55Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 34/63 done (54%) · todo: 27 · in_progress: 1 · review: 0 · blocked: 1 · done: 34
+**Progress:** 34/64 done (53%) · todo: 28 · in_progress: 1 · review: 0 · blocked: 1 · done: 34
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 11 | 19 | `██████░░░░` |
+| M2 | 11 | 20 | `██████░░░░` |
 | M3 | 2 | 8 | `██░░░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -31,7 +31,7 @@ _Generated 2026-12-26T16:20:55Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (27)
+## Todo (28)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -48,6 +48,7 @@ _Generated 2026-12-26T16:20:55Z by `tools/agent.py render`. Do not edit by hand.
 | T-0062 🟢 ready | 1 | M2 | weapons | game | Guided missile: pod with 2 missiles per arm, homing or straight flight, impact explosion with splash, 7 s auto reload | - |  |
 | T-0063 🟢 ready | 1 | M2 | input | game | Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD | - |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
+| T-0064 🟢 ready | 2 | M2 | vfx | game | Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | - |  |
 | T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
