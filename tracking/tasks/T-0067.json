@@ -1,0 +1,26 @@
+{
+  "id": "T-0067",
+  "title": "Missiles lock and home on the boss's open target instead of its immune hull",
+  "milestone": "M2",
+  "area": "gameplay",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [
+    "T-0064"
+  ],
+  "paths": [
+    "Source/ETM/Enemies/Base/**",
+    "Source/ETM/Bosses/Gatebreaker/**",
+    "Source/ETM/Weapons/**",
+    "Source/ETM/UI/**"
+  ],
+  "acceptance": [
+    "Lock, homing and reticle use the exposed boss target when one is open",
+    "A locked missile damages the open core and nodes",
+    "Common enemies behave as before"
+  ],
+  "description": "Found in T-0060: missiles home on the middle of all collision parts, which on the Gatebreaker is immune hull, so locked missiles deflect.",
+  "assignee": null,
+  "history": []
+}
