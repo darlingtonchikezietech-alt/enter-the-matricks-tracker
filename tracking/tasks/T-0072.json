@@ -1,0 +1,21 @@
+{
+  "id": "T-0072",
+  "title": "Trigger beats grip: a firm hold never stops a cannon from firing",
+  "milestone": "M2",
+  "area": "input",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/Input/**"
+  ],
+  "acceptance": [
+    "With the grip fully squeezed, pulling the trigger fires",
+    "The grip still vents while that trigger is released",
+    "The button scheme is unchanged"
+  ],
+  "description": "Headset log 2026-12-26: right grip at 1.00 for 12.6 s, five trigger pulls, no shots, label VENTING at 58 percent heat. This is the P-12 risk happening.",
+  "assignee": null,
+  "history": []
+}
