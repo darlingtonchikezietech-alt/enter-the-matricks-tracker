@@ -1,0 +1,22 @@
+{
+  "id": "T-0060",
+  "title": "P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures",
+  "milestone": "M2",
+  "area": "weapons",
+  "repo": "tracker",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "tools/balance_sim.py",
+    "docs/PRODUCT_BIBLE.md",
+    "docs/PLAN_REVIEW.md"
+  ],
+  "acceptance": [
+    "Sim models 2 pods x 2 missiles, 7 s reload, 300 direct / 120 splash",
+    "Gatebreaker and Conductor cores still 2-3 exposures at 70% accuracy, or missile numbers adjusted in the bible"
+  ],
+  "description": "From P-35. Numbers in bible section 5 are provisional until this passes.",
+  "assignee": null,
+  "history": []
+}
