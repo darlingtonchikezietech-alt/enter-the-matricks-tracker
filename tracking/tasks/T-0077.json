@@ -1,0 +1,27 @@
+{
+  "id": "T-0077",
+  "title": "Gatebreaker: visible attacks and death explosion",
+  "milestone": "M2",
+  "area": "bosses",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/Bosses/Gatebreaker/**",
+    "Source/ETM/Enemies/Base/EnemyDeathBurst.h",
+    "Source/ETM/Enemies/Base/EnemyDeathBurst.cpp",
+    "Source/ETM/Core/Game/ETMSandboxGameMode.h",
+    "Source/ETM/Core/Game/ETMSandboxGameMode.cpp"
+  ],
+  "acceptance": [
+    "The furnace visibly charges, then a fireball reaches the rig as its damage lands",
+    "The artillery barrel rises, fires, and a shell arcs to the rig as its damage lands",
+    "Interrupting the furnace visibly stops the blast",
+    "The boss dies in a chain of explosions before the results panel appears",
+    "Damage, timing and health are unchanged"
+  ],
+  "description": "Owner headset feedback 2026-12-26: the boss tried to attack but no attack was ever seen, and he just disappeared when beaten. Attacks dealt damage with nothing drawn.",
+  "assignee": null,
+  "history": []
+}
