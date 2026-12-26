@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 18:07Z** · `claude-code-dartonx-pc` · T-0068 · _complete_ · commits: 4bf69c8
+  HUD shows ! DRAIN with an edge arrow on every latched Siphon until it is staggered or killed; ranks after incoming attacks and leaves secondary text alone.
+  Verified: 102/102 automation tests incl. new ETM.UI.Presenter.DrainKeepsAWarning, run on the combined local tree (main + T-0064 + T-0067), not on this branch alone
+  Remaining: Owner to confirm in the headset that a POWER drain can now be traced
 - **2026-12-26 18:06Z** · `claude-code-dartonx-pc` · T-0068 · _claim_
   Claimed T-0068: HUD keeps a warning on Siphons while they drain the objective
 - **2026-12-26 18:01Z** · `claude-code-dartonx-pc` · T-0060 · _complete_ · commits: bfaa875
@@ -108,9 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner run through the whole loop (results, relocation fade, Level 2, ending, campaign results); visible pause indicator; failure screen
 - **2026-11-18 18:23Z** · `claude-code-dartonx-pc` · T-0031 · _claim_
   Owner headset test: the rig spawned above the panel
-- **2026-11-18 18:07Z** · `claude-code-dartonx-pc` · T-0031 · _complete_ · commits: 9e22f91,909c365
-  Campaign flow (9e22f91) plus a lighting fix (909c365): panel text faced away from the light and rendered black on the headset.
-  Verified: All 83 ETM tests pass; PC render of the title stage shows the panel text lit and readable; APK reinstalled on the Quest 3. Owner headset play-through pending.
-  Remaining: Owner headset run of the full loop; a visible pause indicator (the menu-button pause shows nothing yet)
 
-_89 older entries in `tracking/reports/`._
+_90 older entries in `tracking/reports/`._

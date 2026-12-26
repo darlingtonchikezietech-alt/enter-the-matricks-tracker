@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "ui",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -22,6 +22,19 @@
       "time": "2026-12-26T18:06:25Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T18:07:41Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "HUD shows ! DRAIN with an edge arrow on every latched Siphon until it is staggered or killed; ranks after incoming attacks and leaves secondary text alone.",
+    "commits": "4bf69c8",
+    "verification": "102/102 automation tests incl. new ETM.UI.Presenter.DrainKeepsAWarning, run on the combined local tree (main + T-0064 + T-0067), not on this branch alone",
+    "remaining": "Owner to confirm in the headset that a POWER drain can now be traced",
+    "next": "",
+    "completed_at": "2026-12-26T18:07:41Z"
+  }
 }

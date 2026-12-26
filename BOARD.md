@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T18:06:25Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T18:07:41Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 37/68 done (54%) · todo: 25 · in_progress: 2 · review: 3 · blocked: 1 · done: 37
+**Progress:** 37/68 done (54%) · todo: 25 · in_progress: 1 · review: 4 · blocked: 1 · done: 37
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -18,21 +18,20 @@ _Generated 2026-12-26T18:06:25Z by `tools/agent.py render`. Do not edit by hand.
 | Task | Agent | Since | Last heartbeat | Stale? |
 |---|---|---|---|---|
 | T-0066 Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | claude-code-dartonx-pc | 2026-12-26T17:30:07Z | 2026-12-26T17:30:07Z |  |
-| T-0068 HUD keeps a warning on Siphons while they drain the objective | claude-code-dartonx-pc | 2026-12-26T18:06:25Z | 2026-12-26T18:06:25Z |  |
 
-## In Progress (2)
+## In Progress (1)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
-| T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 
-## Review (3)
+## Review (4)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0060 | 1 | M2 | weapons | tracker | P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures | - | claude-code-dartonx-pc |
 | T-0063 | 1 | M2 | input | game | Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD | T-0062 | claude-code-dartonx-pc |
+| T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0064 | 2 | M2 | vfx | game | Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | T-0062 | claude-code-dartonx-pc |
 
 ## Blocked (1)
