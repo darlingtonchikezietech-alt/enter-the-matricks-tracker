@@ -1,0 +1,21 @@
+{
+  "id": "T-0071",
+  "title": "Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked",
+  "milestone": "M2",
+  "area": "ui",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/UI/**"
+  ],
+  "acceptance": [
+    "An overheated cannon shows OVERHEAT and the seconds left",
+    "A venting cannon shows VENTING, a frame-blocked one shows BLOCKED",
+    "The reason is written to the device log"
+  ],
+  "description": "Headset feedback 2026-12-26, twice: the right gun stops shooting for a while and the player cannot tell why.",
+  "assignee": null,
+  "history": []
+}
