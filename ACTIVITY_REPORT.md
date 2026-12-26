@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 17:30Z** · `claude-code-dartonx-pc` · T-0066 · _claim_
+  Claimed T-0066: Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art)
 - **2026-12-26 17:29Z** · `claude-code-dartonx-pc` · T-0062 · _complete_ · commits: f0a5b28
   UMissilePodComponent per arm (2 missiles, 1 per 7 s, independent of heat, fire with one left) launches AETMMissile: 25 m/s sweeps, homes on the arm's lock at 150 deg/s or flies straight, detonates on impact or at 60 m; 300 direct (weak x2, armour/immune as cannon), 120 splash linear to 3 m on other enemies; never damages rig or objective. Placeholder blast.
   Verified: 96/96 automation tests incl. new ETM.Weapons.Missile.Rules, .Flight (straight, homing onto a locked target 20 deg off, 60 m air burst, reload) and .Splash (direct 300 only, neighbour splash, 5 m untouched, objective untouched, near-miss floor splash)
@@ -107,7 +109,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Approved by the owner in chat after the headset tests; merged via PR #21. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-11-18 08:25Z** · `owner` · T-0053 · _review_
   Approved. Approved by the owner in chat after the headset tests; merged via PR #21. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-11-18 08:12Z** · `owner` · T-0055 · _review_
-  Approved. Owner retested on the Quest 3: feels good, approved in chat. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_80 older entries in `tracking/reports/`._
+_81 older entries in `tracking/reports/`._

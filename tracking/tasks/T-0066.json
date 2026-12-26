@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "environment",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -18,6 +18,12 @@
     "Level layout tests still pass and the Quest build holds 72 Hz"
   ],
   "description": "Owner asked on 2026-12-26 for colour before the M4 art stage so the greybox is easier to read in the headset. Placeholder only: final environment art is T-0035.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T17:30:07Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
