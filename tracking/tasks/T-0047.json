@@ -4,7 +4,7 @@
   "milestone": "M1",
   "area": "qa",
   "repo": "tracker",
-  "status": "review",
+  "status": "done",
   "priority": 1,
   "depends_on": [
     "T-0006",
@@ -31,6 +31,12 @@
       "time": "2026-12-26T15:48:04Z",
       "agent": "claude-code-dartonx-pc",
       "event": "completed"
+    },
+    {
+      "time": "2026-12-26T16:03:45Z",
+      "agent": "owner",
+      "event": "approved",
+      "note": "Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc."
     }
   ],
   "result": {

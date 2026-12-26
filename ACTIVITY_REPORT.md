@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 16:03Z** · `owner` · T-0047 · _review_
+  Approved. Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 16:03Z** · `claude-code-dartonx-pc` · T-0059 · _complete_ · commits: baa74c1
   Pause panel: menu button shows a world-space panel in front of the head naming the reason (menu, controller lost, headset off, system) with the resume countdown. Buttons drive it while the world is paused: trigger resumes, A/X recenters, B/Y Forward re-anchors. Nothing reaches the rig while paused; held buttons do not fire on resume.
   Verified: 90/90 automation tests (new ETM.Input.Router.PausePanelButtons, ETM.Platform.Interruptions.PausePanel); packaged APK installed on Quest 3; owner confirmed Resume, Recenter and Forward work in the headset 2026-12-26
@@ -109,10 +111,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Done on the T-0053 branch
 - **2026-11-18 00:37Z** · `claude-code-dartonx-pc` · T-0006 · _claim_
   Packaging the T-0053 sandbox for the connected Quest 3; Quest 2 not attached
-- **2026-11-18 00:37Z** · `claude-code-dartonx-pc` · T-0053 · _complete_ · commits: 5e733a1
-  AETMSandboxGameMode (Source/ETM/Core/Game) is the project default (GlobalDefaultGameMode in Config/DefaultEngine.ini). Player = AXRSeatedRigPawn + ARigPlayerController; each rig is registered with the mission at StartPlay and on RestartPlayer. On the Entry map (the boot map) with no objective present it builds a range in code: one movable shadowless directional light, a 60 m floor, distance posts at 5/15/30/45 m down three lanes (-35, 0, +35 deg), the objective 4.5 m ahead at floor level with a block for its bulk, three target-point entrances 25 m out facing the rig, and an encounter director running one hour-long practice phase (Shardlings from left and centre, Needle Drones from the right, max 5 active), with automatic retry 3 s after a mission failure.
-  Verified: Built on UE 5.8.4, zero errors and warnings; all 78 ETM tests pass, 2 new (ETM.Core.Sandbox.*) using FTestWorldWrapper: the default game mode is the sandbox and does not build the range in non-Entry worlds; BuildSandbox gives an objective ahead and below the eye, three valid entrances, one light without shadows, more than 15 range actors; enemies arrive within 10 s of real world ticks; a rig failure retries by itself and restores the rig; building twice is a no-op. Not yet seen in VR Preview or on a headset.
-  Remaining: Placeholder grey shapes on default materials; no sky or ambient light, so faces away from the light are dark. The local editor-rewritten DefaultEngine.ini on the build PC also needs GlobalDefaultGameMode set to the sandbox (done locally, not committed). Real arenas replace the range (T-0020/T-0027); the campaign flow (T-0031) will set its own game mode. Branch agent/claude-code-dartonx-pc/t-0053 needs a PR.
-  Next: Review T-0053. Then T-0006: package this as the first APK once the engine's Android target is installed.
 
-_70 older entries in `tracking/reports/`._
+_71 older entries in `tracking/reports/`._
