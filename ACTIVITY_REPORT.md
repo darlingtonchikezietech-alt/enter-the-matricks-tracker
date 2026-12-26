@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 16:22Z** · `claude-code-dartonx-pc` · T-0061 · _claim_
+  Claimed T-0061: Missile lock-on: hold a cannon's aim on an enemy 0.5 s to lock, break after 0.3 s off target
 - **2026-12-26 16:21Z** · `owner` · T-0027 · _review_
   Approved. Owner in chat on 2026-12-26 after playing it on Quest 3: 'the stage looks nice, so we can move to the next level'. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 16:21Z** · `claude-code-dartonx-pc` · T-0027 · _complete_ · commits: 21d90de
@@ -105,10 +107,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Owner's headset feedback
 - **2026-11-18 00:41Z** · `claude-code-dartonx-pc` · T-0053 · _note_
   T-0053 branch now also carries T-0054's Android build fixes for the sandbox; review them together.
-- **2026-11-18 00:41Z** · `claude-code-dartonx-pc` · T-0054 · _complete_ · commits: 890a0ba
-  Android (Clang) build fixes on the T-0053 branch: the sandbox uses ALight::GetLightComponent (ADirectionalLight::GetComponent is editor-only), and three one-pass 'first actor' loops (sandbox ShouldBuildSandbox, interruption FindRig and BindMenuButton) became single iterator checks, since Clang's -Wunreachable-code-loop-increment is an error on Android. Supersedes the earlier completion, which named the wrong commit.
-  Verified: Android arm64 Development C++ compiles (the build reaches Gradle, which then fails on Java 25: a toolchain issue, not code). Editor build clean; all 78 ETM tests pass.
-  Remaining: Packaging needs JDK 21 (T-0006). Merge with T-0053 (same branch).
-  Next: Review with T-0053.
 
-_75 older entries in `tracking/reports/`._
+_76 older entries in `tracking/reports/`._
