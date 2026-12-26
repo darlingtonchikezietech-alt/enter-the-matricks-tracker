@@ -2,13 +2,13 @@
 
 _Generated 2026-12-26T16:20:54Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 34/61 done (56%) · todo: 25 · in_progress: 1 · review: 0 · blocked: 1 · done: 34
+**Progress:** 34/62 done (55%) · todo: 26 · in_progress: 1 · review: 0 · blocked: 1 · done: 34
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 11 | 17 | `██████░░░░` |
+| M2 | 11 | 18 | `██████░░░░` |
 | M3 | 2 | 8 | `██░░░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -31,7 +31,7 @@ _Generated 2026-12-26T16:20:54Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (25)
+## Todo (26)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -45,6 +45,7 @@ _Generated 2026-12-26T16:20:54Z by `tools/agent.py render`. Do not edit by hand.
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0060 🟢 ready | 1 | M2 | weapons | tracker | P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures | - |  |
 | T-0061 🟢 ready | 1 | M2 | weapons | game | Missile lock-on: hold a cannon's aim on an enemy 0.5 s to lock, break after 0.3 s off target | - |  |
+| T-0062 🟢 ready | 1 | M2 | weapons | game | Guided missile: pod with 2 missiles per arm, homing or straight flight, impact explosion with splash, 7 s auto reload | - |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
 | T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
