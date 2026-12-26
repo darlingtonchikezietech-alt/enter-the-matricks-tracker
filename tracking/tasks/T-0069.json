@@ -1,0 +1,20 @@
+{
+  "id": "T-0069",
+  "title": "Siphons latch on top of the junction, in view, instead of hidden behind it",
+  "milestone": "M2",
+  "area": "enemies",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/Enemies/Archetypes/**"
+  ],
+  "acceptance": [
+    "A draining Siphon is visible from the seated eye in Level 1 and Level 2",
+    "Both cannons can hit a draining Siphon"
+  ],
+  "description": "Headset feedback 2026-12-26: DRAIN shown but no enemy anywhere. The Siphon stopped behind the 90 cm equipment and was hidden from the seat.",
+  "assignee": null,
+  "history": []
+}
