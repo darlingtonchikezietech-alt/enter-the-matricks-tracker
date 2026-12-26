@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "ui",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 2,
   "depends_on": [
     "T-0059"
@@ -21,6 +21,12 @@
     "The world stays paused until the title loads, and an abandoned level records no result"
   ],
   "description": "Owner asked on 2026-12-26 for a way from the pause menu to the main menu. Before this, pause only offered resume, recenter and re-anchor.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T21:57:48Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

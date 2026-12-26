@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 21:57Z** · `claude-code-dartonx-pc` · T-0075 · _claim_
+  Claimed T-0075: Main menu option on the pause panel
 - **2026-12-26 21:52Z** · `claude-code-dartonx-pc` · T-0074 · _complete_ · commits: b89af42
   Level 1's stand-in waves now end with the Gatebreaker at the centre entrance: up to 3 adds at a time, retry from the boss, its death completes the level
   Verified: 106/106 automation tests on the combined local tree, incl. new ETM.Level1.GatebreakerEndsTheLevel
@@ -112,7 +114,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Pause screen with Recenter/Forward buttons; Quest 2 install under T-0057
 - **2026-11-18 22:34Z** · `claude-code-dartonx-pc` · T-0047 · _claim_
   Claimed T-0047: Verify on a physical Quest 3 or 3S: install, tracking, Touch Plus input, 72 Hz, short combat test (P-31)
-- **2026-11-18 22:19Z** · `owner` · T-0058 · _review_
-  Approved. Owner played the build on Quest 3 and approved in chat. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_105 older entries in `tracking/reports/`._
+_106 older entries in `tracking/reports/`._
