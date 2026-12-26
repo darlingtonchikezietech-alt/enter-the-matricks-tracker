@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 21:58Z** · `claude-code-dartonx-pc` · T-0075 · _complete_ · commits: 6936be4
+  Pause panel: a thumbstick click asks 'go to main menu?', a second click leaves; any other choice goes back. The world stays paused until the title loads and an abandoned level records no result.
+  Verified: 107/107 automation tests on the combined local tree, including new Interruptions.PauseToMainMenu
+  Remaining: Owner to try it in the headset. Stacked on t-0072: merge that first.
 - **2026-12-26 21:57Z** · `claude-code-dartonx-pc` · T-0075 · _claim_
   Claimed T-0075: Main menu option on the pause panel
 - **2026-12-26 21:52Z** · `claude-code-dartonx-pc` · T-0074 · _complete_ · commits: b89af42
@@ -112,7 +116,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Quest 3 device check: Meta_Quest_3 profile selected, 72 Hz held, Touch Plus controls all respond (owner retest). Recenter via system recenter only; in-game Recenter/Forward need a pause screen.
   Verified: VrApi logcat FPS samples, device ETM.log, owner control retest on Quest 3 2026-12-26
   Remaining: Pause screen with Recenter/Forward buttons; Quest 2 install under T-0057
-- **2026-11-18 22:34Z** · `claude-code-dartonx-pc` · T-0047 · _claim_
-  Claimed T-0047: Verify on a physical Quest 3 or 3S: install, tracking, Touch Plus input, 72 Hz, short combat test (P-31)
 
-_106 older entries in `tracking/reports/`._
+_107 older entries in `tracking/reports/`._
