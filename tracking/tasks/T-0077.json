@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "bosses",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -22,6 +22,12 @@
     "Damage, timing and health are unchanged"
   ],
   "description": "Owner headset feedback 2026-12-26: the boss tried to attack but no attack was ever seen, and he just disappeared when beaten. Attacks dealt damage with nothing drawn.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T22:04:20Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

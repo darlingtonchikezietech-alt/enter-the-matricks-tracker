@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 22:04Z** · `claude-code-dartonx-pc` · T-0077 · _claim_
+  Claimed T-0077: Gatebreaker: visible attacks and death explosion
 - **2026-12-26 22:02Z** · `claude-code-dartonx-pc` · T-0076 · _complete_ · commits: c7a1b38
   The whole pod comes back 4 s after the last shot while some are left, or 5 s after running empty. Every shot restarts the wait.
   Verified: 107/107 automation tests on the combined local tree
@@ -112,9 +114,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 16:03Z** · `owner` · T-0047 · _review_
   Approved. Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-26 16:03Z** · `claude-code-dartonx-pc` · T-0059 · _complete_ · commits: baa74c1
-  Pause panel: menu button shows a world-space panel in front of the head naming the reason (menu, controller lost, headset off, system) with the resume countdown. Buttons drive it while the world is paused: trigger resumes, A/X recenters, B/Y Forward re-anchors. Nothing reaches the rig while paused; held buttons do not fire on resume.
-  Verified: 90/90 automation tests (new ETM.Input.Router.PausePanelButtons, ETM.Platform.Interruptions.PausePanel); packaged APK installed on Quest 3; owner confirmed Resume, Recenter and Forward work in the headset 2026-12-26
-  Remaining: None
 
-_109 older entries in `tracking/reports/`._
+_110 older entries in `tracking/reports/`._
