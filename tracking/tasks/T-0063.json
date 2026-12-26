@@ -1,0 +1,24 @@
+{
+  "id": "T-0063",
+  "title": "Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD",
+  "milestone": "M2",
+  "area": "input",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/Input/**",
+    "Source/ETM/UI/**",
+    "Source/ETM/Player/**"
+  ],
+  "acceptance": [
+    "B fires the right pod and Y the left in both control schemes; confirm only while a prompt is shown",
+    "Nothing fires while paused (pause panel keeps A/X and B/Y)",
+    "HUD shows missiles left per pod and the lock reticle",
+    "Automation tests for the mapping"
+  ],
+  "description": "From P-35. Owner chose B/Y on 2026-12-26.",
+  "assignee": null,
+  "history": []
+}
