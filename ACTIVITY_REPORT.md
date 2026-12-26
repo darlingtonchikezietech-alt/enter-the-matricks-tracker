@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 21:51Z** · `claude-code-dartonx-pc` · T-0074 · _claim_
+  Claimed T-0074: Bring the Gatebreaker out at the end of Level 1's stand-in waves
 - **2026-12-26 21:50Z** · `claude-code-dartonx-pc` · T-0073 · _claim_
   Claimed T-0073: Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm
 - **2026-12-26 21:50Z** · `claude-code-dartonx-pc` · T-0067 · _complete_ · commits: 68b163e
@@ -110,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Enemies die in a small explosion (flash plus debris, sized to the enemy, self-removing; bosses opt out). Needle Drones drift around their hover point (sideways, up/down, a little in/out as the rig sees them), each with its own pattern, slower during the warning. Branch stacked on t-0020.
   Verified: All 88 ETM tests pass (new: drone drift sweep/zone/never-still, burst spawn/flash/cleanup/pool reuse); APK installed on the Quest 3. Owner headset check pending.
   Remaining: Owner headset check
-- **2026-11-18 20:53Z** · `claude-code-dartonx-pc` · T-0058 · _claim_
-  Owner's third headset feedback
 
-_102 older entries in `tracking/reports/`._
+_103 older entries in `tracking/reports/`._

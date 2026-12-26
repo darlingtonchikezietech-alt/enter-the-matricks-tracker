@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "encounters",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -17,6 +17,12 @@
     "Its death completes the level"
   ],
   "description": "Owner request in the headset, 2026-12-26: 'for end of level one, should bring him out so that I can test him out'. Uses the existing prototype boss (T-0021) and the stand-in waves; the full schedule is still T-0026.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T21:51:39Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
