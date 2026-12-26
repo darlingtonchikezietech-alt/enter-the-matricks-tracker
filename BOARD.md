@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T17:59:37Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T17:59:41Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 37/66 done (56%) · todo: 25 · in_progress: 1 · review: 2 · blocked: 1 · done: 37
+**Progress:** 37/66 done (56%) · todo: 24 · in_progress: 2 · review: 2 · blocked: 1 · done: 37
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -17,12 +17,14 @@ _Generated 2026-12-26T17:59:37Z by `tools/agent.py render`. Do not edit by hand.
 
 | Task | Agent | Since | Last heartbeat | Stale? |
 |---|---|---|---|---|
+| T-0060 P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures | claude-code-dartonx-pc | 2026-12-26T17:59:41Z | 2026-12-26T17:59:41Z |  |
 | T-0066 Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | claude-code-dartonx-pc | 2026-12-26T17:30:07Z | 2026-12-26T17:30:07Z |  |
 
-## In Progress (1)
+## In Progress (2)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
+| T-0060 | 1 | M2 | weapons | tracker | P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures | - | claude-code-dartonx-pc |
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 
 ## Review (2)
@@ -38,7 +40,7 @@ _Generated 2026-12-26T17:59:37Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (25)
+## Todo (24)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -50,7 +52,6 @@ _Generated 2026-12-26T17:59:37Z by `tools/agent.py render`. Do not edit by hand.
 | T-0057 🟢 ready | 1 | M1 | platform | game | Deploy the packaged build to a physical Quest 2: install, 72 Hz, tracking, input (split from T-0006) | - |  |
 | T-0025 | 1 | M2 | qa | tracker | M2 gate: vertical slice validated on hardware | T-0020, T-0021, T-0022, T-0023, T-0024, T-0019 |  |
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
-| T-0060 🟢 ready | 1 | M2 | weapons | tracker | P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures | - |  |
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
 | T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |

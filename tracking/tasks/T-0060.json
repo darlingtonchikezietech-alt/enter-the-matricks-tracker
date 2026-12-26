@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "weapons",
   "repo": "tracker",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -17,6 +17,12 @@
     "Gatebreaker and Conductor cores still 2-3 exposures at 70% accuracy, or missile numbers adjusted in the bible"
   ],
   "description": "From P-35. Numbers in bible section 5 are provisional until this passes.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T17:59:41Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
