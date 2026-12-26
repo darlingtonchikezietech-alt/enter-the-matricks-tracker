@@ -1,0 +1,24 @@
+{
+  "id": "T-0073",
+  "title": "Five missiles per arm (was two)",
+  "milestone": "M2",
+  "area": "gameplay",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [
+    "T-0064"
+  ],
+  "paths": [
+    "Source/ETM/Weapons/**",
+    "Source/ETM/UI/**"
+  ],
+  "acceptance": [
+    "Each pod holds 5 missiles and reads MSL 5 when full",
+    "Reload stays one missile every 7 s",
+    "Owner decides the boss health that goes with it"
+  ],
+  "description": "Owner request in the headset, 2026-12-26: 'I want the missile to be 5, before it finishes'. Depends on T-0064, whose tests count missiles. balance_sim: with 5 per arm at 300 damage the Gatebreaker core falls in one opening, so boss health needs an owner decision before the bible and sim change.",
+  "assignee": null,
+  "history": []
+}
