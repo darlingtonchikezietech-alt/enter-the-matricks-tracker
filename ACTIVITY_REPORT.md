@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 17:36Z** · `owner` · T-0062 · _review_
+  Approved. Owner answered 'Yeah, man.' in chat on 2026-12-26 when asked whether they approve the guided missile. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 17:30Z** · `claude-code-dartonx-pc` · T-0066 · _claim_
   Claimed T-0066: Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art)
 - **2026-12-26 17:29Z** · `claude-code-dartonx-pc` · T-0062 · _complete_ · commits: f0a5b28
@@ -107,7 +109,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Closing: fix shipped in T-0055 (9586ea3, PR #21)
 - **2026-11-18 08:25Z** · `owner` · T-0054 · _review_
   Approved. Approved by the owner in chat after the headset tests; merged via PR #21. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-11-18 08:25Z** · `owner` · T-0053 · _review_
-  Approved. Approved by the owner in chat after the headset tests; merged via PR #21. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_81 older entries in `tracking/reports/`._
+_82 older entries in `tracking/reports/`._

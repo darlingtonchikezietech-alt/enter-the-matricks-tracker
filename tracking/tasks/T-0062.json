@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "weapons",
   "repo": "game",
-  "status": "review",
+  "status": "done",
   "priority": 1,
   "depends_on": [
     "T-0061"
@@ -32,6 +32,12 @@
       "time": "2026-12-26T17:29:08Z",
       "agent": "claude-code-dartonx-pc",
       "event": "completed"
+    },
+    {
+      "time": "2026-12-26T17:36:33Z",
+      "agent": "owner",
+      "event": "approved",
+      "note": "Owner answered 'Yeah, man.' in chat on 2026-12-26 when asked whether they approve the guided missile. Recorded on the owner's behalf by claude-code-dartonx-pc."
     }
   ],
   "result": {
