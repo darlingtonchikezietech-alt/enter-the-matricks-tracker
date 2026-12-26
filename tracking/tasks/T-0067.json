@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "gameplay",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [
     "T-0064"
@@ -27,6 +27,19 @@
       "time": "2026-12-26T21:34:35Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T21:50:47Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "GetAimPoint() returns the Gatebreaker's open core, chamber or node; lock, homing and reticle use it",
+    "commits": "68b163e",
+    "verification": "106/106 automation tests on the combined local tree, incl. ETM.Bosses.Gatebreaker.MissilesHitTheOpenTarget",
+    "remaining": "Owner to confirm against the boss in the headset",
+    "next": "",
+    "completed_at": "2026-12-26T21:50:47Z"
+  }
 }
