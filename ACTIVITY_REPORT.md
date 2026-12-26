@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 16:03Z** · `claude-code-dartonx-pc` · T-0059 · _complete_ · commits: baa74c1
+  Pause panel: menu button shows a world-space panel in front of the head naming the reason (menu, controller lost, headset off, system) with the resume countdown. Buttons drive it while the world is paused: trigger resumes, A/X recenters, B/Y Forward re-anchors. Nothing reaches the rig while paused; held buttons do not fire on resume.
+  Verified: 90/90 automation tests (new ETM.Input.Router.PausePanelButtons, ETM.Platform.Interruptions.PausePanel); packaged APK installed on Quest 3; owner confirmed Resume, Recenter and Forward work in the headset 2026-12-26
+  Remaining: None
 - **2026-12-26 15:53Z** · `claude-code-dartonx-pc` · T-0059 · _claim_
   Claimed T-0059: Pause screen: panel with Resume, Recenter and Forward re-anchor, reason and resume countdown
 - **2026-12-26 15:48Z** · `claude-code-dartonx-pc` · T-0047 · _complete_ · commits: e95b786
@@ -110,7 +114,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Verified: Built on UE 5.8.4, zero errors and warnings; all 78 ETM tests pass, 2 new (ETM.Core.Sandbox.*) using FTestWorldWrapper: the default game mode is the sandbox and does not build the range in non-Entry worlds; BuildSandbox gives an objective ahead and below the eye, three valid entrances, one light without shadows, more than 15 range actors; enemies arrive within 10 s of real world ticks; a rig failure retries by itself and restores the rig; building twice is a no-op. Not yet seen in VR Preview or on a headset.
   Remaining: Placeholder grey shapes on default materials; no sky or ambient light, so faces away from the light are dark. The local editor-rewritten DefaultEngine.ini on the build PC also needs GlobalDefaultGameMode set to the sandbox (done locally, not committed). Real arenas replace the range (T-0020/T-0027); the campaign flow (T-0031) will set its own game mode. Branch agent/claude-code-dartonx-pc/t-0053 needs a PR.
   Next: Review T-0053. Then T-0006: package this as the first APK once the engine's Android target is installed.
-- **2026-11-18 00:21Z** · `claude-code-dartonx-pc` · T-0053 · _claim_
-  Claimed T-0053: Sandbox game mode: rig pawn, floor and distance markers, practice encounter (first playable for VR Preview and the first APK)
 
-_69 older entries in `tracking/reports/`._
+_70 older entries in `tracking/reports/`._
