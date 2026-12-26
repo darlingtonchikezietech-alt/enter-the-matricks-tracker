@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T21:51:39Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T21:52:13Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 38/74 done (51%) · todo: 24 · in_progress: 3 · review: 8 · blocked: 1 · done: 38
+**Progress:** 38/74 done (51%) · todo: 24 · in_progress: 2 · review: 9 · blocked: 1 · done: 38
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -18,18 +18,16 @@ _Generated 2026-12-26T21:51:39Z by `tools/agent.py render`. Do not edit by hand.
 | Task | Agent | Since | Last heartbeat | Stale? |
 |---|---|---|---|---|
 | T-0066 Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | claude-code-dartonx-pc | 2026-12-26T17:30:07Z | 2026-12-26T17:30:07Z |  |
-| T-0073 Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm | claude-code-dartonx-pc | 2026-12-26T21:50:56Z | 2026-12-26T21:50:56Z |  |
 | T-0074 Bring the Gatebreaker out at the end of Level 1's stand-in waves | claude-code-dartonx-pc | 2026-12-26T21:51:39Z | 2026-12-26T21:51:39Z |  |
 
-## In Progress (3)
+## In Progress (2)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
-| T-0073 | 1 | M2 | gameplay | game | Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm | T-0064 | claude-code-dartonx-pc |
 | T-0074 | 1 | M2 | encounters | game | Bring the Gatebreaker out at the end of Level 1's stand-in waves | - | claude-code-dartonx-pc |
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 
-## Review (8)
+## Review (9)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -40,6 +38,7 @@ _Generated 2026-12-26T21:51:39Z by `tools/agent.py render`. Do not edit by hand.
 | T-0069 | 1 | M2 | enemies | game | Siphons latch on top of the junction, in view, instead of hidden behind it | - | claude-code-dartonx-pc |
 | T-0071 | 1 | M2 | ui | game | Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked | - | claude-code-dartonx-pc |
 | T-0072 | 1 | M2 | input | game | Trigger beats grip: a firm hold never stops a cannon from firing | - | claude-code-dartonx-pc |
+| T-0073 | 1 | M2 | gameplay | game | Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm | T-0064 | claude-code-dartonx-pc |
 | T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
@@ -62,7 +61,7 @@ _Generated 2026-12-26T21:51:39Z by `tools/agent.py render`. Do not edit by hand.
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
-| T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
+| T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 |  |

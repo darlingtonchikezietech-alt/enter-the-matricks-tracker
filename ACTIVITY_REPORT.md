@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 21:52Z** · `claude-code-dartonx-pc` · T-0073 · _complete_ · commits: 90a8a4c
+  Five missiles per arm at 50 m/s (turn 300 deg/s); one back every 7 s while some are left, all five 10 s after running empty; cyan L and magenta R locks matching the gun labels
+  Verified: 106/106 automation tests on the combined local tree; owner confirmed homing and speed in the headset
+  Remaining: Owner to check the full reload and lock colours in the headset. Boss core health with 5 missiles needs an owner decision; the bible table and balance_sim still say 2 missiles, 25 m/s
 - **2026-12-26 21:51Z** · `claude-code-dartonx-pc` · T-0074 · _claim_
   Claimed T-0074: Bring the Gatebreaker out at the end of Level 1's stand-in waves
 - **2026-12-26 21:50Z** · `claude-code-dartonx-pc` · T-0073 · _claim_
@@ -108,9 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner played the build on Quest 3 and approved in chat. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-11-18 22:19Z** · `owner` · T-0020 · _review_
   Approved. Owner played the build on Quest 3 and approved in chat. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-11-18 21:05Z** · `claude-code-dartonx-pc` · T-0058 · _complete_ · commits: 0815b53
-  Enemies die in a small explosion (flash plus debris, sized to the enemy, self-removing; bosses opt out). Needle Drones drift around their hover point (sideways, up/down, a little in/out as the rig sees them), each with its own pattern, slower during the warning. Branch stacked on t-0020.
-  Verified: All 88 ETM tests pass (new: drone drift sweep/zone/never-still, burst spawn/flash/cleanup/pool reuse); APK installed on the Quest 3. Owner headset check pending.
-  Remaining: Owner headset check
 
-_103 older entries in `tracking/reports/`._
+_104 older entries in `tracking/reports/`._

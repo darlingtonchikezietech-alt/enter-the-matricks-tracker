@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "gameplay",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [
     "T-0064"
@@ -27,6 +27,19 @@
       "time": "2026-12-26T21:50:56Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T21:52:13Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Five missiles per arm at 50 m/s (turn 300 deg/s); one back every 7 s while some are left, all five 10 s after running empty; cyan L and magenta R locks matching the gun labels",
+    "commits": "90a8a4c",
+    "verification": "106/106 automation tests on the combined local tree; owner confirmed homing and speed in the headset",
+    "remaining": "Owner to check the full reload and lock colours in the headset. Boss core health with 5 missiles needs an owner decision; the bible table and balance_sim still say 2 missiles, 25 m/s",
+    "next": "",
+    "completed_at": "2026-12-26T21:52:13Z"
+  }
 }
