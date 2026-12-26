@@ -8,7 +8,8 @@
   "priority": 1,
   "depends_on": [],
   "paths": [
-    "Source/ETM/UI/**"
+    "Source/ETM/UI/**",
+    "Source/ETM/Input/**"
   ],
   "acceptance": [
     "An overheated cannon shows OVERHEAT and the seconds left",
