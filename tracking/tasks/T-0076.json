@@ -1,0 +1,21 @@
+{
+  "id": "T-0076",
+  "title": "Full missile reload in 5 seconds",
+  "milestone": "M2",
+  "area": "weapons",
+  "repo": "game",
+  "status": "todo",
+  "priority": 2,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/Weapons/Missile*",
+    "Source/ETM/Weapons/Tests/MissileTest.cpp"
+  ],
+  "acceptance": [
+    "An arm fired empty gets all five missiles back together after 5 seconds",
+    "A part-used arm still regains one every 7 seconds"
+  ],
+  "description": "Owner headset feedback 2026-12-26: the 10 second full reload from T-0073 is too long.",
+  "assignee": null,
+  "history": []
+}
