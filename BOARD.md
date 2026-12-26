@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-26T18:02:25Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T18:06:20Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 37/67 done (55%) · todo: 25 · in_progress: 1 · review: 3 · blocked: 1 · done: 37
+**Progress:** 37/68 done (54%) · todo: 26 · in_progress: 1 · review: 3 · blocked: 1 · done: 37
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 13 | 23 | `██████░░░░` |
+| M2 | 13 | 24 | `█████░░░░░` |
 | M3 | 3 | 8 | `████░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -39,7 +39,7 @@ _Generated 2026-12-26T18:02:25Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (25)
+## Todo (26)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -53,6 +53,7 @@ _Generated 2026-12-26T18:02:25Z by `tools/agent.py render`. Do not edit by hand.
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
 | T-0067 | 1 | M2 | gameplay | game | Missiles lock and home on the boss's open target instead of its immune hull | T-0064 |  |
+| T-0068 🟢 ready | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
 | T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |

@@ -1,0 +1,21 @@
+{
+  "id": "T-0068",
+  "title": "HUD keeps a warning on Siphons while they drain the objective",
+  "milestone": "M2",
+  "area": "ui",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/UI/**"
+  ],
+  "acceptance": [
+    "A draining Siphon shows a marker, and an edge arrow when off view, until it is killed or staggered",
+    "Incoming attack warnings still rank first",
+    "Secondary text is not hidden by a drain"
+  ],
+  "description": "Headset feedback 2026-12-26: POWER counted down with nothing visible. The latch warning ended exactly when the drain began.",
+  "assignee": null,
+  "history": []
+}
