@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-26T16:20:55Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T16:20:56Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 34/64 done (53%) · todo: 28 · in_progress: 1 · review: 0 · blocked: 1 · done: 34
+**Progress:** 34/65 done (52%) · todo: 29 · in_progress: 1 · review: 0 · blocked: 1 · done: 34
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 11 | 20 | `██████░░░░` |
+| M2 | 11 | 21 | `█████░░░░░` |
 | M3 | 2 | 8 | `██░░░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -31,7 +31,7 @@ _Generated 2026-12-26T16:20:55Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (28)
+## Todo (29)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -47,6 +47,7 @@ _Generated 2026-12-26T16:20:55Z by `tools/agent.py render`. Do not edit by hand.
 | T-0061 🟢 ready | 1 | M2 | weapons | game | Missile lock-on: hold a cannon's aim on an enemy 0.5 s to lock, break after 0.3 s off target | - |  |
 | T-0062 🟢 ready | 1 | M2 | weapons | game | Guided missile: pod with 2 missiles per arm, homing or straight flight, impact explosion with splash, 7 s auto reload | - |  |
 | T-0063 🟢 ready | 1 | M2 | input | game | Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD | - |  |
+| T-0065 🟢 ready | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | - |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
 | T-0064 🟢 ready | 2 | M2 | vfx | game | Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | - |  |
 | T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |

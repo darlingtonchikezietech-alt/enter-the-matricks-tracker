@@ -1,0 +1,20 @@
+{
+  "id": "T-0065",
+  "title": "Headset playtest of the guided missiles on Quest 3",
+  "milestone": "M2",
+  "area": "qa",
+  "repo": "tracker",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "docs/reports/missile-playtest.md"
+  ],
+  "acceptance": [
+    "Owner plays both levels with missiles on Quest 3",
+    "Lock-on, homing, splash and reload feel right, or changes are logged"
+  ],
+  "description": "From P-35.",
+  "assignee": null,
+  "history": []
+}
