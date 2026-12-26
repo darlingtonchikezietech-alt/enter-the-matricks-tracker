@@ -11,7 +11,8 @@
   ],
   "paths": [
     "Source/ETM/Weapons/**",
-    "Source/ETM/Player/**"
+    "Source/ETM/Player/**",
+    "Source/ETM/Enemies/**"
   ],
   "acceptance": [
     "Locked missile homes with a limited turn rate; unlocked flies straight; 25 m/s; detonates on impact or after 60 m",
