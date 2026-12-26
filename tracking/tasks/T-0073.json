@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "gameplay",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0064"
@@ -21,6 +21,12 @@
     "Left lock cyan and [L LOCK], right lock magenta and [R LOCK]; each gun label matches its lock"
   ],
   "description": "Owner request in the headset, 2026-12-26: 'I want the missile to be 5, before it finishes'. Depends on T-0064, whose tests count missiles. balance_sim: with 5 per arm at 300 damage the Gatebreaker core falls in one opening, so boss health needs an owner decision before the bible and sim change.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T21:50:56Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

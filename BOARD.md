@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T21:50:47Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T21:50:56Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 38/73 done (52%) · todo: 25 · in_progress: 1 · review: 8 · blocked: 1 · done: 38
+**Progress:** 38/73 done (52%) · todo: 24 · in_progress: 2 · review: 8 · blocked: 1 · done: 38
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -18,11 +18,13 @@ _Generated 2026-12-26T21:50:47Z by `tools/agent.py render`. Do not edit by hand.
 | Task | Agent | Since | Last heartbeat | Stale? |
 |---|---|---|---|---|
 | T-0066 Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | claude-code-dartonx-pc | 2026-12-26T17:30:07Z | 2026-12-26T17:30:07Z |  |
+| T-0073 Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm | claude-code-dartonx-pc | 2026-12-26T21:50:56Z | 2026-12-26T21:50:56Z |  |
 
-## In Progress (1)
+## In Progress (2)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
+| T-0073 | 1 | M2 | gameplay | game | Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm | T-0064 | claude-code-dartonx-pc |
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 
 ## Review (8)
@@ -44,7 +46,7 @@ _Generated 2026-12-26T21:50:47Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (25)
+## Todo (24)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -57,9 +59,8 @@ _Generated 2026-12-26T21:50:47Z by `tools/agent.py render`. Do not edit by hand.
 | T-0025 | 1 | M2 | qa | tracker | M2 gate: vertical slice validated on hardware | T-0020, T-0021, T-0022, T-0023, T-0024, T-0019 |  |
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
-| T-0073 🟢 ready | 1 | M2 | gameplay | game | Five missiles per arm (was two), flying twice as fast | T-0064 |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
-| T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
+| T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 |  |
