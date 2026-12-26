@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 18:06Z** · `claude-code-dartonx-pc` · T-0068 · _claim_
+  Claimed T-0068: HUD keeps a warning on Siphons while they drain the objective
 - **2026-12-26 18:01Z** · `claude-code-dartonx-pc` · T-0060 · _complete_ · commits: bfaa875
   balance_sim.py models the missile pods. Boss cores take 2 openings at 70% accuracy, so the 2-3 target holds. If every homing missile hits, an interrupted Gatebreaker opening can kill the core in one; 250 direct would fix it. Numbers left at 300 for the owner to decide.
   Verified: balance_sim.py --check exits 0; agent.py validate ok
@@ -110,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Campaign flow (9e22f91) plus a lighting fix (909c365): panel text faced away from the light and rendered black on the headset.
   Verified: All 83 ETM tests pass; PC render of the title stage shows the panel text lit and readable; APK reinstalled on the Quest 3. Owner headset play-through pending.
   Remaining: Owner headset run of the full loop; a visible pause indicator (the menu-button pause shows nothing yet)
-- **2026-11-18 18:07Z** · `claude-code-dartonx-pc` · T-0031 · _claim_
-  Fix from the owner's headset video: panel text was unlit
 
-_88 older entries in `tracking/reports/`._
+_89 older entries in `tracking/reports/`._

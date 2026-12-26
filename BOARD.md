@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T18:06:20Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T18:06:25Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 37/68 done (54%) · todo: 26 · in_progress: 1 · review: 3 · blocked: 1 · done: 37
+**Progress:** 37/68 done (54%) · todo: 25 · in_progress: 2 · review: 3 · blocked: 1 · done: 37
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -18,11 +18,13 @@ _Generated 2026-12-26T18:06:20Z by `tools/agent.py render`. Do not edit by hand.
 | Task | Agent | Since | Last heartbeat | Stale? |
 |---|---|---|---|---|
 | T-0066 Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | claude-code-dartonx-pc | 2026-12-26T17:30:07Z | 2026-12-26T17:30:07Z |  |
+| T-0068 HUD keeps a warning on Siphons while they drain the objective | claude-code-dartonx-pc | 2026-12-26T18:06:25Z | 2026-12-26T18:06:25Z |  |
 
-## In Progress (1)
+## In Progress (2)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
+| T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 
 ## Review (3)
@@ -39,7 +41,7 @@ _Generated 2026-12-26T18:06:20Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (26)
+## Todo (25)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -53,7 +55,6 @@ _Generated 2026-12-26T18:06:20Z by `tools/agent.py render`. Do not edit by hand.
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
 | T-0067 | 1 | M2 | gameplay | game | Missiles lock and home on the boss's open target instead of its immune hull | T-0064 |  |
-| T-0068 🟢 ready | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - |  |
 | T-0024 🟢 ready | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 |  |
 | T-0049 🟢 ready | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
