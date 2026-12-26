@@ -10,7 +10,9 @@
   "paths": [
     "Tools/LevelGen/**",
     "Content/ETM/Maps/**",
-    "Content/ETM/Environments/Greybox/**"
+    "Content/ETM/Environments/Greybox/**",
+    "Source/ETM/Core/Game/Tests/**",
+    ".gitignore"
   ],
   "acceptance": [
     "Both arenas use a shared colour palette: structure, hazard, objective, enemy entrances and lane landmarks are told apart by colour",
