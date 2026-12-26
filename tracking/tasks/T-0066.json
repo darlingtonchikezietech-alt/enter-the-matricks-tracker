@@ -1,0 +1,23 @@
+{
+  "id": "T-0066",
+  "title": "Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art)",
+  "milestone": "M2",
+  "area": "environment",
+  "repo": "game",
+  "status": "todo",
+  "priority": 2,
+  "depends_on": [],
+  "paths": [
+    "Tools/LevelGen/**",
+    "Content/ETM/Maps/**",
+    "Content/ETM/Environments/Greybox/**"
+  ],
+  "acceptance": [
+    "Both arenas use a shared colour palette: structure, hazard, objective, enemy entrances and lane landmarks are told apart by colour",
+    "Glowing accents and a tinted sky backdrop, no real-time shadows, at most a few movable lights",
+    "Level layout tests still pass and the Quest build holds 72 Hz"
+  ],
+  "description": "Owner asked on 2026-12-26 for colour before the M4 art stage so the greybox is easier to read in the headset. Placeholder only: final environment art is T-0035.",
+  "assignee": null,
+  "history": []
+}
