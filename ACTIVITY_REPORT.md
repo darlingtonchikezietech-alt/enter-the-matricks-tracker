@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 18:29Z** · `claude-code-dartonx-pc` · T-0071 · _claim_
+  Claimed T-0071: Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked
 - **2026-12-26 18:23Z** · `claude-code-dartonx-pc` · T-0070 · _complete_ · commits: 00bad44
   Objective line starts blank instead of showing the engine's default Text.
   Verified: Builds; 103/103 automation tests on the combined local tree. No test checks the blank label itself
@@ -110,9 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Quest 2 deploy check (new task)
 - **2026-11-18 18:55Z** · `owner` · T-0056 · _review_
   Approved. Owner checked the changes on the Quest 3 and approved in chat. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-11-18 18:53Z** · `claude-code-dartonx-pc` · T-0056 · _complete_ · commits: 9be1ed2
-  Faster stand-in spawns (gaps 1.5-2.5 s, shorter slots), drones from left and right, muzzle flash 40 cm past the muzzle at half size, dimmer and at most every 0.25 s, cannon mounts 65 cm to each side. Branch stacked on t-0031.
-  Verified: All 83 ETM tests pass (new: rapid-fire flash rate/position, stand-in spawn gaps and drone lanes); APK installed on the Quest 3. Owner headset check pending.
-  Remaining: Owner headset check
 
-_94 older entries in `tracking/reports/`._
+_95 older entries in `tracking/reports/`._
