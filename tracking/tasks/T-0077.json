@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "bosses",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -29,6 +29,19 @@
       "time": "2026-12-26T22:04:20Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T22:08:57Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Furnace: warning, glow, rising pings and a fireball that arrives as the damage lands. Artillery: warning, barrel, arcing shell. Interrupts burst the shot. Death: a chain of explosions, then one large blast, and the results panel waits for it. Damage, timing and health unchanged.",
+    "commits": "edaeba2",
+    "verification": "108/108 automation tests on the combined local tree, including new Gatebreaker.AttacksAndDeathAreSeen",
+    "remaining": "Owner to judge the look in the headset. Stacked on t-0074 and t-0067: merge those first. Placeholder shapes and tones until T-0034 and T-0036.",
+    "next": "",
+    "completed_at": "2026-12-26T22:08:57Z"
+  }
 }

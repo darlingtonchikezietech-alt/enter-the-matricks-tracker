@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 22:08Z** · `claude-code-dartonx-pc` · T-0077 · _complete_ · commits: edaeba2
+  Furnace: warning, glow, rising pings and a fireball that arrives as the damage lands. Artillery: warning, barrel, arcing shell. Interrupts burst the shot. Death: a chain of explosions, then one large blast, and the results panel waits for it. Damage, timing and health unchanged.
+  Verified: 108/108 automation tests on the combined local tree, including new Gatebreaker.AttacksAndDeathAreSeen
+  Remaining: Owner to judge the look in the headset. Stacked on t-0074 and t-0067: merge those first. Placeholder shapes and tones until T-0034 and T-0036.
 - **2026-12-26 22:04Z** · `claude-code-dartonx-pc` · T-0077 · _claim_
   Claimed T-0077: Gatebreaker: visible attacks and death explosion
 - **2026-12-26 22:02Z** · `claude-code-dartonx-pc` · T-0076 · _complete_ · commits: c7a1b38
@@ -112,7 +116,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Claimed T-0027: Level 2 arena greybox
 - **2026-12-26 16:03Z** · `owner` · T-0059 · _review_
   Approved. Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-26 16:03Z** · `owner` · T-0047 · _review_
-  Approved. Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_110 older entries in `tracking/reports/`._
+_111 older entries in `tracking/reports/`._
