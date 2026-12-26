@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 16:03Z** · `owner` · T-0059 · _review_
+  Approved. Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 16:03Z** · `owner` · T-0047 · _review_
   Approved. Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 16:03Z** · `claude-code-dartonx-pc` · T-0059 · _complete_ · commits: baa74c1
@@ -109,7 +111,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Next: Review with T-0053 (same branch).
 - **2026-11-18 00:38Z** · `claude-code-dartonx-pc` · T-0054 · _claim_
   Done on the T-0053 branch
-- **2026-11-18 00:37Z** · `claude-code-dartonx-pc` · T-0006 · _claim_
-  Packaging the T-0053 sandbox for the connected Quest 3; Quest 2 not attached
 
-_71 older entries in `tracking/reports/`._
+_72 older entries in `tracking/reports/`._
