@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-26T18:22:52Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-26T18:23:14Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 37/70 done (53%) · todo: 25 · in_progress: 2 · review: 5 · blocked: 1 · done: 37
+**Progress:** 37/70 done (53%) · todo: 25 · in_progress: 1 · review: 6 · blocked: 1 · done: 37
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -18,16 +18,14 @@ _Generated 2026-12-26T18:22:52Z by `tools/agent.py render`. Do not edit by hand.
 | Task | Agent | Since | Last heartbeat | Stale? |
 |---|---|---|---|---|
 | T-0066 Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | claude-code-dartonx-pc | 2026-12-26T17:30:07Z | 2026-12-26T17:30:07Z |  |
-| T-0070 HUD: remove the stray word Text from the rig frame | claude-code-dartonx-pc | 2026-12-26T18:22:52Z | 2026-12-26T18:22:52Z |  |
 
-## In Progress (2)
+## In Progress (1)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
-| T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
 
-## Review (5)
+## Review (6)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -36,6 +34,7 @@ _Generated 2026-12-26T18:22:52Z by `tools/agent.py render`. Do not edit by hand.
 | T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0069 | 1 | M2 | enemies | game | Siphons latch on top of the junction, in view, instead of hidden behind it | - | claude-code-dartonx-pc |
 | T-0064 | 2 | M2 | vfx | game | Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | T-0062 | claude-code-dartonx-pc |
+| T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
 

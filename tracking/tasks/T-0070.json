@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "ui",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -20,6 +20,19 @@
       "time": "2026-12-26T18:22:52Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-26T18:23:14Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Objective line starts blank instead of showing the engine's default Text.",
+    "commits": "00bad44",
+    "verification": "Builds; 103/103 automation tests on the combined local tree. No test checks the blank label itself",
+    "remaining": "Owner to confirm in the headset",
+    "next": "",
+    "completed_at": "2026-12-26T18:23:14Z"
+  }
 }

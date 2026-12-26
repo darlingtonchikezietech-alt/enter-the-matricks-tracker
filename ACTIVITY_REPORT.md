@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 18:23Z** · `claude-code-dartonx-pc` · T-0070 · _complete_ · commits: 00bad44
+  Objective line starts blank instead of showing the engine's default Text.
+  Verified: Builds; 103/103 automation tests on the combined local tree. No test checks the blank label itself
+  Remaining: Owner to confirm in the headset
 - **2026-12-26 18:22Z** · `claude-code-dartonx-pc` · T-0070 · _claim_
   Claimed T-0070: HUD: remove the stray word Text from the rig frame
 - **2026-12-26 18:22Z** · `claude-code-dartonx-pc` · T-0069 · _complete_ · commits: 10496b4
@@ -110,7 +114,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Faster stand-in spawns (gaps 1.5-2.5 s, shorter slots), drones from left and right, muzzle flash 40 cm past the muzzle at half size, dimmer and at most every 0.25 s, cannon mounts 65 cm to each side. Branch stacked on t-0031.
   Verified: All 83 ETM tests pass (new: rapid-fire flash rate/position, stand-in spawn gaps and drone lanes); APK installed on the Quest 3. Owner headset check pending.
   Remaining: Owner headset check
-- **2026-11-18 18:48Z** · `claude-code-dartonx-pc` · T-0056 · _claim_
-  Owner asked to fix all three
 
-_93 older entries in `tracking/reports/`._
+_94 older entries in `tracking/reports/`._
