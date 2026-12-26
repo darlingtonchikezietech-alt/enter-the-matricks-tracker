@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "level",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -19,6 +19,12 @@
     "Junction in lower foreground"
   ],
   "description": "Brought forward ahead of the M2 gate at the owner's request on 2026-12-26 (stage 2 still ran on the flat practice range). Greybox only: layout per bible section 10, stand-in waves until the Level 2 schedule (T-0029). Dependency on T-0025 dropped for the greybox; the M2 gate still validates it.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-26T16:05:13Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

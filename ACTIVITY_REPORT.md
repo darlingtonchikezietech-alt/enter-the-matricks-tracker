@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 16:05Z** · `claude-code-dartonx-pc` · T-0027 · _claim_
+  Claimed T-0027: Level 2 arena greybox
 - **2026-12-26 16:03Z** · `owner` · T-0059 · _review_
   Approved. Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 16:03Z** · `owner` · T-0047 · _review_
@@ -109,7 +111,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Verified: Android arm64 Development C++ now compiles (the build reaches Gradle; Gradle then fails on Java 25, a separate toolchain issue). Editor build clean and all 78 ETM tests pass. Same branch as T-0053.
   Remaining: None for this fix. Packaging still needs JDK 21 (T-0006).
   Next: Review with T-0053 (same branch).
-- **2026-11-18 00:38Z** · `claude-code-dartonx-pc` · T-0054 · _claim_
-  Done on the T-0053 branch
 
-_72 older entries in `tracking/reports/`._
+_73 older entries in `tracking/reports/`._
