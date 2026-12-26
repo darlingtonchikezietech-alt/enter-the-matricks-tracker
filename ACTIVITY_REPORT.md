@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-26 16:21Z** · `claude-code-dartonx-pc` · T-0027 · _complete_ · commits: 21d90de
+  Level 2 greybox L2_Junction from Tools/LevelGen/make_l2_greybox.py: railway service trench left with the evacuation train beyond a safety barrier, relay shaft with the Conductor silhouette centre, power junction in the lower foreground (P-22), damaged transformer balcony and drone gantry right. Campaign plays it as Level 2 with stand-in waves; cooked.
+  Verified: 91/91 automation tests incl. new ETM.Level2.GreyboxLayout (train beyond and above barrier, every carriage visible, Conductor in view); APK installed on Quest 3; owner played stage 2 on 2026-12-26
+  Remaining: Train is static (movement and carriage counter with the Level 2 schedule, T-0029)
 - **2026-12-26 16:05Z** · `claude-code-dartonx-pc` · T-0027 · _claim_
   Claimed T-0027: Level 2 arena greybox
 - **2026-12-26 16:03Z** · `owner` · T-0059 · _review_
@@ -106,10 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Next: Review with T-0053.
 - **2026-11-18 00:41Z** · `claude-code-dartonx-pc` · T-0054 · _claim_
   Re-claimed: previous completion recorded before the commit existed
-- **2026-11-18 00:41Z** · `claude-code-dartonx-pc` · T-0054 · _complete_ · commits: 5e733a1
-  Replaced the two one-pass 'first actor' loops in UETMInterruptionSubsystem (FindRig, BindMenuButton) with a single iterator check. Clang treats -Wunreachable-code-loop-increment as an error on Android; MSVC accepted them.
-  Verified: Android arm64 Development C++ now compiles (the build reaches Gradle; Gradle then fails on Java 25, a separate toolchain issue). Editor build clean and all 78 ETM tests pass. Same branch as T-0053.
-  Remaining: None for this fix. Packaging still needs JDK 21 (T-0006).
-  Next: Review with T-0053 (same branch).
 
-_73 older entries in `tracking/reports/`._
+_74 older entries in `tracking/reports/`._
