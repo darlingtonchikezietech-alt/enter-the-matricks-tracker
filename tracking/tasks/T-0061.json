@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "weapons",
   "repo": "game",
-  "status": "review",
+  "status": "done",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -28,6 +28,12 @@
       "time": "2026-12-26T16:26:19Z",
       "agent": "claude-code-dartonx-pc",
       "event": "completed"
+    },
+    {
+      "time": "2026-12-26T17:21:51Z",
+      "agent": "owner",
+      "event": "approved",
+      "note": "Owner merged PRs 27-29 and said in chat 'Yes, do that' to approving the lock-on and starting the missile, 2026-12-26. Recorded on the owner's behalf by claude-code-dartonx-pc."
     }
   ],
   "result": {
