@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 00:55Z** · `claude-code-dartonx-pc` · T-0032 · _claim_
+  Claimed T-0032: Placeholder VO (Mara, RIG-6) and subtitles with speaker labels
 - **2026-12-27 00:54Z** · `claude-code-dartonx-pc` · T-0049 · _complete_ · commits: 0d3991a
   One shared FETMTestWorld (Source/ETM/Tests/ETMTestWorld.h) replaces ten copies and collects garbage after each world; tests on the engine's own wrapper do the same.
   Verified: 109 of 109 twice in a row on the combined local tree; the 'exceeds the budget' warning went from 2 lines to 0
@@ -110,9 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner decision: keep 300 direct damage or lower to 250 (after the T-0065 playtest)
 - **2026-12-26 17:59Z** · `claude-code-dartonx-pc` · T-0060 · _claim_
   Claimed T-0060: P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures
-- **2026-12-26 17:59Z** · `claude-code-dartonx-pc` · T-0064 · _complete_ · commits: 1a10e7f
-  UMissileFeedbackComponent per arm: launcher pod with recoil, launch flash, launch/lock/empty haptics and tones; HUD reads EMPTY; missile glows with a pooled puff trail and a fireball blast with boom; fixed missile body flying upright.
-  Verified: 100/100 automation tests incl. new ETM.Weapons.Missile.Feedback (flash, recoil, haptics per hand, dry fire, lock pulse, camera unmoved) and .Trail
-  Remaining: Not yet seen in the headset: readability at 5-45 m, loudness, and 72 Hz with effects need the owner's test
 
-_125 older entries in `tracking/reports/`._
+_126 older entries in `tracking/reports/`._
