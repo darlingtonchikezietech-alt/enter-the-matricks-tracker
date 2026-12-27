@@ -16,7 +16,13 @@
     "Source/ETM/Bosses/Gatebreaker/Tests/**",
     "Source/ETM/Weapons/Tests/**",
     "Source/ETM/Weapons/Feedback/Tests/**",
-    "Source/ETM/Input/Tests/**"
+    "Source/ETM/Input/Tests/**",
+    "Source/ETM/Tests/**",
+    "Source/ETM/UI/Tests/**",
+    "Source/ETM/Save/Tests/**",
+    "Source/ETM/Platform/Tests/**",
+    "Source/ETM/Core/Game/Tests/**",
+    "Source/ETM/Core/Flow/Tests/**"
   ],
   "acceptance": [
     "A full ETM test run logs no LogRHICore 'exceeds the budget' warning",
