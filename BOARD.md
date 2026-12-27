@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-27T00:20:39Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-27T00:20:42Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 43/77 done (56%) · todo: 24 · in_progress: 1 · review: 8 · blocked: 1 · done: 43
+**Progress:** 44/77 done (57%) · todo: 24 · in_progress: 1 · review: 7 · blocked: 1 · done: 44
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 19 | 33 | `██████░░░░` |
+| M2 | 20 | 33 | `██████░░░░` |
 | M3 | 3 | 8 | `████░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -25,7 +25,7 @@ _Generated 2026-12-27T00:20:39Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 
-## Review (8)
+## Review (7)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -35,7 +35,6 @@ _Generated 2026-12-27T00:20:39Z by `tools/agent.py render`. Do not edit by hand.
 | T-0071 | 1 | M2 | ui | game | Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked | - | claude-code-dartonx-pc |
 | T-0077 | 1 | M2 | bosses | game | Gatebreaker: visible attacks and death explosion | - | claude-code-dartonx-pc |
 | T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
-| T-0075 | 2 | M2 | ui | game | Main menu option on the pause panel | T-0059 | claude-code-dartonx-pc |
 | T-0076 | 2 | M2 | weapons | game | Faster missile reload: full in 4 seconds, or 5 from empty | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
@@ -73,7 +72,7 @@ _Generated 2026-12-27T00:20:39Z by `tools/agent.py render`. Do not edit by hand.
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (43)
+## Done (44)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -117,6 +116,7 @@ _Generated 2026-12-27T00:20:39Z by `tools/agent.py render`. Do not edit by hand.
 | T-0050 | 2 | M2 | ui | game | Wire the HUD presenter into the rig pawn (for T-0019) | - | claude-code-dartonx-pc |
 | T-0051 | 2 | M2 | objective | game | Mission state: resume from a saved checkpoint after an app restart (for T-0023) | - | claude-code-dartonx-pc |
 | T-0064 | 2 | M2 | vfx | game | Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | T-0062 | claude-code-dartonx-pc |
+| T-0075 | 2 | M2 | ui | game | Main menu option on the pause panel | T-0059 | claude-code-dartonx-pc |
 | T-0027 | 1 | M3 | level | game | Level 2 arena greybox | - | claude-code-dartonx-pc |
 | T-0030 | 1 | M3 | platform | game | Pause, tracking loss, headset removal, resume countdown | T-0023 | claude-code-dartonx-pc |
 | T-0031 | 2 | M3 | flow | game | Campaign flow: menus, relocation fade, results, ending | T-0019 | claude-code-dartonx-pc |
