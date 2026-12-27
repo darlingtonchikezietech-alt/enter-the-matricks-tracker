@@ -13,7 +13,7 @@
     "docs/PLAN_REVIEW.md"
   ],
   "acceptance": [
-    "Sim models 2 pods x 2 missiles, 7 s reload, 300 direct / 120 splash",
+    "Sim models the game's current pods: 2 x 5 missiles, whole pod back 4 s after the last shot or 5 s from empty, 300 direct / 120 splash (was 2 x 2, 7 s)",
     "Gatebreaker and Conductor cores still 2-3 exposures at 70% accuracy, or missile numbers adjusted in the bible"
   ],
   "description": "From P-35. Numbers in bible section 5 are provisional until this passes.",
@@ -31,10 +31,10 @@
     }
   ],
   "result": {
-    "summary": "balance_sim.py models the missile pods. Boss cores take 2 openings at 70% accuracy, so the 2-3 target holds. If every homing missile hits, an interrupted Gatebreaker opening can kill the core in one; 250 direct would fix it. Numbers left at 300 for the owner to decide.",
+    "summary": "Updated for the owner's retuned pods. Cannons alone: 2-3 openings per boss core. Strongest missile play at 70% accuracy: Gatebreaker core in 1 opening, Conductor in 2, and missiles out-damage the cannons (500 vs 408 dps). So the 2-3 target is NOT met with missiles; game numbers left as the owner approved them. Bible P-35 and P-12 text brought up to date.",
     "commits": "bfaa875",
     "verification": "balance_sim.py --check exits 0; agent.py validate ok",
-    "remaining": "Owner decision: keep 300 direct damage or lower to 250 (after the T-0065 playtest)",
+    "remaining": "Owner decision: keep it, or restore 2-3 openings with 160 direct damage or 1.3x core health",
     "next": "",
     "completed_at": "2026-12-26T18:01:53Z"
   }

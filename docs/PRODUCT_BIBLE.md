@@ -178,7 +178,7 @@ Platform-reserved controls remain reserved. Final mappings must be checked again
 
 **[P-11] Why no snap rotation:** rotating the rig in combat swings the ±65° aiming envelope away from the authored lanes and the objective, so a player could turn the threats out of reach. Seated players who need a different forward use Forward re-anchor from pause.
 
-**[P-12] Grip-to-vent risk:** players naturally squeeze grip while "holding" the handles the virtual hands are attached to. Vent triggers only above **0.85 analog grip** held for **100 ms**. M1 must test this against an alternative (vent on X/A hold with brace moved to stick-click) and record the winner in `docs/decisions/`.
+**[P-12] Grip-to-vent risk:** players naturally squeeze grip while "holding" the handles the virtual hands are attached to. Vent triggers only above **0.85 analog grip** held for **100 ms**. M1 must test this against an alternative (vent on X/A hold with brace moved to stick-click) and record the winner in `docs/decisions/`. **Update (T-0072):** in the headset a firm hold did block firing, so **the trigger beats the grip**: a cannon vents only while its trigger is released.
 
 ### Reach and aiming
 
@@ -259,21 +259,21 @@ Each cannon arm carries a small launcher pod. Missiles are the heavy answer to c
 
 | Parameter | Starting value (provisional) |
 |---|---:|
-| Pod capacity | 2 missiles per arm |
+| Pod capacity | 5 missiles per arm (owner, T-0073) |
 | Fire | B fires the right pod, Y the left; the missile leaves along that cannon's aim |
 | Lock-on | Hold the cannon's aim on an enemy for 0.5 s; the reticle closes and a short haptic pulse confirms. A lock breaks if aim leaves the target for 0.3 s |
 | Guidance | Locked: homes on the locked target (turn rate limited so it reads as a curve). Unlocked: flies straight |
-| Speed | 25 m/s, with a bright trail so the flight is easy to follow |
+| Speed | 50 m/s (owner, from 25), with a bright trail so the flight is easy to follow |
 | Detonation | On impact with an enemy or world geometry, or after 60 m |
 | Damage | 300 direct; 120 splash within 3 m, linear falloff. Weak-point ×2 on direct hits only; armour multipliers and boss immunity apply as for cannon shots **[P-02]** |
 | Friendly fire | None: never damages the rig or the mission objective |
-| Reload | Automatic, one missile every 7 s per pod, independent of heat. Firing with one missile left is allowed |
+| Reload | Automatic and independent of heat. The whole pod comes back at once: 4 s after its last shot, or 5 s once it is empty. Every shot restarts the wait. Firing with one missile left is allowed (owner, T-0076) |
 
 Presentation follows the cannon's rules: launch flash and pod recoil, strong haptic on launch, an explosion larger than an enemy death burst, and **no camera motion** (§11).
 
 Reload for the cannons needs no new control: there is no magazine. Gripping vents at any time and passive cooling starts on its own (P-01), so the player never has to "finish the bullets" first.
 
-**Balance check (T-0060, `tools/balance_sim.py`):** with full pods at every opening, each boss core still takes 2 exposures at 70% accuracy, so the 2–3 target holds (without missiles: Gatebreaker 3, or 2 if interrupted; Conductor 3). **Open point for the owner:** homing missiles rarely miss. If all four hit during an *interrupted* Gatebreaker opening (6 s) with the cannons at 70%, the core falls in **one** exposure. A direct hit of 250 instead of 300 restores 2 exposures and needs no more missiles per common enemy. The table stays at 300 until the owner decides after the missile playtest (T-0065).
+**Balance check (T-0060, `tools/balance_sim.py`):** the owner's headset tuning (5 per pod, whole pod back in 4 to 5 s; T-0073, T-0076) gives up two of the original goals. With cannons alone each boss core still takes 2–3 exposures at 70% accuracy. With both pods emptied into it, the Gatebreaker core can fall in **one** exposure and the Conductor core in 2. Missiles also out-damage the cannons over time (about 500 against 408 dps), so they are no longer clearly secondary. This is the strongest possible play; in the owner's own fight the boss took about 49 s and felt "about right". **Open point for the owner:** keep it, or restore 2–3 exposures with a direct hit of 160 instead of 300, or with boss cores at 1.3 times their health.
 
 ### Split aim and concentrated fire
 

@@ -29,8 +29,10 @@ VENT_DURING_LOCK = False  # v1.1 patch P-01: overheat lock = passive cooling onl
 
 # Missile pods (P-35)
 PODS = 2
-POD_CAPACITY = 2
-MISSILE_RELOAD = 7.0      # s per missile, per pod, independent of heat
+POD_CAPACITY = 5
+MISSILE_RELOAD = 4.0        # s after the last shot until the whole pod is back
+MISSILE_EMPTY_RELOAD = 5.0  # the same once the pod has been run empty
+MISSILE_FIRE_GAP = 0.25     # s between button presses. An assumption: the game sets no limit of its own
 MISSILE_DIRECT = 300.0    # x WEAK_MULT on a weak point
 MISSILE_SPLASH = 120.0    # linear falloff to zero at MISSILE_SPLASH_RADIUS
 MISSILE_SPLASH_RADIUS = 3.0  # m
@@ -125,54 +127,54 @@ def window_damage(window_s, cannons=2, accuracy=0.7, mult=WEAK_MULT, start_heat=
 
 
 class Pod:
-    """One arm's pod; mirrors ETMMissile::FPod in the game."""
+    """One arm's pod; mirrors ETMMissile::FPod in the game. The whole pod returns at once; a shot restarts the wait."""
     def __init__(self):
         self.count = POD_CAPACITY
         self.timer = 0.0
+        self.since_shot = 99.0
 
     def step(self, dt):
+        self.since_shot += dt
         if self.count >= POD_CAPACITY:
             self.timer = 0.0
             return
         self.timer += dt
-        if self.timer >= MISSILE_RELOAD:
-            self.timer -= MISSILE_RELOAD
-            self.count += 1
+        if self.timer >= (MISSILE_EMPTY_RELOAD if self.count <= 0 else MISSILE_RELOAD) - 1e-9:
+            self.count = POD_CAPACITY
+            self.timer = 0.0
 
-    def fire_all(self):
-        fired, self.count = self.count, 0
-        return fired
+    def fire(self):
+        if self.count <= 0 or self.since_shot < MISSILE_FIRE_GAP - 1e-9:
+            return 0
+        self.count -= 1
+        self.timer = 0.0
+        self.since_shot = 0.0
+        return 1
 
 
-def exposures_to_kill(core_hp, window_s, gap_s, accuracy=0.7, missiles=True, missile_accuracy=None, direct=None):
+def missiles_in(seconds, dt=0.01):
+    """Missiles both pods fire in this time, starting full and firing as fast as the button allows."""
+    pods, fired = [Pod() for _ in range(PODS)], 0
+    for _ in range(round(seconds / dt)):
+        for p in pods:
+            fired += p.fire()
+            p.step(dt)
+    return fired
+
+
+def exposures_to_kill(core_hp, window_s, accuracy=0.7, missiles=True, missile_accuracy=None, direct=None):
     """
     Whole core openings needed, and the core HP left after the first one.
-    Strongest player case: pods full at the first opening, every loaded missile lands during the opening, and
-    cannons start each opening cold. Pods keep reloading through the opening and the gap after it.
+    Strongest player case: pods full and cannons cold at every opening (openings are further apart than a reload),
+    firing without a pause, and every missile fired lands before the core shuts.
     missile_accuracy defaults to the cannons' accuracy; direct overrides the missile's damage, to try a value.
     """
     missile_accuracy = accuracy if missile_accuracy is None else missile_accuracy
     direct = MISSILE_DIRECT if direct is None else direct
-    pods = [Pod() for _ in range(PODS)]
-    cannon = window_damage(window_s, accuracy=accuracy)
-    hp, openings, after_first = core_hp, 0, None
-    while hp > 0 and openings < 20:
-        openings += 1
-        hp -= cannon
-        if missiles:
-            # Fired as the core opens; a missile that finishes reloading before it closes is fired too.
-            fired = sum(p.fire_all() for p in pods)
-            t = 0.0
-            while t < window_s + gap_s:
-                for p in pods:
-                    p.step(0.01)
-                    if t < window_s:
-                        fired += p.fire_all()
-                t += 0.01
-            hp -= fired * direct * WEAK_MULT * missile_accuracy
-        if after_first is None:
-            after_first = hp
-    return openings, after_first
+    per_opening = window_damage(window_s, accuracy=accuracy)
+    if missiles:
+        per_opening += missiles_in(window_s) * direct * WEAK_MULT * missile_accuracy
+    return math.ceil(core_hp / per_opening - 1e-9), core_hp - per_opening
 
 
 def splash_kill_radius(hp):
@@ -229,28 +231,34 @@ def report():
     node_shots = -(-240 // (DAMAGE * WEAK_MULT))
     lines.append(f"Conductor node 240 HP = {int(node_shots)} weak-point shots; 6s pairing window (10s assisted)")
 
-    # Missile pods (P-35). gap_s: a long gap refills both pods, the strongest case for the player.
-    full_gap = POD_CAPACITY * MISSILE_RELOAD
-    volley = PODS * POD_CAPACITY * MISSILE_DIRECT * WEAK_MULT * acc
-    lines.append(f"Missiles: full volley ({PODS * POD_CAPACITY}) on a weak point @70% acc = {volley:.0f} dmg; "
-                 f"sustained {PODS * MISSILE_DIRECT / MISSILE_RELOAD:.0f} dps on a body")
-    for name, core, window in (("Gatebreaker, furnace fired (4 s)", gb_core, 4.0),
-                               ("Gatebreaker, interrupted (6 s)", gb_core, 6.0),
-                               ("Conductor (5 s)", cd_core, 5.0)):
-        base, _ = exposures_to_kill(core, window, full_gap, missiles=False)
-        n, left = exposures_to_kill(core, window, full_gap)
-        ratio = core / (window_damage(window, accuracy=acc) + volley)
-        perfect, _ = exposures_to_kill(core, window, full_gap, accuracy=1.0)
-        lines.append(f"  {name:<33} {base} -> {n} openings with missiles ({ratio:.2f} windows of damage; "
-                     f"{max(0, left):.0f} of {core} HP left after the first; {perfect} at 100% acc)")
-        # Homing missiles rarely miss, so the 70% rule flatters the result. Reported, not asserted: owner's call.
-        homing, _ = exposures_to_kill(core, window, full_gap, missile_accuracy=1.0)
-        homing_250, _ = exposures_to_kill(core, window, full_gap, missile_accuracy=1.0, direct=250.0)
-        lines.append(f"    if every homing missile hits (cannons 70%): {homing} opening(s); at 250 direct damage: {homing_250}"
-                     + ("   <-- NOTE: below the 2-3 target" if homing < 2 else ""))
-        check(2 <= n <= 3, f"P-35: {name} core takes 2-3 openings with missiles at 70% acc")
-    check(PODS * MISSILE_DIRECT / MISSILE_RELOAD < 2 * d_burst / 2,
-          "P-35: missiles stay secondary (sustained dps under half the cannons')")
+    # Missile pods (P-35, retuned by the owner in the headset: T-0073, T-0076)
+    def note(cond, msg):
+        """A design goal the owner's retuning gave up. Shown, not failed: whether to restore it is the owner's call."""
+        lines.append(("OK   " if cond else "NOTE ") + msg)
+
+    volley = PODS * POD_CAPACITY
+    sustained = missiles_in(60.0) * MISSILE_DIRECT / 60.0
+    lines.append(f"Missiles: full volley ({volley}) on a weak point @70% acc = {volley * MISSILE_DIRECT * WEAK_MULT * acc:.0f} dmg; "
+                 f"sustained {sustained:.0f} dps on a body against {2 * d_burst:.0f} for both cannons")
+    bosses = (("Gatebreaker, furnace fired (4 s)", gb_core, 4.0), ("Gatebreaker, interrupted (6 s)", gb_core, 6.0),
+              ("Conductor (5 s)", cd_core, 5.0))
+    for name, core, window in bosses:
+        base, _ = exposures_to_kill(core, window, missiles=False)
+        n, left = exposures_to_kill(core, window)
+        homing, _ = exposures_to_kill(core, window, missile_accuracy=1.0)
+        lines.append(f"  {name:<33} {base} -> {n} opening(s) with missiles ({max(0, left):.0f} of {core} HP left after the first; "
+                     f"{homing} if every homing missile hits)")
+        check(2 <= base <= 3, f"P-34: {name} core takes 2-3 openings with cannons alone at 70% acc")
+        note(2 <= n <= 3, f"P-35: {name} core takes 2-3 openings with missiles at 70% acc")
+    note(sustained < d_burst, "P-35: missiles stay secondary (sustained dps under half the cannons')")
+
+    # What would bring the goals back, one change at a time.
+    def goals_met(direct, scale=1.0):
+        return all(2 <= exposures_to_kill(core * scale, window, direct=direct)[0] <= 3 for _, core, window in bosses)
+    damage = next((d for d in range(int(MISSILE_DIRECT), 0, -10) if goals_met(d)), None)
+    health = next((k / 100 for k in range(100, 401, 5) if goals_met(MISSILE_DIRECT, k / 100)), None)
+    lines.append(f"  To bring back 2-3 openings @70% acc: direct damage {damage} or less"
+                 + (f", or boss cores at {health:.2f}x health" if health else ", or no single health change does it"))
     for name, hp in enemies.items():
         r = splash_kill_radius(hp)
         lines.append(f"  {name:<26} {math.ceil(hp / MISSILE_DIRECT)} missile(s) direct; "
