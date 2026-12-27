@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0032 · _note_
+  Correction to the result: RIG-6's lines went up by 5 to 10 dB and Mara's by 2 to 7 dB, not 5 to 10 for every line.
 - **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0078 · _complete_ · commits: c794a72
   New synthesised placeholder sounds for shots, missile launches, blasts and overheating replace a pitched-down test tone; lock, dry-fire and boss warning pings are louder.
   Verified: 114 of 114 ETM tests on the combined local tree; 68-86% of each sound is above 300 Hz; mix of both guns, five blasts measured offline; Android package contains all four sounds
@@ -110,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Objective line starts blank instead of showing the engine's default Text.
   Verified: Builds; 103/103 automation tests on the combined local tree. No test checks the blank label itself
   Remaining: Owner to confirm in the headset
-- **2026-12-26 18:22Z** · `claude-code-dartonx-pc` · T-0070 · _claim_
-  Claimed T-0070: HUD: remove the stray word Text from the rig frame
 
-_132 older entries in `tracking/reports/`._
+_133 older entries in `tracking/reports/`._
