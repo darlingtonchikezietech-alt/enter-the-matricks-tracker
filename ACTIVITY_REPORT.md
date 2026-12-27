@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 09:08Z** · `claude-code-dartonx-pc` · T-0078 · _complete_ · commits: c794a72, 21bbc0f, 3e68c0c
+  Cannon shots and the missile launch use the owner's own files, tuned for headset speakers; held fire goes round four takes cut from the burst. Placeholder sounds for blasts and overheating; lock, dry-fire and boss warning pings are louder.
+  Verified: 114 of 114 ETM tests on the combined local tree; 80-85% of the owner's sounds is above 300 Hz; both cannons held mix to 0.82 of full scale
+  Remaining: Owner to hear it in the headset. Confirm the rights to the three supplied files before release
 - **2026-12-27 09:08Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
   Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 - **2026-12-27 09:08Z** · `owner` · T-0078 · _review_
@@ -106,7 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to confirm against the boss in the headset
 - **2026-12-26 21:34Z** · `claude-code-dartonx-pc` · T-0067 · _claim_
   Claimed T-0067: Missiles lock and home on the boss's open target instead of its immune hull
-- **2026-12-26 21:34Z** · `owner` · T-0064 · _review_
-  Approved. Owner in the headset, 2026-12-26, asked about missile speed and effects: 'the missile speed is okay right now... the effect is quite good too.' Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_138 older entries in `tracking/reports/`._
+_139 older entries in `tracking/reports/`._

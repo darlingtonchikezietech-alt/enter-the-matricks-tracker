@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "audio",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -57,14 +57,19 @@
       "time": "2026-12-27T09:08:33Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-27T09:08:51Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
   ],
   "result": {
-    "summary": "New placeholder sounds for shots, blasts and overheating; the missile launch is the owner's own file, cut to 1.7 s and tuned for headset speakers; lock, dry-fire and boss warning pings are louder.",
-    "commits": "c794a72, 21bbc0f",
-    "verification": "114 of 114 ETM tests on the combined local tree; launch sound has 85% of its energy above 300 Hz; Android package builds",
-    "remaining": "Owner to hear the tuned launch in the headset. The launch file's label gives its origin as unknown: confirm the rights before release",
+    "summary": "Cannon shots and the missile launch use the owner's own files, tuned for headset speakers; held fire goes round four takes cut from the burst. Placeholder sounds for blasts and overheating; lock, dry-fire and boss warning pings are louder.",
+    "commits": "c794a72, 21bbc0f, 3e68c0c",
+    "verification": "114 of 114 ETM tests on the combined local tree; 80-85% of the owner's sounds is above 300 Hz; both cannons held mix to 0.82 of full scale",
+    "remaining": "Owner to hear it in the headset. Confirm the rights to the three supplied files before release",
     "next": "",
-    "completed_at": "2026-12-27T09:03:50Z"
+    "completed_at": "2026-12-27T09:08:51Z"
   }
 }
