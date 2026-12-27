@@ -1,0 +1,20 @@
+{
+  "id": "T-0079",
+  "title": "Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen",
+  "milestone": "M2",
+  "area": "perf",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Tools/Perf/**"
+  ],
+  "acceptance": [
+    "CPU time agrees with the kernel's thread time on a Quest 3",
+    "A locked headset is reported and the run starts once it is unlocked"
+  ],
+  "description": "Found in the first real run on 27 Dec: CPU p95 read 14.4 ms because xrWaitFrame was counted; the thread really runs about 3 ms.",
+  "assignee": null,
+  "history": []
+}

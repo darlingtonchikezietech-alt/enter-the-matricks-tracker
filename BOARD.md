@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-27T09:22:11Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-27T18:17:07Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 46/78 done (59%) · todo: 21 · in_progress: 0 · review: 10 · blocked: 1 · done: 46
+**Progress:** 46/79 done (58%) · todo: 22 · in_progress: 0 · review: 10 · blocked: 1 · done: 46
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 22 | 34 | `██████░░░░` |
+| M2 | 22 | 35 | `██████░░░░` |
 | M3 | 3 | 8 | `████░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -38,7 +38,7 @@ _None. Every task is free._
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (21)
+## Todo (22)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -51,6 +51,7 @@ _None. Every task is free._
 | T-0025 | 1 | M2 | qa | tracker | M2 gate: vertical slice validated on hardware | T-0020, T-0021, T-0022, T-0023, T-0024, T-0019 |  |
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
+| T-0079 🟢 ready | 1 | M2 | perf | game | Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen | - |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 |  |
