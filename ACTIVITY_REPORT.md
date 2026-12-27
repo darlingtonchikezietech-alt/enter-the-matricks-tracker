@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 18:49Z** · `claude-code-dartonx-pc` · T-0066 · _note_
+  72 Hz with the colours, over a full run: 30-minute soak on a Quest 3, 27 Dec 19:18-19:48 (APK md5 fd2e9cd3): PASS. CPU p95 5.36 ms, GPU p95 6.63 ms (one average a second), 72 Hz, missed frames 0.68%, peak memory 699 MB, growth 3.2 MB, no throttling (chip 64.0 C, skin 42.9 C), no crash, 40 levels played by the autopilot. On a desk, not worn.
 - **2026-12-27 18:48Z** · `claude-code-dartonx-pc` · T-0024 · _note_
   30-minute soak on a Quest 3, 27 Dec 19:18-19:48 (APK md5 fd2e9cd3): PASS. CPU p95 5.36 ms, GPU p95 6.63 ms (one average a second), 72 Hz, missed frames 0.68%, peak memory 699 MB, growth 3.2 MB, no throttling (chip 64.0 C, skin 42.9 C), no crash, 40 levels played by the autopilot. On a desk, not worn.
 - **2026-12-27 18:48Z** · `claude-code-dartonx-pc` · T-0079 · _complete_ · commits: 844195c
@@ -106,9 +108,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Level 1's stand-in waves now end with the Gatebreaker at the centre entrance: up to 3 adds at a time, retry from the boss, its death completes the level
   Verified: 106/106 automation tests on the combined local tree, incl. new ETM.Level1.GatebreakerEndsTheLevel
   Remaining: Owner to fight it in the headset; core health stays 6500 until then
-- **2026-12-26 21:52Z** · `claude-code-dartonx-pc` · T-0073 · _complete_ · commits: 90a8a4c
-  Five missiles per arm at 50 m/s (turn 300 deg/s); one back every 7 s while some are left, all five 10 s after running empty; cyan L and magenta R locks matching the gun labels
-  Verified: 106/106 automation tests on the combined local tree; owner confirmed homing and speed in the headset
-  Remaining: Owner to check the full reload and lock colours in the headset. Boss core health with 5 missiles needs an owner decision; the bible table and balance_sim still say 2 missiles, 25 m/s
 
-_143 older entries in `tracking/reports/`._
+_144 older entries in `tracking/reports/`._
