@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-27T00:20:45Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-27T00:20:48Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 45/77 done (58%) · todo: 24 · in_progress: 1 · review: 6 · blocked: 1 · done: 45
+**Progress:** 46/77 done (60%) · todo: 24 · in_progress: 1 · review: 5 · blocked: 1 · done: 46
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 21 | 33 | `██████░░░░` |
+| M2 | 22 | 33 | `███████░░░` |
 | M3 | 3 | 8 | `████░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -25,7 +25,7 @@ _Generated 2026-12-27T00:20:45Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 
-## Review (6)
+## Review (5)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -33,7 +33,6 @@ _Generated 2026-12-27T00:20:45Z by `tools/agent.py render`. Do not edit by hand.
 | T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0069 | 1 | M2 | enemies | game | Siphons latch on top of the junction, in view, instead of hidden behind it | - | claude-code-dartonx-pc |
 | T-0071 | 1 | M2 | ui | game | Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked | - | claude-code-dartonx-pc |
-| T-0077 | 1 | M2 | bosses | game | Gatebreaker: visible attacks and death explosion | - | claude-code-dartonx-pc |
 | T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
@@ -71,7 +70,7 @@ _Generated 2026-12-27T00:20:45Z by `tools/agent.py render`. Do not edit by hand.
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (45)
+## Done (46)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -108,6 +107,7 @@ _Generated 2026-12-27T00:20:45Z by `tools/agent.py render`. Do not edit by hand.
 | T-0072 | 1 | M2 | input | game | Trigger beats grip: a firm hold never stops a cannon from firing | - | claude-code-dartonx-pc |
 | T-0073 | 1 | M2 | gameplay | game | Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm | T-0064 | claude-code-dartonx-pc |
 | T-0074 | 1 | M2 | encounters | game | Bring the Gatebreaker out at the end of Level 1's stand-in waves | - | claude-code-dartonx-pc |
+| T-0077 | 1 | M2 | bosses | game | Gatebreaker: visible attacks and death explosion | - | claude-code-dartonx-pc |
 | T-0019 | 2 | M2 | ui | game | Diegetic HUD presenter: heat on housings, integrity on frame, warnings at source | T-0009, T-0011 | claude-code-dartonx-pc |
 | T-0020 | 2 | M2 | level | game | Level 1 arena greybox (three lanes, transfer equipment in front, P-22) | T-0006 | claude-code-dartonx-pc |
 | T-0022 | 2 | M2 | enemies | game | Bulwark, Lance Walker, Siphon, Cradle Bomber | T-0014 | claude-code-dartonx-pc |
