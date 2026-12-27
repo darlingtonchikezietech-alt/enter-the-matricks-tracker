@@ -10,7 +10,10 @@
     "T-0031"
   ],
   "paths": [
-    "Content/ETM/Audio/VO/**"
+    "Content/ETM/Audio/VO/**",
+    "Source/ETM/Dialogue/**",
+    "Tools/Voice/**",
+    "Config/DefaultGame.ini"
   ],
   "acceptance": [
     "35-45 lines placed",
