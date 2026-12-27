@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "qa",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 3,
   "depends_on": [],
   "paths": [
@@ -29,6 +29,12 @@
     "One shared test-world helper replaces the per-file copies"
   ],
   "description": "Seen from T-0021 on: around the 40th test world, LogRHICore warns that reserved resource virtual size (258 GB) exceeds its budget (256 GB). Each test file creates and destroys its own world; the cannon tests also never end play. Not a test failure and not seen in the game.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-27T00:49:54Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
