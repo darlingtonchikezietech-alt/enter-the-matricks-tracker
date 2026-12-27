@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 01:12Z** · `claude-code-dartonx-pc` · T-0032 · _complete_ · commits: 9ecf0c9
+  40 short lines for Mara and RIG-6, triggered by the game; labelled subtitles on the rig frame (size and on/off settings work); one voice at a time; required lines hold a phase open (P-13); other sound drops to 40% while a line plays.
+  Verified: 113 of 113 ETM tests, 4 new, on the combined local tree; autopilot played both levels repeatedly on the PC and the story lines came in order; Android package builds with the recordings
+  Remaining: Not heard or seen in the headset: loudness, ducking by ear and the subtitle position need the owner. Recordings use Windows' built-in voices: replace before release
 - **2026-12-27 00:55Z** · `claude-code-dartonx-pc` · T-0032 · _claim_
   Claimed T-0032: Placeholder VO (Mara, RIG-6) and subtitles with speaker labels
 - **2026-12-27 00:54Z** · `claude-code-dartonx-pc` · T-0049 · _complete_ · commits: 0d3991a
@@ -110,7 +114,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   balance_sim.py models the missile pods. Boss cores take 2 openings at 70% accuracy, so the 2-3 target holds. If every homing missile hits, an interrupted Gatebreaker opening can kill the core in one; 250 direct would fix it. Numbers left at 300 for the owner to decide.
   Verified: balance_sim.py --check exits 0; agent.py validate ok
   Remaining: Owner decision: keep 300 direct damage or lower to 250 (after the T-0065 playtest)
-- **2026-12-26 17:59Z** · `claude-code-dartonx-pc` · T-0060 · _claim_
-  Claimed T-0060: P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures
 
-_126 older entries in `tracking/reports/`._
+_127 older entries in `tracking/reports/`._

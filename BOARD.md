@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-27T00:55:02Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-27T01:12:41Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 46/77 done (60%) · todo: 21 · in_progress: 1 · review: 8 · blocked: 1 · done: 46
+**Progress:** 46/77 done (60%) · todo: 21 · in_progress: 0 · review: 9 · blocked: 1 · done: 46
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,17 +15,9 @@ _Generated 2026-12-27T00:55:02Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0032 Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | claude-code-dartonx-pc | 2026-12-27T00:55:02Z | 2026-12-27T00:55:02Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0032 | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
-
-## Review (8)
+## Review (9)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -37,6 +29,7 @@ _Generated 2026-12-27T00:55:02Z by `tools/agent.py render`. Do not edit by hand.
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 | T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
 | T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - | claude-code-dartonx-pc |
+| T-0032 | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
 
 ## Blocked (1)
 
