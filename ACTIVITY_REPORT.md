@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 00:47Z** · `claude-code-dartonx-pc` · T-0060 · _note_
+  Reworked after T-0073/T-0076 changed the pods; the first acceptance line now names the current pods. The 2-3 openings goal is not met with missiles: owner to decide.
 - **2026-12-27 00:30Z** · `claude-code-dartonx-pc` · T-0024 · _claim_
   Claimed T-0024: Performance capture tooling + 30-minute soak script
 - **2026-12-27 00:20Z** · `owner` · T-0077 · _review_
@@ -108,7 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Claimed T-0063: Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD
 - **2026-12-26 17:36Z** · `owner` · T-0062 · _review_
   Approved. Owner answered 'Yeah, man.' in chat on 2026-12-26 when asked whether they approve the guided missile. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-26 17:30Z** · `claude-code-dartonx-pc` · T-0066 · _claim_
-  Claimed T-0066: Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art)
 
-_120 older entries in `tracking/reports/`._
+_121 older entries in `tracking/reports/`._
