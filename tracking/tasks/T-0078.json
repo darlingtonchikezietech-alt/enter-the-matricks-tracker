@@ -1,0 +1,24 @@
+{
+  "id": "T-0078",
+  "title": "Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers",
+  "milestone": "M2",
+  "area": "audio",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Content/ETM/Audio/SFX/**",
+    "Tools/Sound/**",
+    "Source/ETM/Weapons/ETMMissile.cpp",
+    "Source/ETM/Weapons/Feedback/**",
+    "Source/ETM/Bosses/Gatebreaker/**"
+  ],
+  "acceptance": [
+    "Owner hears shots, launches, blasts and overheating clearly in the headset",
+    "Each sound keeps most of its energy above 300 Hz"
+  ],
+  "description": "Owner feedback, 27 Dec: feedback sounds are not loud enough. They were a 1 kHz test tone pitched down to 80-300 Hz, which headset speakers hardly play; overheating had no sound.",
+  "assignee": null,
+  "history": []
+}
