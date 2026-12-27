@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-27T18:17:13Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-27T18:48:54Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 46/79 done (58%) · todo: 21 · in_progress: 1 · review: 10 · blocked: 1 · done: 46
+**Progress:** 46/79 done (58%) · todo: 21 · in_progress: 0 · review: 11 · blocked: 1 · done: 46
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,17 +15,9 @@ _Generated 2026-12-27T18:17:13Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0079 Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen | claude-code-dartonx-pc | 2026-12-27T18:17:13Z | 2026-12-27T18:17:13Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0079 | 1 | M2 | perf | game | Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen | - | claude-code-dartonx-pc |
-
-## Review (10)
+## Review (11)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -34,6 +26,7 @@ _Generated 2026-12-27T18:17:13Z by `tools/agent.py render`. Do not edit by hand.
 | T-0069 | 1 | M2 | enemies | game | Siphons latch on top of the junction, in view, instead of hidden behind it | - | claude-code-dartonx-pc |
 | T-0071 | 1 | M2 | ui | game | Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked | - | claude-code-dartonx-pc |
 | T-0078 | 1 | M2 | audio | game | Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers | - | claude-code-dartonx-pc |
+| T-0079 | 1 | M2 | perf | game | Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen | - | claude-code-dartonx-pc |
 | T-0024 | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 | claude-code-dartonx-pc |
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 | T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |

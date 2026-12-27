@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 18:48Z** · `claude-code-dartonx-pc` · T-0079 · _complete_ · commits: 844195c
+  CPU time no longer counts the wait for the headset's next frame; a locked headset is reported and the run starts once it is unlocked.
+  Verified: 10 of 10 tool tests; game thread 3.2 ms by the tool against 3.0 ms by the kernel. 30-minute soak on a Quest 3, 27 Dec 19:18-19:48 (APK md5 fd2e9cd3): PASS. CPU p95 5.36 ms, GPU p95 6.63 ms (one average a second), 72 Hz, missed frames 0.68%, peak memory 699 MB, growth 3.2 MB, no throttling (chip 64.0 C, skin 42.9 C), no crash, 40 levels played by the autopilot. On a desk, not worn.
+  Remaining: Draw calls are not counted by this build; a run with the headset worn is still to do
 - **2026-12-27 18:17Z** · `claude-code-dartonx-pc` · T-0079 · _claim_
   Claimed T-0079: Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen
 - **2026-12-27 09:22Z** · `claude-code-dartonx-pc` · T-0024 · _note_
@@ -106,7 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to check the full reload and lock colours in the headset. Boss core health with 5 missiles needs an owner decision; the bible table and balance_sim still say 2 missiles, 25 m/s
 - **2026-12-26 21:51Z** · `claude-code-dartonx-pc` · T-0074 · _claim_
   Claimed T-0074: Bring the Gatebreaker out at the end of Level 1's stand-in waves
-- **2026-12-26 21:50Z** · `claude-code-dartonx-pc` · T-0073 · _claim_
-  Claimed T-0073: Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm
 
-_141 older entries in `tracking/reports/`._
+_142 older entries in `tracking/reports/`._
