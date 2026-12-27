@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 00:20Z** · `owner` · T-0063 · _review_
+  Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-26 22:08Z** · `claude-code-dartonx-pc` · T-0077 · _complete_ · commits: edaeba2
   Furnace: warning, glow, rising pings and a fireball that arrives as the damage lands. Artillery: warning, barrel, arcing shell. Interrupts burst the shot. Death: a chain of explosions, then one large blast, and the results panel waits for it. Damage, timing and health unchanged.
   Verified: 108/108 automation tests on the combined local tree, including new Gatebreaker.AttacksAndDeathAreSeen
@@ -114,7 +116,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Train is static (movement and carriage counter with the Level 2 schedule, T-0029)
 - **2026-12-26 16:05Z** · `claude-code-dartonx-pc` · T-0027 · _claim_
   Claimed T-0027: Level 2 arena greybox
-- **2026-12-26 16:03Z** · `owner` · T-0059 · _review_
-  Approved. Owner tested on Quest 3 and approved in chat on 2026-12-26 (Approve, do Level 2). Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_111 older entries in `tracking/reports/`._
+_112 older entries in `tracking/reports/`._

@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-26T22:08:57Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-27T00:20:27Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 38/77 done (49%) · todo: 24 · in_progress: 1 · review: 13 · blocked: 1 · done: 38
+**Progress:** 39/77 done (51%) · todo: 24 · in_progress: 1 · review: 12 · blocked: 1 · done: 39
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 14 | 33 | `████░░░░░░` |
+| M2 | 15 | 33 | `█████░░░░░` |
 | M3 | 3 | 8 | `████░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -25,12 +25,11 @@ _Generated 2026-12-26T22:08:57Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 
-## Review (13)
+## Review (12)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0060 | 1 | M2 | weapons | tracker | P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures | - | claude-code-dartonx-pc |
-| T-0063 | 1 | M2 | input | game | Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD | T-0062 | claude-code-dartonx-pc |
 | T-0067 | 1 | M2 | gameplay | game | Missiles lock and home on the boss's open target instead of its immune hull | T-0064 | claude-code-dartonx-pc |
 | T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0069 | 1 | M2 | enemies | game | Siphons latch on top of the junction, in view, instead of hidden behind it | - | claude-code-dartonx-pc |
@@ -78,7 +77,7 @@ _Generated 2026-12-26T22:08:57Z by `tools/agent.py render`. Do not edit by hand.
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (38)
+## Done (39)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -110,6 +109,7 @@ _Generated 2026-12-26T22:08:57Z by `tools/agent.py render`. Do not edit by hand.
 | T-0052 | 1 | M2 | save | game | Move the calibration and control-scheme saves to the checked save format (damaged files crash the engine's loader) | T-0023 | claude-code-dartonx-pc |
 | T-0061 | 1 | M2 | weapons | game | Missile lock-on: hold a cannon's aim on an enemy 0.5 s to lock, break after 0.3 s off target | - | claude-code-dartonx-pc |
 | T-0062 | 1 | M2 | weapons | game | Guided missile: pod with 2 missiles per arm, homing or straight flight, impact explosion with splash, 7 s auto reload | T-0061 | claude-code-dartonx-pc |
+| T-0063 | 1 | M2 | input | game | Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD | T-0062 | claude-code-dartonx-pc |
 | T-0019 | 2 | M2 | ui | game | Diegetic HUD presenter: heat on housings, integrity on frame, warnings at source | T-0009, T-0011 | claude-code-dartonx-pc |
 | T-0020 | 2 | M2 | level | game | Level 1 arena greybox (three lanes, transfer equipment in front, P-22) | T-0006 | claude-code-dartonx-pc |
 | T-0022 | 2 | M2 | enemies | game | Bulwark, Lance Walker, Siphon, Cradle Bomber | T-0014 | claude-code-dartonx-pc |
