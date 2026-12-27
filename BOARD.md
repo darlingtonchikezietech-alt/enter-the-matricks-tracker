@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-27T00:49:54Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-27T00:54:33Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 46/77 done (60%) · todo: 22 · in_progress: 1 · review: 7 · blocked: 1 · done: 46
+**Progress:** 46/77 done (60%) · todo: 22 · in_progress: 0 · review: 8 · blocked: 1 · done: 46
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,17 +15,9 @@ _Generated 2026-12-27T00:49:54Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0049 Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | claude-code-dartonx-pc | 2026-12-27T00:49:54Z | 2026-12-27T00:49:54Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - | claude-code-dartonx-pc |
-
-## Review (7)
+## Review (8)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -36,6 +28,7 @@ _Generated 2026-12-27T00:49:54Z by `tools/agent.py render`. Do not edit by hand.
 | T-0024 | 2 | M2 | perf | game | Performance capture tooling + 30-minute soak script | T-0006 | claude-code-dartonx-pc |
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 | T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
+| T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
 

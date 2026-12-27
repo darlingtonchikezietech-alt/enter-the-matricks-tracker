@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "qa",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 3,
   "depends_on": [],
   "paths": [
@@ -35,6 +35,19 @@
       "time": "2026-12-27T00:49:54Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-27T00:54:33Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "One shared FETMTestWorld (Source/ETM/Tests/ETMTestWorld.h) replaces ten copies and collects garbage after each world; tests on the engine's own wrapper do the same.",
+    "commits": "0d3991a",
+    "verification": "109 of 109 twice in a row on the combined local tree; the 'exceeds the budget' warning went from 2 lines to 0",
+    "remaining": "Four test files on branches not merged yet (T-0024, T-0068, T-0069, T-0071) still use the old way; switch them once merged",
+    "next": "",
+    "completed_at": "2026-12-27T00:54:33Z"
+  }
 }

@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 00:54Z** · `claude-code-dartonx-pc` · T-0049 · _complete_ · commits: 0d3991a
+  One shared FETMTestWorld (Source/ETM/Tests/ETMTestWorld.h) replaces ten copies and collects garbage after each world; tests on the engine's own wrapper do the same.
+  Verified: 109 of 109 twice in a row on the combined local tree; the 'exceeds the budget' warning went from 2 lines to 0
+  Remaining: Four test files on branches not merged yet (T-0024, T-0068, T-0069, T-0071) still use the old way; switch them once merged
 - **2026-12-27 00:49Z** · `claude-code-dartonx-pc` · T-0049 · _claim_
   Claimed T-0049: Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run
 - **2026-12-27 00:47Z** · `claude-code-dartonx-pc` · T-0024 · _complete_ · commits: e15bf87
@@ -110,7 +114,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   UMissileFeedbackComponent per arm: launcher pod with recoil, launch flash, launch/lock/empty haptics and tones; HUD reads EMPTY; missile glows with a pooled puff trail and a fireball blast with boom; fixed missile body flying upright.
   Verified: 100/100 automation tests incl. new ETM.Weapons.Missile.Feedback (flash, recoil, haptics per hand, dry fire, lock pulse, camera unmoved) and .Trail
   Remaining: Not yet seen in the headset: readability at 5-45 m, loudness, and 72 Hz with effects need the owner's test
-- **2026-12-26 17:54Z** · `claude-code-dartonx-pc` · T-0064 · _claim_
-  Claimed T-0064: Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio
 
-_124 older entries in `tracking/reports/`._
+_125 older entries in `tracking/reports/`._
