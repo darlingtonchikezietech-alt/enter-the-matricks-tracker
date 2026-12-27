@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 07:40Z** · `owner` · T-0032 · _review_
+  Changes requested. Owner, by voice after a headset test: the spoken hints (gun empty, press the vent) are helpful, but the volume is very low; turn it up. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 01:12Z** · `claude-code-dartonx-pc` · T-0032 · _complete_ · commits: 9ecf0c9
   40 short lines for Mara and RIG-6, triggered by the game; labelled subtitles on the rig frame (size and on/off settings work); one voice at a time; required lines hold a phase open (P-13); other sound drops to 40% while a line plays.
   Verified: 113 of 113 ETM tests, 4 new, on the combined local tree; autopilot played both levels repeatedly on the PC and the story lines came in order; Android package builds with the recordings
@@ -110,9 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to confirm in the headset that a POWER drain can now be traced
 - **2026-12-26 18:06Z** · `claude-code-dartonx-pc` · T-0068 · _claim_
   Claimed T-0068: HUD keeps a warning on Siphons while they drain the objective
-- **2026-12-26 18:01Z** · `claude-code-dartonx-pc` · T-0060 · _complete_ · commits: bfaa875
-  balance_sim.py models the missile pods. Boss cores take 2 openings at 70% accuracy, so the 2-3 target holds. If every homing missile hits, an interrupted Gatebreaker opening can kill the core in one; 250 direct would fix it. Numbers left at 300 for the owner to decide.
-  Verified: balance_sim.py --check exits 0; agent.py validate ok
-  Remaining: Owner decision: keep 300 direct damage or lower to 250 (after the T-0065 playtest)
 
-_127 older entries in `tracking/reports/`._
+_128 older entries in `tracking/reports/`._

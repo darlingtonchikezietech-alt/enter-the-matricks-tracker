@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "audio",
   "repo": "game",
-  "status": "review",
+  "status": "todo",
   "priority": 3,
   "depends_on": [
     "T-0031"
@@ -31,6 +31,12 @@
       "time": "2026-12-27T01:12:41Z",
       "agent": "claude-code-dartonx-pc",
       "event": "completed"
+    },
+    {
+      "time": "2026-12-27T07:40:40Z",
+      "agent": "owner",
+      "event": "changes_requested",
+      "note": "Owner, by voice after a headset test: the spoken hints (gun empty, press the vent) are helpful, but the volume is very low; turn it up. Recorded on the owner's behalf by claude-code-dartonx-pc."
     }
   ],
   "result": {
