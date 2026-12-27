@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "perf",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -15,6 +15,12 @@
     "A locked headset is reported and the run starts once it is unlocked"
   ],
   "description": "Found in the first real run on 27 Dec: CPU p95 read 14.4 ms because xrWaitFrame was counted; the thread really runs about 3 ms.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-27T18:17:13Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
