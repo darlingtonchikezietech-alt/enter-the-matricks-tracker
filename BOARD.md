@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-27T07:40:40Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-27T07:40:46Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 46/77 done (60%) · todo: 22 · in_progress: 0 · review: 8 · blocked: 1 · done: 46
+**Progress:** 46/77 done (60%) · todo: 21 · in_progress: 1 · review: 8 · blocked: 1 · done: 46
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,7 +15,15 @@ _Generated 2026-12-27T07:40:40Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-_None. Every task is free._
+| Task | Agent | Since | Last heartbeat | Stale? |
+|---|---|---|---|---|
+| T-0032 Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | claude-code-dartonx-pc | 2026-12-27T07:40:46Z | 2026-12-27T07:40:46Z |  |
+
+## In Progress (1)
+
+| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
+|---|---|---|---|---|---|---|---|
+| T-0032 | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
 
 ## Review (8)
 
@@ -36,7 +44,7 @@ _None. Every task is free._
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (22)
+## Todo (21)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -53,7 +61,6 @@ _None. Every task is free._
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 |  |
 | T-0033 | 1 | M3 | qa | tracker | M3 gate: both missions end to end in a packaged build | T-0026, T-0029, T-0030, T-0031 |  |
-| T-0032 🟢 ready | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
 | T-0038 | 1 | M4 | qa | tracker | 10-player playtest: duration, comprehension, comfort | T-0034, T-0035, T-0036, T-0037 |  |
 | T-0034 | 2 | M4 | art | game | Final enemy and boss art + animation | T-0004, T-0033 |  |
 | T-0035 | 2 | M4 | art | game | Environment art kits for both arenas | T-0033 |  |

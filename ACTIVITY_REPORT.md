@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 07:40Z** · `claude-code-dartonx-pc` · T-0032 · _claim_
+  Claimed T-0032: Placeholder VO (Mara, RIG-6) and subtitles with speaker labels
 - **2026-12-27 07:40Z** · `owner` · T-0032 · _review_
   Changes requested. Owner, by voice after a headset test: the spoken hints (gun empty, press the vent) are helpful, but the volume is very low; turn it up. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 01:12Z** · `claude-code-dartonx-pc` · T-0032 · _complete_ · commits: 9ecf0c9
@@ -110,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   HUD shows ! DRAIN with an edge arrow on every latched Siphon until it is staggered or killed; ranks after incoming attacks and leaves secondary text alone.
   Verified: 102/102 automation tests incl. new ETM.UI.Presenter.DrainKeepsAWarning, run on the combined local tree (main + T-0064 + T-0067), not on this branch alone
   Remaining: Owner to confirm in the headset that a POWER drain can now be traced
-- **2026-12-26 18:06Z** · `claude-code-dartonx-pc` · T-0068 · _claim_
-  Claimed T-0068: HUD keeps a warning on Siphons while they drain the objective
 
-_128 older entries in `tracking/reports/`._
+_129 older entries in `tracking/reports/`._
