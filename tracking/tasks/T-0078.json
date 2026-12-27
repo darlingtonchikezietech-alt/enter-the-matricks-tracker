@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "audio",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -36,6 +36,11 @@
       "agent": "owner",
       "event": "changes_requested",
       "note": "Owner supplied their own missile sound in chat and asked to fine-tune it and use it for the launch. Recorded on the owner's behalf by claude-code-dartonx-pc."
+    },
+    {
+      "time": "2026-12-27T09:03:32Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
     }
   ],
   "result": {

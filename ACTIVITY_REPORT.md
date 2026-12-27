@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 09:03Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
+  Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 - **2026-12-27 09:03Z** · `owner` · T-0078 · _review_
   Changes requested. Owner supplied their own missile sound in chat and asked to fine-tune it and use it for the launch. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0032 · _note_
@@ -108,7 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Each cannon shows OVERHEAT with seconds left, VENTING or BLOCKED; the log records those and every trigger press and release with analog values.
   Verified: 104/104 automation tests on the combined local tree; new GunSaysWhyItIsSilent covers overheat and venting. BLOCKED and the trigger log lines have no test
   Remaining: The cause of the right gun stopping in the headset is not confirmed yet: needs a run with this build and its log
-- **2026-12-26 18:29Z** · `claude-code-dartonx-pc` · T-0071 · _claim_
-  Claimed T-0071: Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked
 
-_134 older entries in `tracking/reports/`._
+_135 older entries in `tracking/reports/`._
