@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 09:08Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
+  Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 - **2026-12-27 09:08Z** · `owner` · T-0078 · _review_
   Changes requested. Owner supplied their own laser sounds (single shot and burst) in chat and asked to use them for the cannon fire. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 09:03Z** · `claude-code-dartonx-pc` · T-0078 · _complete_ · commits: c794a72, 21bbc0f
@@ -106,9 +108,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Claimed T-0067: Missiles lock and home on the boss's open target instead of its immune hull
 - **2026-12-26 21:34Z** · `owner` · T-0064 · _review_
   Approved. Owner in the headset, 2026-12-26, asked about missile speed and effects: 'the missile speed is okay right now... the effect is quite good too.' Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-26 21:07Z** · `claude-code-dartonx-pc` · T-0072 · _complete_ · commits: 77dd953
-  In the grip scheme a held trigger always fires; the grip vents only while that hand's trigger is released. Cause confirmed from the headset log: grip at 1.00 for 12.6 s, five pulls, no shots.
-  Verified: 105/105 automation tests on the combined local tree; new Router.TriggerBeatsGrip replays the headset case
-  Remaining: Owner to confirm in the headset, and to approve the rule change to P-12 (bible sections 4 and 5 still say the grip blocks firing)
 
-_137 older entries in `tracking/reports/`._
+_138 older entries in `tracking/reports/`._

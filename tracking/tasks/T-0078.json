@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "audio",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -52,6 +52,11 @@
       "agent": "owner",
       "event": "changes_requested",
       "note": "Owner supplied their own laser sounds (single shot and burst) in chat and asked to use them for the cannon fire. Recorded on the owner's behalf by claude-code-dartonx-pc."
+    },
+    {
+      "time": "2026-12-27T09:08:33Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
     }
   ],
   "result": {
