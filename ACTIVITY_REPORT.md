@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 00:20Z** · `owner` · T-0076 · _review_
+  Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 00:20Z** · `owner` · T-0075 · _review_
   Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 00:20Z** · `owner` · T-0074 · _review_
@@ -110,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Not fireable in the headset until B/Y input and HUD (T-0063); launch, trail and blast presentation is T-0064; numbers await the balance check (T-0060)
 - **2026-12-26 17:21Z** · `claude-code-dartonx-pc` · T-0062 · _claim_
   Claimed T-0062: Guided missile: pod with 2 missiles per arm, homing or straight flight, impact explosion with splash, 7 s auto reload
-- **2026-12-26 17:21Z** · `owner` · T-0061 · _review_
-  Approved. Owner merged PRs 27-29 and said in chat 'Yes, do that' to approving the lock-on and starting the missile, 2026-12-26. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_117 older entries in `tracking/reports/`._
+_118 older entries in `tracking/reports/`._
