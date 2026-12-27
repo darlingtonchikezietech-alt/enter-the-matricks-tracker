@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 09:22Z** · `claude-code-dartonx-pc` · T-0024 · _note_
+  Level 1 start dip to 55-58 fps on Quest 3: caused by the 0.19 s blocking map load while the fade is at full; no frames lost during play in the owner's 27 Dec run (levels 1 and 2 completed). No fix needed. The first perf trial did not record: the headset was at its lock screen; the owner must unlock it first.
 - **2026-12-27 09:08Z** · `claude-code-dartonx-pc` · T-0078 · _complete_ · commits: c794a72, 21bbc0f, 3e68c0c
   Cannon shots and the missile launch use the owner's own files, tuned for headset speakers; held fire goes round four takes cut from the burst. Placeholder sounds for blasts and overheating; lock, dry-fire and boss warning pings are louder.
   Verified: 114 of 114 ETM tests on the combined local tree; 80-85% of the owner's sounds is above 300 Hz; both cannons held mix to 0.82 of full scale
@@ -108,7 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   GetAimPoint() returns the Gatebreaker's open core, chamber or node; lock, homing and reticle use it
   Verified: 106/106 automation tests on the combined local tree, incl. ETM.Bosses.Gatebreaker.MissilesHitTheOpenTarget
   Remaining: Owner to confirm against the boss in the headset
-- **2026-12-26 21:34Z** · `claude-code-dartonx-pc` · T-0067 · _claim_
-  Claimed T-0067: Missiles lock and home on the boss's open target instead of its immune hull
 
-_139 older entries in `tracking/reports/`._
+_140 older entries in `tracking/reports/`._
