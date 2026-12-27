@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 00:20Z** · `owner` · T-0073 · _review_
+  Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 00:20Z** · `owner` · T-0072 · _review_
   Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 00:20Z** · `owner` · T-0067 · _review_
@@ -112,7 +114,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Nothing visible in the headset until the missile (T-0062) and the reticle (T-0063)
 - **2026-12-26 16:22Z** · `claude-code-dartonx-pc` · T-0061 · _claim_
   Claimed T-0061: Missile lock-on: hold a cannon's aim on an enemy 0.5 s to lock, break after 0.3 s off target
-- **2026-12-26 16:21Z** · `owner` · T-0027 · _review_
-  Approved. Owner in chat on 2026-12-26 after playing it on Quest 3: 'the stage looks nice, so we can move to the next level'. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_114 older entries in `tracking/reports/`._
+_115 older entries in `tracking/reports/`._
