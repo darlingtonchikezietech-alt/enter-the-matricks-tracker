@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0078 · _complete_ · commits: c794a72
+  New synthesised placeholder sounds for shots, missile launches, blasts and overheating replace a pitched-down test tone; lock, dry-fire and boss warning pings are louder.
+  Verified: 114 of 114 ETM tests on the combined local tree; 68-86% of each sound is above 300 Hz; mix of both guns, five blasts measured offline; Android package contains all four sounds
+  Remaining: Not heard in the headset yet
 - **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0032 · _complete_ · commits: 9ecf0c9, 4277698
   40 short lines for Mara and RIG-6 with labelled subtitles, one voice at a time. After the owner's headset test every line is levelled to about -14 dB (5-10 dB louder), and other sound drops to 55% while a line plays.
   Verified: 114 of 114 ETM tests on the combined local tree; all 40 recordings measured at -14.0 to -14.4 dB with no clipping; Android package builds
@@ -108,9 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to confirm in the headset
 - **2026-12-26 18:22Z** · `claude-code-dartonx-pc` · T-0070 · _claim_
   Claimed T-0070: HUD: remove the stray word Text from the rig frame
-- **2026-12-26 18:22Z** · `claude-code-dartonx-pc` · T-0069 · _complete_ · commits: 10496b4
-  Siphons climb onto the junction equipment to latch (LatchRange 180 -> 60 cm), so a draining Siphon is in view and in reach of both cannons.
-  Verified: 103/103 automation tests on the combined local tree; new Siphon.LatchesInView did not pass with the old range and passes with the new one, for three lanes in both arenas' equipment boxes
-  Remaining: Owner to confirm in the headset
 
-_131 older entries in `tracking/reports/`._
+_132 older entries in `tracking/reports/`._

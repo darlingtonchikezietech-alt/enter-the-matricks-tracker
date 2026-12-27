@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "audio",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -25,6 +25,19 @@
       "time": "2026-12-27T07:40:53Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-27T07:45:27Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "New synthesised placeholder sounds for shots, missile launches, blasts and overheating replace a pitched-down test tone; lock, dry-fire and boss warning pings are louder.",
+    "commits": "c794a72",
+    "verification": "114 of 114 ETM tests on the combined local tree; 68-86% of each sound is above 300 Hz; mix of both guns, five blasts measured offline; Android package contains all four sounds",
+    "remaining": "Not heard in the headset yet",
+    "next": "",
+    "completed_at": "2026-12-27T07:45:27Z"
+  }
 }
