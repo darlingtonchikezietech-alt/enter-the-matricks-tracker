@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 09:03Z** · `owner` · T-0078 · _review_
+  Changes requested. Owner supplied their own missile sound in chat and asked to fine-tune it and use it for the launch. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0032 · _note_
   Correction to the result: RIG-6's lines went up by 5 to 10 dB and Mara's by 2 to 7 dB, not 5 to 10 for every line.
 - **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0078 · _complete_ · commits: c794a72
@@ -108,9 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: The cause of the right gun stopping in the headset is not confirmed yet: needs a run with this build and its log
 - **2026-12-26 18:29Z** · `claude-code-dartonx-pc` · T-0071 · _claim_
   Claimed T-0071: Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked
-- **2026-12-26 18:23Z** · `claude-code-dartonx-pc` · T-0070 · _complete_ · commits: 00bad44
-  Objective line starts blank instead of showing the engine's default Text.
-  Verified: Builds; 103/103 automation tests on the combined local tree. No test checks the blank label itself
-  Remaining: Owner to confirm in the headset
 
-_133 older entries in `tracking/reports/`._
+_134 older entries in `tracking/reports/`._
