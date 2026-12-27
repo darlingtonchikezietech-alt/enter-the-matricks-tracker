@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 07:40Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
+  Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 - **2026-12-27 07:40Z** · `claude-code-dartonx-pc` · T-0032 · _claim_
   Claimed T-0032: Placeholder VO (Mara, RIG-6) and subtitles with speaker labels
 - **2026-12-27 07:40Z** · `owner` · T-0032 · _review_
@@ -108,9 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to confirm in the headset
 - **2026-12-26 18:19Z** · `claude-code-dartonx-pc` · T-0069 · _claim_
   Claimed T-0069: Siphons latch on top of the junction, in view, instead of hidden behind it
-- **2026-12-26 18:07Z** · `claude-code-dartonx-pc` · T-0068 · _complete_ · commits: 4bf69c8
-  HUD shows ! DRAIN with an edge arrow on every latched Siphon until it is staggered or killed; ranks after incoming attacks and leaves secondary text alone.
-  Verified: 102/102 automation tests incl. new ETM.UI.Presenter.DrainKeepsAWarning, run on the combined local tree (main + T-0064 + T-0067), not on this branch alone
-  Remaining: Owner to confirm in the headset that a POWER drain can now be traced
 
-_129 older entries in `tracking/reports/`._
+_130 older entries in `tracking/reports/`._
