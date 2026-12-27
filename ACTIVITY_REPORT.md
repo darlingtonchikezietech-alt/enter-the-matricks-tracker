@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 09:08Z** · `owner` · T-0078 · _review_
+  Changes requested. Owner supplied their own laser sounds (single shot and burst) in chat and asked to use them for the cannon fire. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 09:03Z** · `claude-code-dartonx-pc` · T-0078 · _complete_ · commits: c794a72, 21bbc0f
   New placeholder sounds for shots, blasts and overheating; the missile launch is the owner's own file, cut to 1.7 s and tuned for headset speakers; lock, dry-fire and boss warning pings are louder.
   Verified: 114 of 114 ETM tests on the combined local tree; launch sound has 85% of its energy above 300 Hz; Android package builds
@@ -108,7 +110,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   In the grip scheme a held trigger always fires; the grip vents only while that hand's trigger is released. Cause confirmed from the headset log: grip at 1.00 for 12.6 s, five pulls, no shots.
   Verified: 105/105 automation tests on the combined local tree; new Router.TriggerBeatsGrip replays the headset case
   Remaining: Owner to confirm in the headset, and to approve the rule change to P-12 (bible sections 4 and 5 still say the grip blocks firing)
-- **2026-12-26 21:05Z** · `claude-code-dartonx-pc` · T-0072 · _claim_
-  Claimed T-0072: Trigger beats grip: a firm hold never stops a cannon from firing
 
-_136 older entries in `tracking/reports/`._
+_137 older entries in `tracking/reports/`._
