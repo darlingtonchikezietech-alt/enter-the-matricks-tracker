@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-27T07:40:53Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-27T07:45:23Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 46/78 done (59%) · todo: 21 · in_progress: 2 · review: 8 · blocked: 1 · done: 46
+**Progress:** 46/78 done (59%) · todo: 21 · in_progress: 1 · review: 9 · blocked: 1 · done: 46
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -17,17 +17,15 @@ _Generated 2026-12-27T07:40:53Z by `tools/agent.py render`. Do not edit by hand.
 
 | Task | Agent | Since | Last heartbeat | Stale? |
 |---|---|---|---|---|
-| T-0032 Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | claude-code-dartonx-pc | 2026-12-27T07:40:46Z | 2026-12-27T07:40:46Z |  |
 | T-0078 Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers | claude-code-dartonx-pc | 2026-12-27T07:40:53Z | 2026-12-27T07:40:53Z |  |
 
-## In Progress (2)
+## In Progress (1)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0078 | 1 | M2 | audio | game | Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers | - | claude-code-dartonx-pc |
-| T-0032 | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
 
-## Review (8)
+## Review (9)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -39,6 +37,7 @@ _Generated 2026-12-27T07:40:53Z by `tools/agent.py render`. Do not edit by hand.
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 | T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
 | T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - | claude-code-dartonx-pc |
+| T-0032 | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
 
 ## Blocked (1)
 

@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0032 · _complete_ · commits: 9ecf0c9, 4277698
+  40 short lines for Mara and RIG-6 with labelled subtitles, one voice at a time. After the owner's headset test every line is levelled to about -14 dB (5-10 dB louder), and other sound drops to 55% while a line plays.
+  Verified: 114 of 114 ETM tests on the combined local tree; all 40 recordings measured at -14.0 to -14.4 dB with no clipping; Android package builds
+  Remaining: Owner to judge the new loudness in the headset. Recordings use Windows' built-in voices: replace before release
 - **2026-12-27 07:40Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
   Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 - **2026-12-27 07:40Z** · `claude-code-dartonx-pc` · T-0032 · _claim_
@@ -108,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Siphons climb onto the junction equipment to latch (LatchRange 180 -> 60 cm), so a draining Siphon is in view and in reach of both cannons.
   Verified: 103/103 automation tests on the combined local tree; new Siphon.LatchesInView did not pass with the old range and passes with the new one, for three lanes in both arenas' equipment boxes
   Remaining: Owner to confirm in the headset
-- **2026-12-26 18:19Z** · `claude-code-dartonx-pc` · T-0069 · _claim_
-  Claimed T-0069: Siphons latch on top of the junction, in view, instead of hidden behind it
 
-_130 older entries in `tracking/reports/`._
+_131 older entries in `tracking/reports/`._
