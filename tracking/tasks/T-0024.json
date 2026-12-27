@@ -10,7 +10,10 @@
     "T-0006"
   ],
   "paths": [
-    "Tools/Perf/**"
+    "Tools/Perf/**",
+    "Source/ETM/Platform/**",
+    "Source/ETM/Input/RigPlayerController.*",
+    "Source/ETM/Player/XRSeatedRigPawn.*"
   ],
   "acceptance": [
     "One command produces CPU/GPU p95, missed frames, memory, thermal log"
