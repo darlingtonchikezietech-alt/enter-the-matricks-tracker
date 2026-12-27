@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "environment",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -26,6 +26,19 @@
       "time": "2026-12-26T17:30:07Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-27T00:47:05Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Both arenas use the shared greybox colour palette, glowing accents and tinted sky (merged in PR 32).",
+    "commits": "14e079a 5f9dd82 ",
+    "verification": "Level layout tests pass in the full run (106 of 106 on 2026-12-27); owner played both levels in the headset with the colours",
+    "remaining": "72 Hz with the colours is not yet measured over a full run: Tools/Perf/perf_capture.py (T-0024) will show it",
+    "next": "",
+    "completed_at": "2026-12-27T00:47:05Z"
+  }
 }

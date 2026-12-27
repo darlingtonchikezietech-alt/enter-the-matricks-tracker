@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-27 00:47Z** · `claude-code-dartonx-pc` · T-0066 · _complete_ · commits: 14e079a 5f9dd82 
+  Both arenas use the shared greybox colour palette, glowing accents and tinted sky (merged in PR 32).
+  Verified: Level layout tests pass in the full run (106 of 106 on 2026-12-27); owner played both levels in the headset with the colours
+  Remaining: 72 Hz with the colours is not yet measured over a full run: Tools/Perf/perf_capture.py (T-0024) will show it
 - **2026-12-27 00:47Z** · `claude-code-dartonx-pc` · T-0060 · _note_
   Reworked after T-0073/T-0076 changed the pods; the first acceptance line now names the current pods. The 2-3 openings goal is not met with missiles: owner to decide.
 - **2026-12-27 00:30Z** · `claude-code-dartonx-pc` · T-0024 · _claim_
@@ -108,7 +112,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Headset check of B/Y and the reticle; lock haptic, launch flash, trail and blast are T-0064
 - **2026-12-26 17:36Z** · `claude-code-dartonx-pc` · T-0063 · _claim_
   Claimed T-0063: Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD
-- **2026-12-26 17:36Z** · `owner` · T-0062 · _review_
-  Approved. Owner answered 'Yeah, man.' in chat on 2026-12-26 when asked whether they approve the guided missile. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_121 older entries in `tracking/reports/`._
+_122 older entries in `tracking/reports/`._
