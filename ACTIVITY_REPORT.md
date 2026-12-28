@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 21:27Z** · `claude-code-dartonx-pc` · T-0026 · _complete_ · commits: dfa1397,33cf8ff
+  Full Level 1: 51 enemies in the storyboard's eight phases, weapons check, midpoint repair, checkpoints, railway power capped at 90% until the Gatebreaker falls. After the first headset run, waiting in cleared rooms was removed at the owner's request (P-36).
+  Verified: 118/118 ETM tests. PC autopilot plays the campaign end to end twice. Owner played both builds on Quest 3 on 28 Dec 2026: first run 5:13 ('a bit slow'), second run 3:01, no failures, boss core opened twice; owner: 'Everything went well. It's good enough, so we can go ahead with the next step.'
+  Remaining: P-36 waits for the owner. The level is about 3 minutes against the 10-minute storyboard. Performance with Bulwarks and Lance Walkers on the headset was not measured. Voices are placeholders.
 - **2026-12-28 20:19Z** · `claude-code-dartonx-pc` · T-0026 · _claim_
   Claimed T-0026: Level 1 full schedule (51 enemies, timeline, gating P-14)
 - **2026-12-28 19:20Z** · `claude-code-dartonx-pc` · T-0080 · _complete_ · commits: df4fc5a
@@ -98,9 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Four test files on branches not merged yet (T-0024, T-0068, T-0069, T-0071) still use the old way; switch them once merged
 - **2026-12-27 00:49Z** · `claude-code-dartonx-pc` · T-0049 · _claim_
   Claimed T-0049: Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run
-- **2026-12-27 00:47Z** · `claude-code-dartonx-pc` · T-0024 · _complete_ · commits: e15bf87
-  Tools/Perf/perf_capture.py: one command records CPU and GPU p95, missed frames, memory and heat over USB, checks them against bible section 14 and writes a report. --soak runs 30 minutes with ETM.Soak, an in-game autopilot that plays the campaign on a loop.
-  Verified: 106 of 106 ETM tests; 9 of 9 tool tests; autopilot finished 44 levels in a row on the PC with no errors; the tool reads a real Unreal per-frame file. NOT yet run against the headset
-  Remaining: First real headset run and the 30-minute soak (owner asked to skip headset tests tonight). Whether the Quest reports per-frame GPU time is unknown until then; the tool falls back to the headset's once-a-second figure
 
-_162 older entries in `tracking/reports/`._
+_163 older entries in `tracking/reports/`._
