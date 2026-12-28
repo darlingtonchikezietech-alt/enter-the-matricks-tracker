@@ -21,7 +21,8 @@
     "Content/ETM/Audio/VO/**",
     "Content/ETM/Maps/L1_Breach.umap",
     "Tools/LevelGen/make_l1_greybox.py",
-    "Tools/Voice/**"
+    "Tools/Voice/**",
+    "docs/PLAN_REVIEW.md"
   ],
   "acceptance": [
     "Matches §9 storyboard",
