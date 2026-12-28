@@ -8,3 +8,4 @@ Read `RESUME_HERE.md`, then follow `AGENTS.md` exactly. Summary:
 - Finish with `complete` (or `release`) and `--push` before your session ends.
 - Don't hand-edit `BOARD.md`, `ACTIVITY_REPORT.md`, or the AUTO block in `RESUME_HERE.md`.
 - `docs/PRODUCT_BIBLE.md` is the spec. Propose spec changes as `P-xx` entries in `docs/PLAN_REVIEW.md`.
+- Before any art or visual effects task, read `docs/QUEST_VISUAL_TECHNIQUES.md` and apply what fits.

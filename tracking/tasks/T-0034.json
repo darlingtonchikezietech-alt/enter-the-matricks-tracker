@@ -16,9 +16,10 @@
   ],
   "acceptance": [
     "Silhouette readability on headset",
-    "Budgets respected"
+    "Budgets respected",
+    "Follows docs/QUEST_VISUAL_TECHNIQUES.md"
   ],
-  "description": "",
+  "description": "Read docs/QUEST_VISUAL_TECHNIQUES.md first (owner's list of 11 techniques and their Quest versions).",
   "assignee": null,
   "history": []
 }
