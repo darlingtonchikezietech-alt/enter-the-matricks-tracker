@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-28T19:20:18Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T19:20:35Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 57/80 done (71%) · todo: 20 · in_progress: 1 · review: 1 · blocked: 1 · done: 57
+**Progress:** 57/80 done (71%) · todo: 20 · in_progress: 0 · review: 2 · blocked: 1 · done: 57
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,21 +15,14 @@ _Generated 2026-12-28T19:20:18Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0080 Quest visual techniques guide, linked to the art tasks | claude-code-dartonx-pc | 2026-12-28T19:20:18Z | 2026-12-28T19:20:18Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
-
-## Review (1)
+## Review (2)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 | claude-code-dartonx-pc |
+| T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
 

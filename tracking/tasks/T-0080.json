@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "art",
   "repo": "tracker",
-  "status": "in_progress",
+  "status": "review",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -25,6 +25,19 @@
       "time": "2026-12-28T19:20:18Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-28T19:20:35Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Owner's 11 visual techniques recorded with their Quest versions and where each fits this game; art tasks T-0034 and T-0035 now require the guide.",
+    "commits": "df4fc5a",
+    "verification": "Tracker validates; engine settings named in the guide checked against game main. Document only: no technique has been built or measured.",
+    "remaining": "Apply during art work",
+    "next": "",
+    "completed_at": "2026-12-28T19:20:35Z"
+  }
 }

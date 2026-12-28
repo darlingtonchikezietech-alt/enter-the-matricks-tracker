@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 19:20Z** · `claude-code-dartonx-pc` · T-0080 · _complete_ · commits: df4fc5a
+  Owner's 11 visual techniques recorded with their Quest versions and where each fits this game; art tasks T-0034 and T-0035 now require the guide.
+  Verified: Tracker validates; engine settings named in the guide checked against game main. Document only: no technique has been built or measured.
+  Remaining: Apply during art work
 - **2026-12-28 19:20Z** · `claude-code-dartonx-pc` · T-0080 · _claim_
   Claimed T-0080: Quest visual techniques guide, linked to the art tasks
 - **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0025 · _release_
@@ -100,7 +104,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Both arenas use the shared greybox colour palette, glowing accents and tinted sky (merged in PR 32).
   Verified: Level layout tests pass in the full run (106 of 106 on 2026-12-27); owner played both levels in the headset with the colours
   Remaining: 72 Hz with the colours is not yet measured over a full run: Tools/Perf/perf_capture.py (T-0024) will show it
-- **2026-12-27 00:47Z** · `claude-code-dartonx-pc` · T-0060 · _note_
-  Reworked after T-0073/T-0076 changed the pods; the first acceptance line now names the current pods. The 2-3 openings goal is not met with missiles: owner to decide.
 
-_160 older entries in `tracking/reports/`._
+_161 older entries in `tracking/reports/`._
