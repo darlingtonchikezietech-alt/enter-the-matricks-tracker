@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "qa",
   "repo": "tracker",
-  "status": "in_progress",
+  "status": "todo",
   "priority": 1,
   "depends_on": [
     "T-0020",
@@ -22,12 +22,18 @@
     "Weapon feel validated with testers"
   ],
   "description": "",
-  "assignee": "claude-code-dartonx-pc",
+  "assignee": null,
   "history": [
     {
       "time": "2026-12-28T11:42:50Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-28T11:42:55Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "released",
+      "reason": "Evidence in docs/reports/M2/gate-evidence.md. 72 Hz met on Quest 3. Weapon feel still needs testers other than the owner, or an owner decision to go ahead without them."
     }
   ]
 }

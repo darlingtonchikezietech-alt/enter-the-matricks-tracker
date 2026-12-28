@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0025 · _release_
+  Evidence in docs/reports/M2/gate-evidence.md. 72 Hz met on Quest 3. Weapon feel still needs testers other than the owner, or an owner decision to go ahead without them.
 - **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0025 · _claim_
   Claimed T-0025: M2 gate: vertical slice validated on hardware
 - **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0065 · _complete_ · commits: 060cf56
@@ -100,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Reworked after T-0073/T-0076 changed the pods; the first acceptance line now names the current pods. The 2-3 openings goal is not met with missiles: owner to decide.
 - **2026-12-27 00:30Z** · `claude-code-dartonx-pc` · T-0024 · _claim_
   Claimed T-0024: Performance capture tooling + 30-minute soak script
-- **2026-12-27 00:20Z** · `owner` · T-0077 · _review_
-  Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_158 older entries in `tracking/reports/`._
+_159 older entries in `tracking/reports/`._

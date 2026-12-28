@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-28T11:42:50Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T11:42:55Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 57/79 done (72%) · todo: 19 · in_progress: 1 · review: 1 · blocked: 1 · done: 57
+**Progress:** 57/79 done (72%) · todo: 20 · in_progress: 0 · review: 1 · blocked: 1 · done: 57
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,15 +15,7 @@ _Generated 2026-12-28T11:42:50Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0025 M2 gate: vertical slice validated on hardware | claude-code-dartonx-pc | 2026-12-28T11:42:50Z | 2026-12-28T11:42:50Z |  |
-
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0025 | 1 | M2 | qa | tracker | M2 gate: vertical slice validated on hardware | T-0020, T-0021, T-0022, T-0023, T-0024, T-0019 | claude-code-dartonx-pc |
+_None. Every task is free._
 
 ## Review (1)
 
@@ -37,7 +29,7 @@ _Generated 2026-12-28T11:42:50Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (19)
+## Todo (20)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -47,6 +39,7 @@ _Generated 2026-12-28T11:42:50Z by `tools/agent.py render`. Do not edit by hand.
 | T-0008 🟢 ready | 2 | M0 | art | game | Open-frame rig blockout mesh (seat, knee guard, weapon arms) | T-0006 |  |
 | T-0016 | 1 | M1 | qa | tracker | M1 gate: 3-minute combat test on Quest 2 (comfort, readability, perf capture) | T-0014, T-0015, T-0012, T-0010 |  |
 | T-0057 🟢 ready | 1 | M1 | platform | game | Deploy the packaged build to a physical Quest 2: install, 72 Hz, tracking, input (split from T-0006) | - |  |
+| T-0025 🟢 ready | 1 | M2 | qa | tracker | M2 gate: vertical slice validated on hardware | T-0020, T-0021, T-0022, T-0023, T-0024, T-0019 |  |
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
