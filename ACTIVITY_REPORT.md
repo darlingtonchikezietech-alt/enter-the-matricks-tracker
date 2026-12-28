@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 23:45Z** · `claude-code-dartonx-pc` · T-0029 · _claim_
+  Claimed T-0029: Level 2 full schedule + train gating (P-14)
 - **2026-12-28 23:45Z** · `owner` · T-0029 · _review_
   Changes requested. Headset run 2026-12-29 (by voice): the bombers die off before they make it to the center and very few come out; 'yes, increase their number'. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 23:25Z** · `claude-code-dartonx-pc` · T-0029 · _complete_ · commits: 5e4e2e2
@@ -96,7 +98,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to hear it in the headset. Confirm the rights to the three supplied files before release
 - **2026-12-27 09:08Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
   Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
-- **2026-12-27 09:08Z** · `owner` · T-0078 · _review_
-  Changes requested. Owner supplied their own laser sounds (single shot and burst) in chat and asked to use them for the cannon fire. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_176 older entries in `tracking/reports/`._
+_177 older entries in `tracking/reports/`._

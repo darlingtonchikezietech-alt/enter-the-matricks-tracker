@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "encounters",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0027",
@@ -40,6 +40,11 @@
       "agent": "owner",
       "event": "changes_requested",
       "note": "Headset run 2026-12-29 (by voice): the bombers die off before they make it to the center and very few come out; 'yes, increase their number'. Recorded on the owner's behalf by claude-code-dartonx-pc."
+    },
+    {
+      "time": "2026-12-28T23:45:32Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
     }
   ],
   "result": {
