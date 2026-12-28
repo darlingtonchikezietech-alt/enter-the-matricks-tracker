@@ -6,6 +6,7 @@
 > v1.3 (2026-11-17) adds P-32 (Gatebreaker artillery) and P-33 (early-transition rule in boss phases).
 > v1.4 (2026-11-18) adds P-34: rapid-fire cannons (10 shots/s, 25 damage, about 100 shots before overheat) and boss cores retuned to match.
 > v1.5 (2026-12-26) adds P-35: guided missile pods on both cannon arms (B and Y), provisional until the balance check.
+> v1.6 (2026-12-28) adds P-36 (Level 1 as built) and P-37: a boss core loses at most half its health per opening; about 51 voice lines.
 **Quest 2, 3 and 3S · Quest 2 sets the performance floor · Unreal Engine · Single-player survival shooter** **[P-31]**
 
 > **Two cannons. One evacuation. Hold until the last signal.**
@@ -450,7 +451,7 @@ The transfer equipment sits **in front of and below** the player's rig in the ce
 Prototype damage pools:
 
 - Two shield nodes: **600 HP each**.
-- Furnace core: **6,500 HP** (≈2–3 exposures at 70% accuracy, per `tools/balance_sim.py`). **[P-34]**
+- Furnace core: **6,500 HP** (≈2–3 exposures at 70% accuracy, per `tools/balance_sim.py`). **[P-34]** It loses at most half of that per opening, then shuts. **[P-37]**
 - Furnace charge chamber: **240 HP**, weak point; breaking it interrupts the attack. **[P-09]**
 - Armor outside designated targets: immune, with clear deflection feedback.
 - No hidden timed damage immunity after the core opens.
@@ -505,7 +506,7 @@ Prototype pools:
 
 - Three paired-node sets.
 - Each node: **240 HP**.
-- Central core: **8,000 HP**, damage persistent across exposures. **[P-34]**
+- Central core: **8,000 HP**, damage persistent across exposures. **[P-34]** It loses at most half of that per opening, then shuts. **[P-37]**
 - **[P-06] Fallback exposure:** after all three node sets are destroyed, every sweep warning exposes a **sweep emitter** (160 HP, weak point). Breaking it staggers the Conductor and opens the core for 5 s. Unbroken sweeps repeat about every 10 s, so the player always gets another opening. At 50% accuracy the sim needs about 3.2 windows (after P-34), so this fallback is still load-bearing.
 - No softlock if the player fails to finish during earlier openings.
 - Assisted mode extends pairing windows to **10 seconds**.
@@ -751,7 +752,7 @@ Counts represent distinct production assets or kits. Variants should reuse mater
 | UI | Calibration, pause, settings, HUD, warnings, results | Critical |
 | Audio | Approximately 50–70 designed effects plus variants | High |
 | Music | 2 mission beds, 2 boss layers, opening/ending stingers | Medium |
-| Voice | Approximately 35–45 short lines across Mara and RIG-6 | Medium |
+| Voice | Approximately 51 short lines across Mara and RIG-6 **[P-37]** | Medium |
 | Marketing | Logo, key art, screenshots, trailer captures | Later |
 
 ### Asset acceptance
