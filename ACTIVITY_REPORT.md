@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 22:22Z** · `claude-code-dartonx-pc` · T-0028 · _note_
+  Owner headset test, Quest 3, 28 Dec 2026 (build 2e52e78f): 'I've tested the game. Everything went well.' Headset log: Level 1 2:26 at 93% accuracy, Level 2 0:59 at 75%, no failures, no errors. The Conductor lasted 16 s and fell in its 2nd core opening; node pair 3 and the sweep emitter were not seen. The Gatebreaker lasted 11 s and fell in its 1st opening. Evidence for P-37. Approval not yet given.
 - **2026-12-28 21:45Z** · `claude-code-dartonx-pc` · T-0028 · _complete_ · commits: db6fc8c
   The Conductor boss: three node pairs with the 6 s pairing window (10 s Assisted), 8000 HP core, braceable rig sweeps, emitter fallback, boss checkpoint and 12 reinforcements, at the end of Level 2's stand-in waves. Shared boss code moved to ABossBase and UBossEffectsComponent.
   Verified: 124/124 ETM tests, including no softlock at 70%, 50% and 20% accuracy and with every opening ignored for 5 minutes. PC autopilot finishes the campaign repeatedly with no errors; it needs one core opening (P-37). Android package built. Not yet played on the headset.
@@ -100,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   40 short lines for Mara and RIG-6, triggered by the game; labelled subtitles on the rig frame (size and on/off settings work); one voice at a time; required lines hold a phase open (P-13); other sound drops to 40% while a line plays.
   Verified: 113 of 113 ETM tests, 4 new, on the combined local tree; autopilot played both levels repeatedly on the PC and the story lines came in order; Android package builds with the recordings
   Remaining: Not heard or seen in the headset: loudness, ducking by ear and the subtitle position need the owner. Recordings use Windows' built-in voices: replace before release
-- **2026-12-27 00:55Z** · `claude-code-dartonx-pc` · T-0032 · _claim_
-  Claimed T-0032: Placeholder VO (Mara, RIG-6) and subtitles with speaker labels
 
-_165 older entries in `tracking/reports/`._
+_166 older entries in `tracking/reports/`._
