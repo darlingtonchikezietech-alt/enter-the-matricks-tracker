@@ -1,0 +1,19 @@
+{
+  "id": "T-0081",
+  "title": "Bosses: each core opening takes at most half the core's health (P-37)",
+  "milestone": "M3",
+  "area": "boss",
+  "repo": "game",
+  "status": "todo",
+  "priority": 1,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/Bosses/**,docs/PLAN_REVIEW.md,docs/PRODUCT_BIBLE.md"
+  ],
+  "acceptance": [
+    "No core falls in one opening, whatever the damage;Missile and cannon damage unchanged"
+  ],
+  "description": "Owner in chat, 28 Dec 2026: 'Approve, longer bosses'. Headset log: Gatebreaker 11 s and 1 opening, Conductor 16 s and 2 openings.",
+  "assignee": null,
+  "history": []
+}
