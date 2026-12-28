@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 22:59Z** · `owner` · T-0081 · _review_
+  Approved. Owner in chat, 28 Dec 2026: 'Approve, start Level 2' (question: 'Do you approve the longer bosses?'), after playing it on Quest 3. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 22:55Z** · `claude-code-dartonx-pc` · T-0081 · _note_
   Owner headset test, Quest 3, 28 Dec 2026 (build 0328d910): 'the game ran well. I like the length of the shooting. It's good.' Headset log: Gatebreaker 26 s (was 11 s), Conductor 29 s on the winning attempt (was 16 s). Level 1 2:53 at 86%, Level 2 1:28 at 67%, including one rig failure at the Conductor and a retry from the boss checkpoint that worked. No errors. Formal approval not yet given.
 - **2026-12-28 22:31Z** · `claude-code-dartonx-pc` · T-0081 · _complete_ · commits: 49ad583
@@ -96,9 +98,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Changes requested. Owner supplied their own missile sound in chat and asked to fine-tune it and use it for the launch. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0032 · _note_
   Correction to the result: RIG-6's lines went up by 5 to 10 dB and Mara's by 2 to 7 dB, not 5 to 10 for every line.
-- **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0078 · _complete_ · commits: c794a72
-  New synthesised placeholder sounds for shots, missile launches, blasts and overheating replace a pitched-down test tone; lock, dry-fire and boss warning pings are louder.
-  Verified: 114 of 114 ETM tests on the combined local tree; 68-86% of each sound is above 300 Hz; mix of both guns, five blasts measured offline; Android package contains all four sounds
-  Remaining: Not heard in the headset yet
 
-_171 older entries in `tracking/reports/`._
+_172 older entries in `tracking/reports/`._

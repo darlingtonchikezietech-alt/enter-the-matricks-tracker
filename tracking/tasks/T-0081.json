@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "boss",
   "repo": "game",
-  "status": "review",
+  "status": "done",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -28,6 +28,12 @@
       "time": "2026-12-28T22:31:50Z",
       "agent": "claude-code-dartonx-pc",
       "event": "completed"
+    },
+    {
+      "time": "2026-12-28T22:59:14Z",
+      "agent": "owner",
+      "event": "approved",
+      "note": "Owner in chat, 28 Dec 2026: 'Approve, start Level 2' (question: 'Do you approve the longer bosses?'), after playing it on Quest 3. Recorded on the owner's behalf by claude-code-dartonx-pc."
     }
   ],
   "result": {
