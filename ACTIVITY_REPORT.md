@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 11:40Z** · `owner` · T-0049 · _review_
+  Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:40Z** · `owner` · T-0032 · _review_
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:40Z** · `owner` · T-0024 · _review_
@@ -102,9 +104,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to try it in the headset. Stacked on t-0073: merge that first. Bible P-35 still says 7 s for each missile.
 - **2026-12-26 21:59Z** · `claude-code-dartonx-pc` · T-0076 · _claim_
   Claimed T-0076: Full missile reload in 5 seconds
-- **2026-12-26 21:58Z** · `claude-code-dartonx-pc` · T-0075 · _complete_ · commits: 6936be4
-  Pause panel: a thumbstick click asks 'go to main menu?', a second click leaves; any other choice goes back. The world stays paused until the title loads and an abandoned level records no result.
-  Verified: 107/107 automation tests on the combined local tree, including new Interruptions.PauseToMainMenu
-  Remaining: Owner to try it in the headset. Stacked on t-0072: merge that first.
 
-_146 older entries in `tracking/reports/`._
+_147 older entries in `tracking/reports/`._
