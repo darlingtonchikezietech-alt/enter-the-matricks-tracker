@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 23:24Z** · `claude-code-dartonx-pc` · T-0029 · _note_
+  Widened paths to the files the level needs. Proposed P-38 (Level 2 as built).
 - **2026-12-28 22:59Z** · `claude-code-dartonx-pc` · T-0029 · _claim_
   Claimed T-0029: Level 2 full schedule + train gating (P-14)
 - **2026-12-28 22:59Z** · `owner` · T-0081 · _review_
@@ -96,7 +98,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to hear the tuned launch in the headset. The launch file's label gives its origin as unknown: confirm the rights before release
 - **2026-12-27 09:03Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
   Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
-- **2026-12-27 09:03Z** · `owner` · T-0078 · _review_
-  Changes requested. Owner supplied their own missile sound in chat and asked to fine-tune it and use it for the launch. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_173 older entries in `tracking/reports/`._
+_174 older entries in `tracking/reports/`._

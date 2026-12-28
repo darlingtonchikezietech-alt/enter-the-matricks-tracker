@@ -11,7 +11,12 @@
     "T-0028"
   ],
   "paths": [
-    "Content/ETM/Encounters/L2/**"
+    "Content/ETM/Encounters/L2/**",
+    "Content/ETM/Maps/L2_Junction.umap",
+    "Source/ETM/Encounters/**",
+    "Source/ETM/Enemies/**",
+    "Source/ETM/Core/Game/**",
+    "Tools/LevelGen/**"
   ],
   "acceptance": [
     "Matches §10 storyboard",
