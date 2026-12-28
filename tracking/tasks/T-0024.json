@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "perf",
   "repo": "game",
-  "status": "review",
+  "status": "done",
   "priority": 2,
   "depends_on": [
     "T-0006"
@@ -30,6 +30,12 @@
       "time": "2026-12-27T00:47:08Z",
       "agent": "claude-code-dartonx-pc",
       "event": "completed"
+    },
+    {
+      "time": "2026-12-28T11:40:51Z",
+      "agent": "owner",
+      "event": "approved",
+      "note": "Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc."
     }
   ],
   "result": {

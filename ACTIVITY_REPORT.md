@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 11:40Z** · `owner` · T-0024 · _review_
+  Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 18:49Z** · `claude-code-dartonx-pc` · T-0066 · _note_
   72 Hz with the colours, over a full run: 30-minute soak on a Quest 3, 27 Dec 19:18-19:48 (APK md5 fd2e9cd3): PASS. CPU p95 5.36 ms, GPU p95 6.63 ms (one average a second), 72 Hz, missed frames 0.68%, peak memory 699 MB, growth 3.2 MB, no throttling (chip 64.0 C, skin 42.9 C), no crash, 40 levels played by the autopilot. On a desk, not worn.
 - **2026-12-27 18:48Z** · `claude-code-dartonx-pc` · T-0024 · _note_
@@ -104,9 +106,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to try it in the headset. Stacked on t-0072: merge that first.
 - **2026-12-26 21:57Z** · `claude-code-dartonx-pc` · T-0075 · _claim_
   Claimed T-0075: Main menu option on the pause panel
-- **2026-12-26 21:52Z** · `claude-code-dartonx-pc` · T-0074 · _complete_ · commits: b89af42
-  Level 1's stand-in waves now end with the Gatebreaker at the centre entrance: up to 3 adds at a time, retry from the boss, its death completes the level
-  Verified: 106/106 automation tests on the combined local tree, incl. new ETM.Level1.GatebreakerEndsTheLevel
-  Remaining: Owner to fight it in the headset; core health stays 6500 until then
 
-_144 older entries in `tracking/reports/`._
+_145 older entries in `tracking/reports/`._
