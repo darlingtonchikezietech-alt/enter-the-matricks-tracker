@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 11:41Z** · `owner` · T-0060 · _review_
+  Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:40Z** · `owner` · T-0049 · _review_
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:40Z** · `owner` · T-0032 · _review_
@@ -102,7 +104,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   The whole pod comes back 4 s after the last shot while some are left, or 5 s after running empty. Every shot restarts the wait.
   Verified: 107/107 automation tests on the combined local tree
   Remaining: Owner to try it in the headset. Stacked on t-0073: merge that first. Bible P-35 still says 7 s for each missile.
-- **2026-12-26 21:59Z** · `claude-code-dartonx-pc` · T-0076 · _claim_
-  Claimed T-0076: Full missile reload in 5 seconds
 
-_147 older entries in `tracking/reports/`._
+_148 older entries in `tracking/reports/`._

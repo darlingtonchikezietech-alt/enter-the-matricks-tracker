@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-28T11:40:58Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T11:41:01Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 49/79 done (62%) · todo: 21 · in_progress: 0 · review: 8 · blocked: 1 · done: 49
+**Progress:** 50/79 done (63%) · todo: 21 · in_progress: 0 · review: 7 · blocked: 1 · done: 50
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 24 | 35 | `███████░░░` |
+| M2 | 25 | 35 | `███████░░░` |
 | M3 | 4 | 8 | `█████░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -17,11 +17,10 @@ _Generated 2026-12-28T11:40:58Z by `tools/agent.py render`. Do not edit by hand.
 
 _None. Every task is free._
 
-## Review (8)
+## Review (7)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
-| T-0060 | 1 | M2 | weapons | tracker | P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures | - | claude-code-dartonx-pc |
 | T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0069 | 1 | M2 | enemies | game | Siphons latch on top of the junction, in view, instead of hidden behind it | - | claude-code-dartonx-pc |
 | T-0071 | 1 | M2 | ui | game | Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked | - | claude-code-dartonx-pc |
@@ -48,7 +47,7 @@ _None. Every task is free._
 | T-0057 🟢 ready | 1 | M1 | platform | game | Deploy the packaged build to a physical Quest 2: install, 72 Hz, tracking, input (split from T-0006) | - |  |
 | T-0025 🟢 ready | 1 | M2 | qa | tracker | M2 gate: vertical slice validated on hardware | T-0020, T-0021, T-0022, T-0023, T-0024, T-0019 |  |
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
-| T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
+| T-0065 🟢 ready | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 |  |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0025 |  |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 |  |
@@ -62,7 +61,7 @@ _None. Every task is free._
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (49)
+## Done (50)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -92,6 +91,7 @@ _None. Every task is free._
 | T-0021 | 1 | M2 | boss | game | Gatebreaker boss prototype (P-02, P-09, P-10) | T-0017 | claude-code-dartonx-pc |
 | T-0045 | 1 | M2 | enemies | game | Attack tokens in the enemy base: cap simultaneous attacks (bible section 14: max 2 dangerous attacks) | - | claude-code-dartonx-pc |
 | T-0052 | 1 | M2 | save | game | Move the calibration and control-scheme saves to the checked save format (damaged files crash the engine's loader) | T-0023 | claude-code-dartonx-pc |
+| T-0060 | 1 | M2 | weapons | tracker | P-35 balance: add missile pods to balance_sim.py and confirm boss cores still take 2-3 exposures | - | claude-code-dartonx-pc |
 | T-0061 | 1 | M2 | weapons | game | Missile lock-on: hold a cannon's aim on an enemy 0.5 s to lock, break after 0.3 s off target | - | claude-code-dartonx-pc |
 | T-0062 | 1 | M2 | weapons | game | Guided missile: pod with 2 missiles per arm, homing or straight flight, impact explosion with splash, 7 s auto reload | T-0061 | claude-code-dartonx-pc |
 | T-0063 | 1 | M2 | input | game | Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD | T-0062 | claude-code-dartonx-pc |
