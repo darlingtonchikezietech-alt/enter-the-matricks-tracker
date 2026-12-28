@@ -1,0 +1,24 @@
+{
+  "id": "T-0080",
+  "title": "Quest visual techniques guide, linked to the art tasks",
+  "milestone": "M3",
+  "area": "art",
+  "repo": "tracker",
+  "status": "todo",
+  "priority": 2,
+  "depends_on": [],
+  "paths": [
+    "docs/QUEST_VISUAL_TECHNIQUES.md",
+    "README.md",
+    "CLAUDE.md",
+    "tracking/tasks/T-0034.json",
+    "tracking/tasks/T-0035.json"
+  ],
+  "acceptance": [
+    "All 11 techniques from the owner's list recorded with their Quest version",
+    "T-0034 and T-0035 point to the guide"
+  ],
+  "description": "Owner in chat, 28 Dec 2026: 'Add these to the project and apply when needed.'",
+  "assignee": null,
+  "history": []
+}

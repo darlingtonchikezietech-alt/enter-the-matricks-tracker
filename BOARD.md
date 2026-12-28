@@ -1,15 +1,15 @@
 # Task Board
 
-_Generated 2026-12-28T11:42:55Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T19:20:13Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 57/79 done (72%) · todo: 20 · in_progress: 0 · review: 1 · blocked: 1 · done: 57
+**Progress:** 57/80 done (71%) · todo: 21 · in_progress: 0 · review: 1 · blocked: 1 · done: 57
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
 | M2 | 32 | 35 | `█████████░` |
-| M3 | 4 | 8 | `█████░░░░░` |
+| M3 | 4 | 9 | `████░░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
 
@@ -29,7 +29,7 @@ _None. Every task is free._
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (20)
+## Todo (21)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -45,6 +45,7 @@ _None. Every task is free._
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0025 |  |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 |  |
 | T-0033 | 1 | M3 | qa | tracker | M3 gate: both missions end to end in a packaged build | T-0026, T-0029, T-0030, T-0031 |  |
+| T-0080 🟢 ready | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - |  |
 | T-0038 | 1 | M4 | qa | tracker | 10-player playtest: duration, comprehension, comfort | T-0034, T-0035, T-0036, T-0037 |  |
 | T-0034 | 2 | M4 | art | game | Final enemy and boss art + animation | T-0004, T-0033 |  |
 | T-0035 | 2 | M4 | art | game | Environment art kits for both arenas | T-0033 |  |
