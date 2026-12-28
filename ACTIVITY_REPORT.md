@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 22:23Z** · `claude-code-dartonx-pc` · T-0081 · _claim_
+  Claimed T-0081: Bosses: each core opening takes at most half the core's health (P-37)
 - **2026-12-28 22:23Z** · `owner` · T-0028 · _review_
   Approved. Owner in chat, 28 Dec 2026: 'Approve, longer bosses', after playing it on Quest 3. Accepts P-37, with a limit of half the core's health per opening for both bosses as a separate change. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 22:23Z** · `owner` · T-0026 · _review_
@@ -98,7 +100,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Owner to judge the new loudness in the headset. Recordings use Windows' built-in voices: replace before release
 - **2026-12-27 07:40Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
   Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
-- **2026-12-27 07:40Z** · `claude-code-dartonx-pc` · T-0032 · _claim_
-  Claimed T-0032: Placeholder VO (Mara, RIG-6) and subtitles with speaker labels
 
-_168 older entries in `tracking/reports/`._
+_169 older entries in `tracking/reports/`._

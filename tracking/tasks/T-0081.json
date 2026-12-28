@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "boss",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -17,6 +17,12 @@
     "Missile and cannon damage unchanged"
   ],
   "description": "Owner in chat, 28 Dec 2026: 'Approve, longer bosses'. Headset log: Gatebreaker 11 s and 1 opening, Conductor 16 s and 2 openings.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-28T22:23:49Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
