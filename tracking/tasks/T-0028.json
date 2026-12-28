@@ -7,17 +7,25 @@
   "status": "todo",
   "priority": 1,
   "depends_on": [
-    "T-0025"
+    "T-0021"
   ],
   "paths": [
-    "Source/ETM/Bosses/Conductor/**",
-    "Content/ETM/Bosses/Conductor/**"
+    "Source/ETM/Bosses/**",
+    "Content/ETM/Bosses/Conductor/**",
+    "Source/ETM/Core/**",
+    "Source/ETM/Dialogue/**",
+    "Source/ETM/UI/**",
+    "Source/ETM/Platform/SoakPilot*",
+    "Content/ETM/Audio/VO/**",
+    "Content/ETM/Maps/L2_Junction.umap",
+    "Tools/LevelGen/make_l2_greybox.py",
+    "docs/PLAN_REVIEW.md"
   ],
   "acceptance": [
     "No softlock at 50% accuracy",
     "Assisted pairing window 10s"
   ],
-  "description": "",
+  "description": "Owner in chat, 28 Dec 2026, after playing the full Level 1: 'go ahead with the next step'. Started before the M2 tester check, as Level 1 was; the check (T-0025) must still be done before the M3 gate (T-0033). Playable at the end of Level 2's stand-in waves until T-0029 builds the full schedule.",
   "assignee": null,
   "history": []
 }
