@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0025 · _claim_
+  Claimed T-0025: M2 gate: vertical slice validated on hardware
 - **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0065 · _complete_ · commits: 060cf56
   Missile playtest report: the owner completed both levels with missiles on Quest 3; speed, reload, pod size, lock colours and launch sound were changed on request and played again.
   Verified: Device log of 27 Dec (both levels completed) and the owner's comments in chat
@@ -100,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Claimed T-0024: Performance capture tooling + 30-minute soak script
 - **2026-12-27 00:20Z** · `owner` · T-0077 · _review_
   Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-27 00:20Z** · `owner` · T-0076 · _review_
-  Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_157 older entries in `tracking/reports/`._
+_158 older entries in `tracking/reports/`._

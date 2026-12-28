@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "qa",
   "repo": "tracker",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0020",
@@ -22,6 +22,12 @@
     "Weapon feel validated with testers"
   ],
   "description": "",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-28T11:42:50Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
