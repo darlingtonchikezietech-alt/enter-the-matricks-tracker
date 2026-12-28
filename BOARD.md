@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-28T11:41:15Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T11:41:17Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 54/79 done (68%) · todo: 21 · in_progress: 0 · review: 3 · blocked: 1 · done: 54
+**Progress:** 55/79 done (70%) · todo: 21 · in_progress: 0 · review: 2 · blocked: 1 · done: 55
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 29 | 35 | `████████░░` |
+| M2 | 30 | 35 | `█████████░` |
 | M3 | 4 | 8 | `█████░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -17,11 +17,10 @@ _Generated 2026-12-28T11:41:15Z by `tools/agent.py render`. Do not edit by hand.
 
 _None. Every task is free._
 
-## Review (3)
+## Review (2)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
-| T-0071 | 1 | M2 | ui | game | Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked | - | claude-code-dartonx-pc |
 | T-0078 | 1 | M2 | audio | game | Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers | - | claude-code-dartonx-pc |
 | T-0079 | 1 | M2 | perf | game | Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen | - | claude-code-dartonx-pc |
 
@@ -57,7 +56,7 @@ _None. Every task is free._
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (54)
+## Done (55)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -94,6 +93,7 @@ _None. Every task is free._
 | T-0067 | 1 | M2 | gameplay | game | Missiles lock and home on the boss's open target instead of its immune hull | T-0064 | claude-code-dartonx-pc |
 | T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0069 | 1 | M2 | enemies | game | Siphons latch on top of the junction, in view, instead of hidden behind it | - | claude-code-dartonx-pc |
+| T-0071 | 1 | M2 | ui | game | Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked | - | claude-code-dartonx-pc |
 | T-0072 | 1 | M2 | input | game | Trigger beats grip: a firm hold never stops a cannon from firing | - | claude-code-dartonx-pc |
 | T-0073 | 1 | M2 | gameplay | game | Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm | T-0064 | claude-code-dartonx-pc |
 | T-0074 | 1 | M2 | encounters | game | Bring the Gatebreaker out at the end of Level 1's stand-in waves | - | claude-code-dartonx-pc |
