@@ -7,16 +7,27 @@
   "status": "todo",
   "priority": 1,
   "depends_on": [
-    "T-0025"
+    "T-0021",
+    "T-0022",
+    "T-0031"
   ],
   "paths": [
-    "Content/ETM/Encounters/L1/**"
+    "Content/ETM/Encounters/L1/**",
+    "Source/ETM/Encounters/**",
+    "Source/ETM/Core/**",
+    "Source/ETM/Dialogue/**",
+    "Source/ETM/Platform/SoakPilot*",
+    "Source/ETM/Platform/Tests/SoakPilotTest.cpp",
+    "Content/ETM/Audio/VO/**",
+    "Content/ETM/Maps/L1_Breach.umap",
+    "Tools/LevelGen/make_l1_greybox.py",
+    "Tools/Voice/**"
   ],
   "acceptance": [
-    "Matches \u00a79 storyboard",
+    "Matches §9 storyboard",
     "Railway progress capped 90% until boss dies"
   ],
-  "description": "",
+  "description": "Owner decision in chat, 28 Dec 2026 ('Start Level 1 now'): start before the M2 tester check. The check (T-0025) must be done before the M3 gate (T-0033).",
   "assignee": null,
   "history": []
 }

@@ -7,6 +7,7 @@
   "status": "todo",
   "priority": 1,
   "depends_on": [
+    "T-0025",
     "T-0026",
     "T-0029",
     "T-0030",
