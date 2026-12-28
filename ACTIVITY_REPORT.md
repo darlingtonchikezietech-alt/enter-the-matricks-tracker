@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 22:55Z** · `claude-code-dartonx-pc` · T-0081 · _note_
+  Owner headset test, Quest 3, 28 Dec 2026 (build 0328d910): 'the game ran well. I like the length of the shooting. It's good.' Headset log: Gatebreaker 26 s (was 11 s), Conductor 29 s on the winning attempt (was 16 s). Level 1 2:53 at 86%, Level 2 1:28 at 67%, including one rig failure at the Conductor and a retry from the boss checkpoint that worked. No errors. Formal approval not yet given.
 - **2026-12-28 22:31Z** · `claude-code-dartonx-pc` · T-0081 · _complete_ · commits: 49ad583
   Both boss cores lose at most half their health per opening and then shut. One setting on ABossBase.
   Verified: 125/125 ETM tests, including a hit of 100,000 damage on each core. PC autopilot (99% accuracy) finishes the campaign repeatedly with no errors and needs two openings on each boss. Android package built. Not yet played on the headset.
@@ -98,9 +100,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   New synthesised placeholder sounds for shots, missile launches, blasts and overheating replace a pitched-down test tone; lock, dry-fire and boss warning pings are louder.
   Verified: 114 of 114 ETM tests on the combined local tree; 68-86% of each sound is above 300 Hz; mix of both guns, five blasts measured offline; Android package contains all four sounds
   Remaining: Not heard in the headset yet
-- **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0032 · _complete_ · commits: 9ecf0c9, 4277698
-  40 short lines for Mara and RIG-6 with labelled subtitles, one voice at a time. After the owner's headset test every line is levelled to about -14 dB (5-10 dB louder), and other sound drops to 55% while a line plays.
-  Verified: 114 of 114 ETM tests on the combined local tree; all 40 recordings measured at -14.0 to -14.4 dB with no clipping; Android package builds
-  Remaining: Owner to judge the new loudness in the headset. Recordings use Windows' built-in voices: replace before release
 
-_170 older entries in `tracking/reports/`._
+_171 older entries in `tracking/reports/`._
