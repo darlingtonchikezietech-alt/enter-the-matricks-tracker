@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "boss",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0021"
@@ -26,6 +26,12 @@
     "Assisted pairing window 10s"
   ],
   "description": "Owner in chat, 28 Dec 2026, after playing the full Level 1: 'go ahead with the next step'. Started before the M2 tester check, as Level 1 was; the check (T-0025) must still be done before the M3 gate (T-0033). Playable at the end of Level 2's stand-in waves until T-0029 builds the full schedule.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-28T21:27:09Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 21:27Z** · `claude-code-dartonx-pc` · T-0028 · _claim_
+  Claimed T-0028: Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06)
 - **2026-12-28 21:27Z** · `claude-code-dartonx-pc` · T-0026 · _complete_ · commits: dfa1397,33cf8ff
   Full Level 1: 51 enemies in the storyboard's eight phases, weapons check, midpoint repair, checkpoints, railway power capped at 90% until the Gatebreaker falls. After the first headset run, waiting in cleared rooms was removed at the owner's request (P-36).
   Verified: 118/118 ETM tests. PC autopilot plays the campaign end to end twice. Owner played both builds on Quest 3 on 28 Dec 2026: first run 5:13 ('a bit slow'), second run 3:01, no failures, boss core opened twice; owner: 'Everything went well. It's good enough, so we can go ahead with the next step.'
@@ -100,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   One shared FETMTestWorld (Source/ETM/Tests/ETMTestWorld.h) replaces ten copies and collects garbage after each world; tests on the engine's own wrapper do the same.
   Verified: 109 of 109 twice in a row on the combined local tree; the 'exceeds the budget' warning went from 2 lines to 0
   Remaining: Four test files on branches not merged yet (T-0024, T-0068, T-0069, T-0071) still use the old way; switch them once merged
-- **2026-12-27 00:49Z** · `claude-code-dartonx-pc` · T-0049 · _claim_
-  Claimed T-0049: Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run
 
-_163 older entries in `tracking/reports/`._
+_164 older entries in `tracking/reports/`._
