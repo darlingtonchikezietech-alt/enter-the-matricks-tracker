@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 22:59Z** · `claude-code-dartonx-pc` · T-0029 · _claim_
+  Claimed T-0029: Level 2 full schedule + train gating (P-14)
 - **2026-12-28 22:59Z** · `owner` · T-0081 · _review_
   Approved. Owner in chat, 28 Dec 2026: 'Approve, start Level 2' (question: 'Do you approve the longer bosses?'), after playing it on Quest 3. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 22:55Z** · `claude-code-dartonx-pc` · T-0081 · _note_
@@ -96,7 +98,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 - **2026-12-27 09:03Z** · `owner` · T-0078 · _review_
   Changes requested. Owner supplied their own missile sound in chat and asked to fine-tune it and use it for the launch. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-27 07:45Z** · `claude-code-dartonx-pc` · T-0032 · _note_
-  Correction to the result: RIG-6's lines went up by 5 to 10 dB and Mara's by 2 to 7 dB, not 5 to 10 for every line.
 
-_172 older entries in `tracking/reports/`._
+_173 older entries in `tracking/reports/`._
