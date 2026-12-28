@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 22:23Z** · `owner` · T-0026 · _review_
+  Approved. Owner in chat, 28 Dec 2026: 'Approve, longer bosses' (question: 'Do you approve Level 1 and the Conductor?'), after playing it on Quest 3. Accepts P-36. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 22:22Z** · `claude-code-dartonx-pc` · T-0028 · _note_
   Owner headset test, Quest 3, 28 Dec 2026 (build 2e52e78f): 'I've tested the game. Everything went well.' Headset log: Level 1 2:26 at 93% accuracy, Level 2 0:59 at 75%, no failures, no errors. The Conductor lasted 16 s and fell in its 2nd core opening; node pair 3 and the sweep emitter were not seen. The Gatebreaker lasted 11 s and fell in its 1st opening. Evidence for P-37. Approval not yet given.
 - **2026-12-28 21:45Z** · `claude-code-dartonx-pc` · T-0028 · _complete_ · commits: db6fc8c
@@ -98,9 +100,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Claimed T-0032: Placeholder VO (Mara, RIG-6) and subtitles with speaker labels
 - **2026-12-27 07:40Z** · `owner` · T-0032 · _review_
   Changes requested. Owner, by voice after a headset test: the spoken hints (gun empty, press the vent) are helpful, but the volume is very low; turn it up. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-27 01:12Z** · `claude-code-dartonx-pc` · T-0032 · _complete_ · commits: 9ecf0c9
-  40 short lines for Mara and RIG-6, triggered by the game; labelled subtitles on the rig frame (size and on/off settings work); one voice at a time; required lines hold a phase open (P-13); other sound drops to 40% while a line plays.
-  Verified: 113 of 113 ETM tests, 4 new, on the combined local tree; autopilot played both levels repeatedly on the PC and the story lines came in order; Android package builds with the recordings
-  Remaining: Not heard or seen in the headset: loudness, ducking by ear and the subtitle position need the owner. Recordings use Windows' built-in voices: replace before release
 
-_166 older entries in `tracking/reports/`._
+_167 older entries in `tracking/reports/`._

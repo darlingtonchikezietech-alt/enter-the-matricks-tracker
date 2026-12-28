@@ -1,15 +1,15 @@
 # Task Board
 
-_Generated 2026-12-28T22:22:33Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T22:23:16Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 57/80 done (71%) · todo: 18 · in_progress: 0 · review: 4 · blocked: 1 · done: 57
+**Progress:** 58/80 done (72%) · todo: 18 · in_progress: 0 · review: 3 · blocked: 1 · done: 58
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
 | M2 | 32 | 35 | `█████████░` |
-| M3 | 4 | 9 | `████░░░░░░` |
+| M3 | 5 | 9 | `██████░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
 
@@ -17,12 +17,11 @@ _Generated 2026-12-28T22:22:33Z by `tools/agent.py render`. Do not edit by hand.
 
 _None. Every task is free._
 
-## Review (4)
+## Review (3)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 | claude-code-dartonx-pc |
-| T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0021, T-0022, T-0031 | claude-code-dartonx-pc |
 | T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0021 | claude-code-dartonx-pc |
 | T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
 
@@ -55,7 +54,7 @@ _None. Every task is free._
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (57)
+## Done (58)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -112,6 +111,7 @@ _None. Every task is free._
 | T-0075 | 2 | M2 | ui | game | Main menu option on the pause panel | T-0059 | claude-code-dartonx-pc |
 | T-0076 | 2 | M2 | weapons | game | Faster missile reload: full in 4 seconds, or 5 from empty | - | claude-code-dartonx-pc |
 | T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - | claude-code-dartonx-pc |
+| T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0021, T-0022, T-0031 | claude-code-dartonx-pc |
 | T-0027 | 1 | M3 | level | game | Level 2 arena greybox | - | claude-code-dartonx-pc |
 | T-0030 | 1 | M3 | platform | game | Pause, tracking loss, headset removal, resume countdown | T-0023 | claude-code-dartonx-pc |
 | T-0031 | 2 | M3 | flow | game | Campaign flow: menus, relocation fade, results, ending | T-0019 | claude-code-dartonx-pc |
