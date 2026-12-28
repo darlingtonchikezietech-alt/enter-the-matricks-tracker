@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "qa",
   "repo": "tracker",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0060",
@@ -19,6 +19,12 @@
     "Lock-on, homing, splash and reload feel right, or changes are logged"
   ],
   "description": "From P-35.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-28T11:42:22Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
