@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 11:41Z** · `owner` · T-0078 · _review_
+  Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:41Z** · `owner` · T-0071 · _review_
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:41Z** · `owner` · T-0070 · _review_
@@ -98,7 +100,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 00:20Z** · `owner` · T-0073 · _review_
   Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-27 00:20Z** · `owner` · T-0072 · _review_
-  Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_153 older entries in `tracking/reports/`._
+_154 older entries in `tracking/reports/`._
