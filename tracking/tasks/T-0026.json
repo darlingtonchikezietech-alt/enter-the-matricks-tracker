@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "encounters",
   "repo": "game",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 1,
   "depends_on": [
     "T-0021",
@@ -28,6 +28,12 @@
     "Railway progress capped 90% until boss dies"
   ],
   "description": "Owner decision in chat, 28 Dec 2026 ('Start Level 1 now'): start before the M2 tester check. The check (T-0025) must be done before the M3 gate (T-0033).",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-28T20:19:42Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

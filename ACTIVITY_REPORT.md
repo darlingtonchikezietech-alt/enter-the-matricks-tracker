@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 20:19Z** · `claude-code-dartonx-pc` · T-0026 · _claim_
+  Claimed T-0026: Level 1 full schedule (51 enemies, timeline, gating P-14)
 - **2026-12-28 19:20Z** · `claude-code-dartonx-pc` · T-0080 · _complete_ · commits: df4fc5a
   Owner's 11 visual techniques recorded with their Quest versions and where each fits this game; art tasks T-0034 and T-0035 now require the guide.
   Verified: Tracker validates; engine settings named in the guide checked against game main. Document only: no technique has been built or measured.
@@ -100,9 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Tools/Perf/perf_capture.py: one command records CPU and GPU p95, missed frames, memory and heat over USB, checks them against bible section 14 and writes a report. --soak runs 30 minutes with ETM.Soak, an in-game autopilot that plays the campaign on a loop.
   Verified: 106 of 106 ETM tests; 9 of 9 tool tests; autopilot finished 44 levels in a row on the PC with no errors; the tool reads a real Unreal per-frame file. NOT yet run against the headset
   Remaining: First real headset run and the 30-minute soak (owner asked to skip headset tests tonight). Whether the Quest reports per-frame GPU time is unknown until then; the tool falls back to the headset's once-a-second figure
-- **2026-12-27 00:47Z** · `claude-code-dartonx-pc` · T-0066 · _complete_ · commits: 14e079a 5f9dd82 
-  Both arenas use the shared greybox colour palette, glowing accents and tinted sky (merged in PR 32).
-  Verified: Level layout tests pass in the full run (106 of 106 on 2026-12-27); owner played both levels in the headset with the colours
-  Remaining: 72 Hz with the colours is not yet measured over a full run: Tools/Perf/perf_capture.py (T-0024) will show it
 
-_161 older entries in `tracking/reports/`._
+_162 older entries in `tracking/reports/`._
