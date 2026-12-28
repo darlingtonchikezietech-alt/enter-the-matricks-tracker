@@ -19,7 +19,9 @@
     "Content/ETM/Audio/VO/**",
     "Content/ETM/Maps/L2_Junction.umap",
     "Tools/LevelGen/make_l2_greybox.py",
-    "docs/PLAN_REVIEW.md"
+    "docs/PLAN_REVIEW.md",
+    "Source/ETM/Encounters/**",
+    "Tools/Voice/**"
   ],
   "acceptance": [
     "No softlock at 50% accuracy",
