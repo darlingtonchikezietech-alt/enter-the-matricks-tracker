@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-28T11:42:22Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T11:42:28Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 57/79 done (72%) · todo: 20 · in_progress: 1 · review: 0 · blocked: 1 · done: 57
+**Progress:** 57/79 done (72%) · todo: 20 · in_progress: 0 · review: 1 · blocked: 1 · done: 57
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,11 +15,9 @@ _Generated 2026-12-28T11:42:22Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0065 Headset playtest of the guided missiles on Quest 3 | claude-code-dartonx-pc | 2026-12-28T11:42:22Z | 2026-12-28T11:42:22Z |  |
+_None. Every task is free._
 
-## In Progress (1)
+## Review (1)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|

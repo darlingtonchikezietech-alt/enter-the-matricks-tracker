@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0065 · _complete_ · commits: 060cf56
+  Missile playtest report: the owner completed both levels with missiles on Quest 3; speed, reload, pod size, lock colours and launch sound were changed on request and played again.
+  Verified: Device log of 27 Dec (both levels completed) and the owner's comments in chat
+  Remaining: Boss balance with missiles watched in later playtests; only one player so far
 - **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0065 · _claim_
   Claimed T-0065: Headset playtest of the guided missiles on Quest 3
 - **2026-12-28 11:41Z** · `owner` · T-0079 · _review_
@@ -98,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 00:20Z** · `owner` · T-0076 · _review_
   Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-27 00:20Z** · `owner` · T-0075 · _review_
-  Approved. Owner approved in chat on 2026-12-27 after playing the build in the headset. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_156 older entries in `tracking/reports/`._
+_157 older entries in `tracking/reports/`._

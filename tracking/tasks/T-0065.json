@@ -4,7 +4,7 @@
   "milestone": "M2",
   "area": "qa",
   "repo": "tracker",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [
     "T-0060",
@@ -25,6 +25,19 @@
       "time": "2026-12-28T11:42:22Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-28T11:42:28Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Missile playtest report: the owner completed both levels with missiles on Quest 3; speed, reload, pod size, lock colours and launch sound were changed on request and played again.",
+    "commits": "060cf56",
+    "verification": "Device log of 27 Dec (both levels completed) and the owner's comments in chat",
+    "remaining": "Boss balance with missiles watched in later playtests; only one player so far",
+    "next": "",
+    "completed_at": "2026-12-28T11:42:28Z"
+  }
 }
