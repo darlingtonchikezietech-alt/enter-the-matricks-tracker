@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "encounters",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [
     "T-0027",
@@ -45,14 +45,19 @@
       "time": "2026-12-28T23:45:32Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-28T23:45:46Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
   ],
   "result": {
-    "summary": "Level 2's full schedule (39 enemies, then up to 12 reinforcements with the Conductor), a train that leaves one carriage per wave with the last held until the core falls, carriage counter, junction alarm, bombers the seated player can see and shoot. Also fixed: missiles and the lock could aim at an empty gap between an enemy's parts.",
-    "commits": "5e4e2e2",
-    "verification": "130/130 automation tests. PC autopilot played the whole campaign repeatedly with no errors or failures (Level 2 in 1:20 at 99% accuracy). Android package built.",
-    "remaining": "Not yet played on a headset: difficulty, bomber visibility and frame rate with this many enemies are unchecked. P-38 awaits the owner.",
+    "summary": "Level 2 after the owner's first headset run: 10 Cradle Bombers instead of 4, in pairs from both sides, twice as fast, and their pods are one-shot weak points only once they glow.",
+    "commits": "5e4e2e2,8ae7b73",
+    "verification": "130/130 automation tests; PC autopilot played the whole campaign six times with no failures (Level 2 in 1:31). Android package built. Owner's run of the previous build: no failures, Level 2 in 2:18 at 92%.",
+    "remaining": "The new bombers are not yet played on a headset. Frame rate not measured. P-38 awaits the owner.",
     "next": "",
-    "completed_at": "2026-12-28T23:25:07Z"
+    "completed_at": "2026-12-28T23:45:46Z"
   }
 }

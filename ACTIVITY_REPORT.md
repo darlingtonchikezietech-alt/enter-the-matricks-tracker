@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 23:45Z** · `claude-code-dartonx-pc` · T-0029 · _complete_ · commits: 5e4e2e2,8ae7b73
+  Level 2 after the owner's first headset run: 10 Cradle Bombers instead of 4, in pairs from both sides, twice as fast, and their pods are one-shot weak points only once they glow.
+  Verified: 130/130 automation tests; PC autopilot played the whole campaign six times with no failures (Level 2 in 1:31). Android package built. Owner's run of the previous build: no failures, Level 2 in 2:18 at 92%.
+  Remaining: The new bombers are not yet played on a headset. Frame rate not measured. P-38 awaits the owner.
 - **2026-12-28 23:45Z** · `claude-code-dartonx-pc` · T-0029 · _claim_
   Claimed T-0029: Level 2 full schedule + train gating (P-14)
 - **2026-12-28 23:45Z** · `owner` · T-0029 · _review_
@@ -96,7 +100,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Cannon shots and the missile launch use the owner's own files, tuned for headset speakers; held fire goes round four takes cut from the burst. Placeholder sounds for blasts and overheating; lock, dry-fire and boss warning pings are louder.
   Verified: 114 of 114 ETM tests on the combined local tree; 80-85% of the owner's sounds is above 300 Hz; both cannons held mix to 0.82 of full scale
   Remaining: Owner to hear it in the headset. Confirm the rights to the three supplied files before release
-- **2026-12-27 09:08Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
-  Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 
-_177 older entries in `tracking/reports/`._
+_178 older entries in `tracking/reports/`._
