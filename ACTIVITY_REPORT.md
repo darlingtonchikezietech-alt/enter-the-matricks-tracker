@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 22:23Z** · `owner` · T-0028 · _review_
+  Approved. Owner in chat, 28 Dec 2026: 'Approve, longer bosses', after playing it on Quest 3. Accepts P-37, with a limit of half the core's health per opening for both bosses as a separate change. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 22:23Z** · `owner` · T-0026 · _review_
   Approved. Owner in chat, 28 Dec 2026: 'Approve, longer bosses' (question: 'Do you approve Level 1 and the Conductor?'), after playing it on Quest 3. Accepts P-36. Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 22:22Z** · `claude-code-dartonx-pc` · T-0028 · _note_
@@ -98,7 +100,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 - **2026-12-27 07:40Z** · `claude-code-dartonx-pc` · T-0032 · _claim_
   Claimed T-0032: Placeholder VO (Mara, RIG-6) and subtitles with speaker labels
-- **2026-12-27 07:40Z** · `owner` · T-0032 · _review_
-  Changes requested. Owner, by voice after a headset test: the spoken hints (gun empty, press the vent) are helpful, but the volume is very low; turn it up. Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_167 older entries in `tracking/reports/`._
+_168 older entries in `tracking/reports/`._
