@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-28T11:41:04Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T11:41:09Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 51/79 done (65%) · todo: 21 · in_progress: 0 · review: 6 · blocked: 1 · done: 51
+**Progress:** 52/79 done (66%) · todo: 21 · in_progress: 0 · review: 5 · blocked: 1 · done: 52
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 26 | 35 | `███████░░░` |
+| M2 | 27 | 35 | `████████░░` |
 | M3 | 4 | 8 | `█████░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -17,11 +17,10 @@ _Generated 2026-12-28T11:41:04Z by `tools/agent.py render`. Do not edit by hand.
 
 _None. Every task is free._
 
-## Review (6)
+## Review (5)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
-| T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0069 | 1 | M2 | enemies | game | Siphons latch on top of the junction, in view, instead of hidden behind it | - | claude-code-dartonx-pc |
 | T-0071 | 1 | M2 | ui | game | Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked | - | claude-code-dartonx-pc |
 | T-0078 | 1 | M2 | audio | game | Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers | - | claude-code-dartonx-pc |
@@ -60,7 +59,7 @@ _None. Every task is free._
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (51)
+## Done (52)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -95,6 +94,7 @@ _None. Every task is free._
 | T-0062 | 1 | M2 | weapons | game | Guided missile: pod with 2 missiles per arm, homing or straight flight, impact explosion with splash, 7 s auto reload | T-0061 | claude-code-dartonx-pc |
 | T-0063 | 1 | M2 | input | game | Missile input and HUD: B/Y fire the right/left pod, pod count and lock reticle on the HUD | T-0062 | claude-code-dartonx-pc |
 | T-0067 | 1 | M2 | gameplay | game | Missiles lock and home on the boss's open target instead of its immune hull | T-0064 | claude-code-dartonx-pc |
+| T-0068 | 1 | M2 | ui | game | HUD keeps a warning on Siphons while they drain the objective | - | claude-code-dartonx-pc |
 | T-0072 | 1 | M2 | input | game | Trigger beats grip: a firm hold never stops a cannon from firing | - | claude-code-dartonx-pc |
 | T-0073 | 1 | M2 | gameplay | game | Missiles: five per arm, twice as fast, full reload when empty, a lock colour per arm | T-0064 | claude-code-dartonx-pc |
 | T-0074 | 1 | M2 | encounters | game | Bring the Gatebreaker out at the end of Level 1's stand-in waves | - | claude-code-dartonx-pc |
