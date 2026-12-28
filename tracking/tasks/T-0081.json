@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "boss",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 1,
   "depends_on": [],
   "paths": [
@@ -23,6 +23,19 @@
       "time": "2026-12-28T22:23:49Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-28T22:31:50Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Both boss cores lose at most half their health per opening and then shut. One setting on ABossBase.",
+    "commits": "49ad583",
+    "verification": "125/125 ETM tests, including a hit of 100,000 damage on each core. PC autopilot (99% accuracy) finishes the campaign repeatedly with no errors and needs two openings on each boss. Android package built. Not yet played on the headset.",
+    "remaining": "Owner headset test. Branch t-0081 is stacked on t-0028 and t-0026: merge in that order.",
+    "next": "",
+    "completed_at": "2026-12-28T22:31:50Z"
+  }
 }

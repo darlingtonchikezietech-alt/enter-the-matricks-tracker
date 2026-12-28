@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-28T22:23:49Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T22:31:50Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 59/81 done (73%) · todo: 18 · in_progress: 1 · review: 2 · blocked: 1 · done: 59
+**Progress:** 59/81 done (73%) · todo: 18 · in_progress: 0 · review: 3 · blocked: 1 · done: 59
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,21 +15,14 @@ _Generated 2026-12-28T22:23:49Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0081 Bosses: each core opening takes at most half the core's health (P-37) | claude-code-dartonx-pc | 2026-12-28T22:23:49Z | 2026-12-28T22:23:49Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0081 | 1 | M3 | boss | game | Bosses: each core opening takes at most half the core's health (P-37) | - | claude-code-dartonx-pc |
-
-## Review (2)
+## Review (3)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 | claude-code-dartonx-pc |
+| T-0081 | 1 | M3 | boss | game | Bosses: each core opening takes at most half the core's health (P-37) | - | claude-code-dartonx-pc |
 | T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
 
 ## Blocked (1)

@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 22:31Z** · `claude-code-dartonx-pc` · T-0081 · _complete_ · commits: 49ad583
+  Both boss cores lose at most half their health per opening and then shut. One setting on ABossBase.
+  Verified: 125/125 ETM tests, including a hit of 100,000 damage on each core. PC autopilot (99% accuracy) finishes the campaign repeatedly with no errors and needs two openings on each boss. Android package built. Not yet played on the headset.
+  Remaining: Owner headset test. Branch t-0081 is stacked on t-0028 and t-0026: merge in that order.
 - **2026-12-28 22:23Z** · `claude-code-dartonx-pc` · T-0081 · _claim_
   Claimed T-0081: Bosses: each core opening takes at most half the core's health (P-37)
 - **2026-12-28 22:23Z** · `owner` · T-0028 · _review_
@@ -98,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   40 short lines for Mara and RIG-6 with labelled subtitles, one voice at a time. After the owner's headset test every line is levelled to about -14 dB (5-10 dB louder), and other sound drops to 55% while a line plays.
   Verified: 114 of 114 ETM tests on the combined local tree; all 40 recordings measured at -14.0 to -14.4 dB with no clipping; Android package builds
   Remaining: Owner to judge the new loudness in the headset. Recordings use Windows' built-in voices: replace before release
-- **2026-12-27 07:40Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
-  Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 
-_169 older entries in `tracking/reports/`._
+_170 older entries in `tracking/reports/`._
