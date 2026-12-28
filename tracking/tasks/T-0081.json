@@ -8,10 +8,13 @@
   "priority": 1,
   "depends_on": [],
   "paths": [
-    "Source/ETM/Bosses/**,docs/PLAN_REVIEW.md,docs/PRODUCT_BIBLE.md"
+    "Source/ETM/Bosses/**",
+    "docs/PLAN_REVIEW.md",
+    "docs/PRODUCT_BIBLE.md"
   ],
   "acceptance": [
-    "No core falls in one opening, whatever the damage;Missile and cannon damage unchanged"
+    "No core falls in one opening, whatever the damage",
+    "Missile and cannon damage unchanged"
   ],
   "description": "Owner in chat, 28 Dec 2026: 'Approve, longer bosses'. Headset log: Gatebreaker 11 s and 1 opening, Conductor 16 s and 2 openings.",
   "assignee": null,
