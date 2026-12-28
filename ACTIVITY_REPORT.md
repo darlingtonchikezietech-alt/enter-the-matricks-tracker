@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 11:40Z** · `owner` · T-0032 · _review_
+  Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:40Z** · `owner` · T-0024 · _review_
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 18:49Z** · `claude-code-dartonx-pc` · T-0066 · _note_
@@ -104,7 +106,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Pause panel: a thumbstick click asks 'go to main menu?', a second click leaves; any other choice goes back. The world stays paused until the title loads and an abandoned level records no result.
   Verified: 107/107 automation tests on the combined local tree, including new Interruptions.PauseToMainMenu
   Remaining: Owner to try it in the headset. Stacked on t-0072: merge that first.
-- **2026-12-26 21:57Z** · `claude-code-dartonx-pc` · T-0075 · _claim_
-  Claimed T-0075: Main menu option on the pause panel
 
-_145 older entries in `tracking/reports/`._
+_146 older entries in `tracking/reports/`._

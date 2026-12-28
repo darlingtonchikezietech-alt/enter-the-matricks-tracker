@@ -1,15 +1,15 @@
 # Task Board
 
-_Generated 2026-12-28T11:40:51Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T11:40:55Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 47/79 done (59%) · todo: 21 · in_progress: 0 · review: 10 · blocked: 1 · done: 47
+**Progress:** 48/79 done (61%) · todo: 21 · in_progress: 0 · review: 9 · blocked: 1 · done: 48
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
 | M2 | 23 | 35 | `███████░░░` |
-| M3 | 3 | 8 | `████░░░░░░` |
+| M3 | 4 | 8 | `█████░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
 
@@ -17,7 +17,7 @@ _Generated 2026-12-28T11:40:51Z by `tools/agent.py render`. Do not edit by hand.
 
 _None. Every task is free._
 
-## Review (10)
+## Review (9)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -30,7 +30,6 @@ _None. Every task is free._
 | T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 | T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
 | T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - | claude-code-dartonx-pc |
-| T-0032 | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
 
 ## Blocked (1)
 
@@ -64,7 +63,7 @@ _None. Every task is free._
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (47)
+## Done (48)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -115,4 +114,5 @@ _None. Every task is free._
 | T-0027 | 1 | M3 | level | game | Level 2 arena greybox | - | claude-code-dartonx-pc |
 | T-0030 | 1 | M3 | platform | game | Pause, tracking loss, headset removal, resume countdown | T-0023 | claude-code-dartonx-pc |
 | T-0031 | 2 | M3 | flow | game | Campaign flow: menus, relocation fade, results, ending | T-0019 | claude-code-dartonx-pc |
+| T-0032 | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
 
