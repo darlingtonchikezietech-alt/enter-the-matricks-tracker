@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 23:56Z** · `claude-code-dartonx-pc` · T-0029 · _note_
+  Owner's Quest 3 run of the 10-bomber build, 2026-12-29, by voice: 'Everything works'. No failures: Level 1 2:33 at 91%, Level 2 2:15 at 91%. Worn-headset frame rate (VrApi, 1 s samples, target 72): Level 1 average 72.5, lowest 68; Level 2 waves average 72.4, lowest 64 (one sample below 70); bomber wave lowest 72; Conductor lowest 72. Not yet approved; P-38 still open.
 - **2026-12-28 23:45Z** · `claude-code-dartonx-pc` · T-0029 · _complete_ · commits: 5e4e2e2,8ae7b73
   Level 2 after the owner's first headset run: 10 Cradle Bombers instead of 4, in pairs from both sides, twice as fast, and their pods are one-shot weak points only once they glow.
   Verified: 130/130 automation tests; PC autopilot played the whole campaign six times with no failures (Level 2 in 1:31). Android package built. Owner's run of the previous build: no failures, Level 2 in 2:18 at 92%.
@@ -96,9 +98,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Claimed T-0079: Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen
 - **2026-12-27 09:22Z** · `claude-code-dartonx-pc` · T-0024 · _note_
   Level 1 start dip to 55-58 fps on Quest 3: caused by the 0.19 s blocking map load while the fade is at full; no frames lost during play in the owner's 27 Dec run (levels 1 and 2 completed). No fix needed. The first perf trial did not record: the headset was at its lock screen; the owner must unlock it first.
-- **2026-12-27 09:08Z** · `claude-code-dartonx-pc` · T-0078 · _complete_ · commits: c794a72, 21bbc0f, 3e68c0c
-  Cannon shots and the missile launch use the owner's own files, tuned for headset speakers; held fire goes round four takes cut from the burst. Placeholder sounds for blasts and overheating; lock, dry-fire and boss warning pings are louder.
-  Verified: 114 of 114 ETM tests on the combined local tree; 80-85% of the owner's sounds is above 300 Hz; both cannons held mix to 0.82 of full scale
-  Remaining: Owner to hear it in the headset. Confirm the rights to the three supplied files before release
 
-_178 older entries in `tracking/reports/`._
+_179 older entries in `tracking/reports/`._
