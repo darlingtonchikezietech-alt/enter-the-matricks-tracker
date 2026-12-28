@@ -1,14 +1,14 @@
 # Task Board
 
-_Generated 2026-12-28T11:41:01Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T11:41:04Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 50/79 done (63%) · todo: 21 · in_progress: 0 · review: 7 · blocked: 1 · done: 50
+**Progress:** 51/79 done (65%) · todo: 21 · in_progress: 0 · review: 6 · blocked: 1 · done: 51
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
-| M2 | 25 | 35 | `███████░░░` |
+| M2 | 26 | 35 | `███████░░░` |
 | M3 | 4 | 8 | `█████░░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
@@ -17,7 +17,7 @@ _Generated 2026-12-28T11:41:01Z by `tools/agent.py render`. Do not edit by hand.
 
 _None. Every task is free._
 
-## Review (7)
+## Review (6)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -26,7 +26,6 @@ _None. Every task is free._
 | T-0071 | 1 | M2 | ui | game | Each cannon shows why it is not firing: overheated with a countdown, venting, or blocked | - | claude-code-dartonx-pc |
 | T-0078 | 1 | M2 | audio | game | Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers | - | claude-code-dartonx-pc |
 | T-0079 | 1 | M2 | perf | game | Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen | - | claude-code-dartonx-pc |
-| T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 | T-0070 | 2 | M2 | ui | game | HUD: remove the stray word Text from the rig frame | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
@@ -61,7 +60,7 @@ _None. Every task is free._
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (50)
+## Done (51)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -108,6 +107,7 @@ _None. Every task is free._
 | T-0050 | 2 | M2 | ui | game | Wire the HUD presenter into the rig pawn (for T-0019) | - | claude-code-dartonx-pc |
 | T-0051 | 2 | M2 | objective | game | Mission state: resume from a saved checkpoint after an app restart (for T-0023) | - | claude-code-dartonx-pc |
 | T-0064 | 2 | M2 | vfx | game | Missile feedback: launch flash and pod recoil, trail, explosion, launch haptic and placeholder audio | T-0062 | claude-code-dartonx-pc |
+| T-0066 | 2 | M2 | environment | game | Greybox colour and lighting pass for Levels 1 and 2 (readable placeholder look before final art) | - | claude-code-dartonx-pc |
 | T-0075 | 2 | M2 | ui | game | Main menu option on the pause panel | T-0059 | claude-code-dartonx-pc |
 | T-0076 | 2 | M2 | weapons | game | Faster missile reload: full in 4 seconds, or 5 from empty | - | claude-code-dartonx-pc |
 | T-0049 | 3 | M2 | qa | game | Test worlds: run garbage collection after destroying them, so reserved GPU memory stops climbing during the test run | - | claude-code-dartonx-pc |
