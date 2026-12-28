@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 23:25Z** · `claude-code-dartonx-pc` · T-0029 · _complete_ · commits: 5e4e2e2
+  Level 2's full schedule (39 enemies, then up to 12 reinforcements with the Conductor), a train that leaves one carriage per wave with the last held until the core falls, carriage counter, junction alarm, bombers the seated player can see and shoot. Also fixed: missiles and the lock could aim at an empty gap between an enemy's parts.
+  Verified: 130/130 automation tests. PC autopilot played the whole campaign repeatedly with no errors or failures (Level 2 in 1:20 at 99% accuracy). Android package built.
+  Remaining: Not yet played on a headset: difficulty, bomber visibility and frame rate with this many enemies are unchecked. P-38 awaits the owner.
 - **2026-12-28 23:24Z** · `claude-code-dartonx-pc` · T-0029 · _note_
   Widened paths to the files the level needs. Proposed P-38 (Level 2 as built).
 - **2026-12-28 22:59Z** · `claude-code-dartonx-pc` · T-0029 · _claim_
@@ -96,7 +100,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   New placeholder sounds for shots, blasts and overheating; the missile launch is the owner's own file, cut to 1.7 s and tuned for headset speakers; lock, dry-fire and boss warning pings are louder.
   Verified: 114 of 114 ETM tests on the combined local tree; launch sound has 85% of its energy above 300 Hz; Android package builds
   Remaining: Owner to hear the tuned launch in the headset. The launch file's label gives its origin as unknown: confirm the rights before release
-- **2026-12-27 09:03Z** · `claude-code-dartonx-pc` · T-0078 · _claim_
-  Claimed T-0078: Louder placeholder sounds for shots, missiles, blasts and overheating, made for headset speakers
 
-_174 older entries in `tracking/reports/`._
+_175 older entries in `tracking/reports/`._
