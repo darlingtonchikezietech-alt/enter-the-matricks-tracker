@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 23:58Z** · `claude-code-dartonx-pc` · T-0082 · _claim_
+  Claimed T-0082: Settings menu, and every bible section 11 option working (functional part of T-0037)
 - **2026-12-28 23:56Z** · `claude-code-dartonx-pc` · T-0029 · _note_
   Owner's Quest 3 run of the 10-bomber build, 2026-12-29, by voice: 'Everything works'. No failures: Level 1 2:33 at 91%, Level 2 2:15 at 91%. Worn-headset frame rate (VrApi, 1 s samples, target 72): Level 1 average 72.5, lowest 68; Level 2 waves average 72.4, lowest 64 (one sample below 70); bomber wave lowest 72; Conductor lowest 72. Not yet approved; P-38 still open.
 - **2026-12-28 23:45Z** · `claude-code-dartonx-pc` · T-0029 · _complete_ · commits: 5e4e2e2,8ae7b73
@@ -96,7 +98,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Draw calls are not counted by this build; a run with the headset worn is still to do
 - **2026-12-27 18:17Z** · `claude-code-dartonx-pc` · T-0079 · _claim_
   Claimed T-0079: Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen
-- **2026-12-27 09:22Z** · `claude-code-dartonx-pc` · T-0024 · _note_
-  Level 1 start dip to 55-58 fps on Quest 3: caused by the 0.19 s blocking map load while the fade is at full; no frames lost during play in the owner's 27 Dec run (levels 1 and 2 completed). No fix needed. The first perf trial did not record: the headset was at its lock screen; the owner must unlock it first.
 
-_179 older entries in `tracking/reports/`._
+_180 older entries in `tracking/reports/`._
