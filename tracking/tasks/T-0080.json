@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "art",
   "repo": "tracker",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -19,6 +19,12 @@
     "T-0034 and T-0035 point to the guide"
   ],
   "description": "Owner in chat, 28 Dec 2026: 'Add these to the project and apply when needed.'",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-28T19:20:18Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }

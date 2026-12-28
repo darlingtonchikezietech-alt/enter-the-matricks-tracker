@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 19:20Z** · `claude-code-dartonx-pc` · T-0080 · _claim_
+  Claimed T-0080: Quest visual techniques guide, linked to the art tasks
 - **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0025 · _release_
   Evidence in docs/reports/M2/gate-evidence.md. 72 Hz met on Quest 3. Weapon feel still needs testers other than the owner, or an owner decision to go ahead without them.
 - **2026-12-28 11:42Z** · `claude-code-dartonx-pc` · T-0025 · _claim_
@@ -100,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: 72 Hz with the colours is not yet measured over a full run: Tools/Perf/perf_capture.py (T-0024) will show it
 - **2026-12-27 00:47Z** · `claude-code-dartonx-pc` · T-0060 · _note_
   Reworked after T-0073/T-0076 changed the pods; the first acceptance line now names the current pods. The 2-3 openings goal is not met with missiles: owner to decide.
-- **2026-12-27 00:30Z** · `claude-code-dartonx-pc` · T-0024 · _claim_
-  Claimed T-0024: Performance capture tooling + 30-minute soak script
 
-_159 older entries in `tracking/reports/`._
+_160 older entries in `tracking/reports/`._
