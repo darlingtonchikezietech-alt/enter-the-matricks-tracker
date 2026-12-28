@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-28T21:27:09Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-28T21:45:22Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 57/80 done (71%) · todo: 18 · in_progress: 1 · review: 3 · blocked: 1 · done: 57
+**Progress:** 57/80 done (71%) · todo: 18 · in_progress: 0 · review: 4 · blocked: 1 · done: 57
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,22 +15,15 @@ _Generated 2026-12-28T21:27:09Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0028 Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | claude-code-dartonx-pc | 2026-12-28T21:27:09Z | 2026-12-28T21:27:09Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0021 | claude-code-dartonx-pc |
-
-## Review (3)
+## Review (4)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 | claude-code-dartonx-pc |
 | T-0026 | 1 | M3 | encounters | game | Level 1 full schedule (51 enemies, timeline, gating P-14) | T-0021, T-0022, T-0031 | claude-code-dartonx-pc |
+| T-0028 | 1 | M3 | boss | game | Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06) | T-0021 | claude-code-dartonx-pc |
 | T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
 
 ## Blocked (1)

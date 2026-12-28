@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-28 21:45Z** · `claude-code-dartonx-pc` · T-0028 · _complete_ · commits: db6fc8c
+  The Conductor boss: three node pairs with the 6 s pairing window (10 s Assisted), 8000 HP core, braceable rig sweeps, emitter fallback, boss checkpoint and 12 reinforcements, at the end of Level 2's stand-in waves. Shared boss code moved to ABossBase and UBossEffectsComponent.
+  Verified: 124/124 ETM tests, including no softlock at 70%, 50% and 20% accuracy and with every opening ignored for 5 minutes. PC autopilot finishes the campaign repeatedly with no errors; it needs one core opening (P-37). Android package built. Not yet played on the headset.
+  Remaining: Owner headset test. P-37 (core falls in one opening to strong play) needs a decision. Branch t-0028 is stacked on t-0026: merge t-0026 first. The full Level 2 schedule is T-0029.
 - **2026-12-28 21:27Z** · `claude-code-dartonx-pc` · T-0028 · _claim_
   Claimed T-0028: Conductor boss incl. pairing reset (P-07), rig sweep (P-08), emitter fallback (P-06)
 - **2026-12-28 21:27Z** · `claude-code-dartonx-pc` · T-0026 · _complete_ · commits: dfa1397,33cf8ff
@@ -98,9 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Remaining: Not heard or seen in the headset: loudness, ducking by ear and the subtitle position need the owner. Recordings use Windows' built-in voices: replace before release
 - **2026-12-27 00:55Z** · `claude-code-dartonx-pc` · T-0032 · _claim_
   Claimed T-0032: Placeholder VO (Mara, RIG-6) and subtitles with speaker labels
-- **2026-12-27 00:54Z** · `claude-code-dartonx-pc` · T-0049 · _complete_ · commits: 0d3991a
-  One shared FETMTestWorld (Source/ETM/Tests/ETMTestWorld.h) replaces ten copies and collects garbage after each world; tests on the engine's own wrapper do the same.
-  Verified: 109 of 109 twice in a row on the combined local tree; the 'exceeds the budget' warning went from 2 lines to 0
-  Remaining: Four test files on branches not merged yet (T-0024, T-0068, T-0069, T-0071) still use the old way; switch them once merged
 
-_164 older entries in `tracking/reports/`._
+_165 older entries in `tracking/reports/`._
