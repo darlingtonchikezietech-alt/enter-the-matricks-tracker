@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-29T00:42:48Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-29T00:50:03Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 60/84 done (71%) · todo: 18 · in_progress: 1 · review: 4 · blocked: 1 · done: 60
+**Progress:** 60/84 done (71%) · todo: 18 · in_progress: 0 · review: 5 · blocked: 1 · done: 60
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,22 +15,15 @@ _Generated 2026-12-29T00:42:48Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0083 Continue a saved campaign from the title, and a failure screen with Retry and Main menu | claude-code-dartonx-pc | 2026-12-29T00:27:37Z | 2026-12-29T00:27:37Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0083 | 1 | M3 | flow | game | Continue a saved campaign from the title, and a failure screen with Retry and Main menu | - | claude-code-dartonx-pc |
-
-## Review (4)
+## Review (5)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 | claude-code-dartonx-pc |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 | claude-code-dartonx-pc |
+| T-0083 | 1 | M3 | flow | game | Continue a saved campaign from the title, and a failure screen with Retry and Main menu | - | claude-code-dartonx-pc |
 | T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
 | T-0082 | 2 | M3 | settings | game | Settings menu, and every bible section 11 option working (functional part of T-0037) | - | claude-code-dartonx-pc |
 

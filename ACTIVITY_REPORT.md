@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-29 00:50Z** · `claude-code-dartonx-pc` · T-0083 · _complete_ · commits: 676254b,db39d2a
+  The title offers CONTINUE when a checkpoint is saved: back to it in either level, with the run's shots, retries and time. Losing a level shows why, with RETRY and MAIN MENU, instead of restarting by itself. A retry no longer keeps points from the lost attempt (losing used to raise the score). Branch t-0083 is stacked on t-0082 and t-0029: merge those first.
+  Verified: PC only: 140 of 140 automated tests, two of them new and covering five restarts of the game. In the real game, killed twice while the autopilot played: the next start continued from Level 2's start, then from the Level 1 boss. Autopilot losing once in each of the 13 phases of both levels finished both. Quest package builds (md5 e7332fd7376940c0b6153c4104bcc7c0), not installed.
+  Remaining: Nothing tried on a headset yet: closing and reopening the game there, reading and shooting the failure panel, four buttons on the title.
 - **2026-12-29 00:27Z** · `claude-code-dartonx-pc` · T-0083 · _note_
   Correction to the task description: the practice range does not overwrite the saved checkpoint (its start is recorded before saving is connected). What did overwrite it is the autopilot (ETM.Soak), fixed in this task.
 - **2026-12-29 00:27Z** · `claude-code-dartonx-pc` · T-0083 · _claim_
@@ -96,7 +100,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:40Z** · `owner` · T-0024 · _review_
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-27 18:49Z** · `claude-code-dartonx-pc` · T-0066 · _note_
-  72 Hz with the colours, over a full run: 30-minute soak on a Quest 3, 27 Dec 19:18-19:48 (APK md5 fd2e9cd3): PASS. CPU p95 5.36 ms, GPU p95 6.63 ms (one average a second), 72 Hz, missed frames 0.68%, peak memory 699 MB, growth 3.2 MB, no throttling (chip 64.0 C, skin 42.9 C), no crash, 40 levels played by the autopilot. On a desk, not worn.
 
-_183 older entries in `tracking/reports/`._
+_184 older entries in `tracking/reports/`._
