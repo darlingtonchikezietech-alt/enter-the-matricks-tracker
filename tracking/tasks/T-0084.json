@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "qa",
   "repo": "tracker",
-  "status": "todo",
+  "status": "in_progress",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -14,6 +14,12 @@
     "Report states what is met, what is open and how each point was checked"
   ],
   "description": "The gate itself (T-0033) cannot be claimed while T-0025 and T-0029 are open. This collects its evidence without passing it.",
-  "assignee": null,
-  "history": []
+  "assignee": "claude-code-dartonx-pc",
+  "history": [
+    {
+      "time": "2026-12-29T00:50:08Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "claimed"
+    }
+  ]
 }
