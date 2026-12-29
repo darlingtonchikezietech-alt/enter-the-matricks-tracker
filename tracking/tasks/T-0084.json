@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "qa",
   "repo": "tracker",
-  "status": "in_progress",
+  "status": "review",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -20,6 +20,19 @@
       "time": "2026-12-29T00:50:08Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-29T00:59:11Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "docs/reports/M3/gate-evidence.md: what the M3 gate needs, what is met and what is open. The gate is not passed.",
+    "commits": "90590f9",
+    "verification": "Figures taken from the PC runs of 29 December 2026",
+    "remaining": "One headset session, and the owner's decisions on T-0025 and T-0029.",
+    "next": "",
+    "completed_at": "2026-12-29T00:59:11Z"
+  }
 }

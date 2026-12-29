@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-29T00:50:08Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-29T00:59:11Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 60/84 done (71%) · todo: 17 · in_progress: 1 · review: 5 · blocked: 1 · done: 60
+**Progress:** 60/84 done (71%) · todo: 17 · in_progress: 0 · review: 6 · blocked: 1 · done: 60
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,17 +15,9 @@ _Generated 2026-12-29T00:50:08Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0084 M3 gate evidence collected so far | claude-code-dartonx-pc | 2026-12-29T00:50:08Z | 2026-12-29T00:50:08Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0084 | 2 | M3 | qa | tracker | M3 gate evidence collected so far | - | claude-code-dartonx-pc |
-
-## Review (5)
+## Review (6)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -34,6 +26,7 @@ _Generated 2026-12-29T00:50:08Z by `tools/agent.py render`. Do not edit by hand.
 | T-0083 | 1 | M3 | flow | game | Continue a saved campaign from the title, and a failure screen with Retry and Main menu | - | claude-code-dartonx-pc |
 | T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
 | T-0082 | 2 | M3 | settings | game | Settings menu, and every bible section 11 option working (functional part of T-0037) | - | claude-code-dartonx-pc |
+| T-0084 | 2 | M3 | qa | tracker | M3 gate evidence collected so far | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
 
