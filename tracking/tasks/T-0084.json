@@ -1,0 +1,19 @@
+{
+  "id": "T-0084",
+  "title": "M3 gate evidence collected so far",
+  "milestone": "M3",
+  "area": "qa",
+  "repo": "tracker",
+  "status": "todo",
+  "priority": 2,
+  "depends_on": [],
+  "paths": [
+    "docs/reports/M3/**"
+  ],
+  "acceptance": [
+    "Report states what is met, what is open and how each point was checked"
+  ],
+  "description": "The gate itself (T-0033) cannot be claimed while T-0025 and T-0029 are open. This collects its evidence without passing it.",
+  "assignee": null,
+  "history": []
+}
