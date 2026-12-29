@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-29 00:27Z** · `claude-code-dartonx-pc` · T-0083 · _note_
+  Correction to the task description: the practice range does not overwrite the saved checkpoint (its start is recorded before saving is connected). What did overwrite it is the autopilot (ETM.Soak), fixed in this task.
 - **2026-12-29 00:27Z** · `claude-code-dartonx-pc` · T-0083 · _claim_
   Claimed T-0083: Continue a saved campaign from the title, and a failure screen with Retry and Main menu
 - **2026-12-29 00:27Z** · `claude-code-dartonx-pc` · T-0082 · _complete_ · commits: 051859c
@@ -96,7 +98,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-27 18:49Z** · `claude-code-dartonx-pc` · T-0066 · _note_
   72 Hz with the colours, over a full run: 30-minute soak on a Quest 3, 27 Dec 19:18-19:48 (APK md5 fd2e9cd3): PASS. CPU p95 5.36 ms, GPU p95 6.63 ms (one average a second), 72 Hz, missed frames 0.68%, peak memory 699 MB, growth 3.2 MB, no throttling (chip 64.0 C, skin 42.9 C), no crash, 40 levels played by the autopilot. On a desk, not worn.
-- **2026-12-27 18:48Z** · `claude-code-dartonx-pc` · T-0024 · _note_
-  30-minute soak on a Quest 3, 27 Dec 19:18-19:48 (APK md5 fd2e9cd3): PASS. CPU p95 5.36 ms, GPU p95 6.63 ms (one average a second), 72 Hz, missed frames 0.68%, peak memory 699 MB, growth 3.2 MB, no throttling (chip 64.0 C, skin 42.9 C), no crash, 40 levels played by the autopilot. On a desk, not worn.
 
-_182 older entries in `tracking/reports/`._
+_183 older entries in `tracking/reports/`._
