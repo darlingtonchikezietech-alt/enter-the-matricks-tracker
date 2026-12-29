@@ -1,15 +1,15 @@
 # Task Board
 
-_Generated 2026-12-28T23:58:44Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-29T00:25:14Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 60/82 done (73%) · todo: 17 · in_progress: 1 · review: 3 · blocked: 1 · done: 60
+**Progress:** 60/83 done (72%) · todo: 18 · in_progress: 1 · review: 3 · blocked: 1 · done: 60
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
 | M2 | 32 | 35 | `█████████░` |
-| M3 | 7 | 11 | `██████░░░░` |
+| M3 | 7 | 12 | `██████░░░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
 
@@ -39,7 +39,7 @@ _Generated 2026-12-28T23:58:44Z by `tools/agent.py render`. Do not edit by hand.
 |---|---|---|---|---|---|---|---|
 | T-0015 | 2 | M1 | vfx | game | Weapon feel: muzzle, tracer, impact, haptics, placeholder audio | T-0009 |  |
 
-## Todo (17)
+## Todo (18)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -52,6 +52,7 @@ _Generated 2026-12-28T23:58:44Z by `tools/agent.py render`. Do not edit by hand.
 | T-0025 🟢 ready | 1 | M2 | qa | tracker | M2 gate: vertical slice validated on hardware | T-0020, T-0021, T-0022, T-0023, T-0024, T-0019 |  |
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0033 | 1 | M3 | qa | tracker | M3 gate: both missions end to end in a packaged build | T-0025, T-0026, T-0029, T-0030, T-0031 |  |
+| T-0083 | 1 | M3 | flow | game | Continue a saved campaign from the title, and a failure screen with Retry and Main menu | - |  |
 | T-0038 | 1 | M4 | qa | tracker | 10-player playtest: duration, comprehension, comfort | T-0034, T-0035, T-0036, T-0037 |  |
 | T-0034 | 2 | M4 | art | game | Final enemy and boss art + animation | T-0004, T-0033 |  |
 | T-0035 | 2 | M4 | art | game | Environment art kits for both arenas | T-0033 |  |
