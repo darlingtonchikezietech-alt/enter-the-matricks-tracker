@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-29 00:27Z** · `claude-code-dartonx-pc` · T-0082 · _complete_ · commits: 051859c
+  Settings menu on the title and in the pause panel: 19 options over 4 pages, saved at once and applied to the level being played. Assisted, Standard and Veteran difficulty, aim assist and smoothing, toggle vent, swapped hands, seat height, reduced flash and the rest now work. Numbers are proposal P-39. Branch t-0082 is stacked on t-0029: merge t-0029 first.
+  Verified: PC only: 138 of 138 automated tests; the autopilot finished both levels on Assisted, Standard and Veteran with no failure or error (57 enemies per level on Standard; 75 and 66 on Veteran). Quest package builds (md5 55124c0e2e6411495365635bad452706), not installed.
+  Remaining: Nothing tried on a headset yet: the owner's playtest, the pause change (left stick click = settings, right = main menu), text size and comfort. P-39 needs the owner's decision. T-0037 keeps headset validation and final look.
 - **2026-12-28 23:58Z** · `claude-code-dartonx-pc` · T-0082 · _claim_
   Claimed T-0082: Settings menu, and every bible section 11 option working (functional part of T-0037)
 - **2026-12-28 23:56Z** · `claude-code-dartonx-pc` · T-0029 · _note_
@@ -96,7 +100,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   CPU time no longer counts the wait for the headset's next frame; a locked headset is reported and the run starts once it is unlocked.
   Verified: 10 of 10 tool tests; game thread 3.2 ms by the tool against 3.0 ms by the kernel. 30-minute soak on a Quest 3, 27 Dec 19:18-19:48 (APK md5 fd2e9cd3): PASS. CPU p95 5.36 ms, GPU p95 6.63 ms (one average a second), 72 Hz, missed frames 0.68%, peak memory 699 MB, growth 3.2 MB, no throttling (chip 64.0 C, skin 42.9 C), no crash, 40 levels played by the autopilot. On a desk, not worn.
   Remaining: Draw calls are not counted by this build; a run with the headset worn is still to do
-- **2026-12-27 18:17Z** · `claude-code-dartonx-pc` · T-0079 · _claim_
-  Claimed T-0079: Performance tool: do not count waiting for the headset as CPU work; wait at the lock screen
 
-_180 older entries in `tracking/reports/`._
+_181 older entries in `tracking/reports/`._

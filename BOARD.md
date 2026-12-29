@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-29T00:25:14Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-29T00:27:33Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 60/83 done (72%) · todo: 18 · in_progress: 1 · review: 3 · blocked: 1 · done: 60
+**Progress:** 60/83 done (72%) · todo: 18 · in_progress: 0 · review: 4 · blocked: 1 · done: 60
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,23 +15,16 @@ _Generated 2026-12-29T00:25:14Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0082 Settings menu, and every bible section 11 option working (functional part of T-0037) | claude-code-dartonx-pc | 2026-12-28T23:58:44Z | 2026-12-28T23:58:44Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0082 | 2 | M3 | settings | game | Settings menu, and every bible section 11 option working (functional part of T-0037) | - | claude-code-dartonx-pc |
-
-## Review (3)
+## Review (4)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 | claude-code-dartonx-pc |
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 | claude-code-dartonx-pc |
 | T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
+| T-0082 | 2 | M3 | settings | game | Settings menu, and every bible section 11 option working (functional part of T-0037) | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
 
@@ -52,7 +45,7 @@ _Generated 2026-12-29T00:25:14Z by `tools/agent.py render`. Do not edit by hand.
 | T-0025 🟢 ready | 1 | M2 | qa | tracker | M2 gate: vertical slice validated on hardware | T-0020, T-0021, T-0022, T-0023, T-0024, T-0019 |  |
 | T-0042 | 1 | M2 | input | tracker | Measure accidental-vent rate for both control schemes in the M1 playtest and record the winner as an ADR (P-12) | T-0016 |  |
 | T-0033 | 1 | M3 | qa | tracker | M3 gate: both missions end to end in a packaged build | T-0025, T-0026, T-0029, T-0030, T-0031 |  |
-| T-0083 | 1 | M3 | flow | game | Continue a saved campaign from the title, and a failure screen with Retry and Main menu | - |  |
+| T-0083 🟢 ready | 1 | M3 | flow | game | Continue a saved campaign from the title, and a failure screen with Retry and Main menu | - |  |
 | T-0038 | 1 | M4 | qa | tracker | 10-player playtest: duration, comprehension, comfort | T-0034, T-0035, T-0036, T-0037 |  |
 | T-0034 | 2 | M4 | art | game | Final enemy and boss art + animation | T-0004, T-0033 |  |
 | T-0035 | 2 | M4 | art | game | Environment art kits for both arenas | T-0033 |  |
