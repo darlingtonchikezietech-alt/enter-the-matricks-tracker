@@ -1,0 +1,19 @@
+{
+  "id": "T-0085",
+  "title": "Damage prevented counts interrupted attacks (P-30), and RETRY is proven with a real shot",
+  "milestone": "M3",
+  "area": "flow",
+  "repo": "game",
+  "status": "todo",
+  "priority": 2,
+  "depends_on": [],
+  "paths": [
+    "Source/ETM/**"
+  ],
+  "acceptance": [
+    "Interrupting a lance, furnace, bomber pod or sweep adds the damage it would have dealt to the run; a test loses a level and restarts it by shooting RETRY"
+  ],
+  "description": "Section 6 and P-30 define damage prevented as brace-absorbed damage plus damage from interrupted attacks. Only the brace is counted today. The owner's 31 Dec headset log has a loss without a retry, and the tests press RETRY from code.",
+  "assignee": null,
+  "history": []
+}
