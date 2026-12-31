@@ -1,15 +1,15 @@
 # Task Board
 
-_Generated 2026-12-31T14:44:31Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-31T14:44:42Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 62/84 done (74%) · todo: 17 · in_progress: 0 · review: 4 · blocked: 1 · done: 62
+**Progress:** 63/84 done (75%) · todo: 17 · in_progress: 0 · review: 3 · blocked: 1 · done: 63
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
 | M2 | 32 | 35 | `█████████░` |
-| M3 | 9 | 13 | `███████░░░` |
+| M3 | 10 | 13 | `████████░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
 
@@ -17,12 +17,11 @@ _Generated 2026-12-31T14:44:31Z by `tools/agent.py render`. Do not edit by hand.
 
 _None. Every task is free._
 
-## Review (4)
+## Review (3)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 | claude-code-dartonx-pc |
-| T-0083 | 1 | M3 | flow | game | Continue a saved campaign from the title, and a failure screen with Retry and Main menu | - | claude-code-dartonx-pc |
 | T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
 | T-0084 | 2 | M3 | qa | tracker | M3 gate evidence collected so far | - | claude-code-dartonx-pc |
 
@@ -54,7 +53,7 @@ _None. Every task is free._
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (62)
+## Done (63)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -117,6 +116,7 @@ _None. Every task is free._
 | T-0029 | 1 | M3 | encounters | game | Level 2 full schedule + train gating (P-14) | T-0027, T-0028 | claude-code-dartonx-pc |
 | T-0030 | 1 | M3 | platform | game | Pause, tracking loss, headset removal, resume countdown | T-0023 | claude-code-dartonx-pc |
 | T-0081 | 1 | M3 | boss | game | Bosses: each core opening takes at most half the core's health (P-37) | - | claude-code-dartonx-pc |
+| T-0083 | 1 | M3 | flow | game | Continue a saved campaign from the title, and a failure screen with Retry and Main menu | - | claude-code-dartonx-pc |
 | T-0031 | 2 | M3 | flow | game | Campaign flow: menus, relocation fade, results, ending | T-0019 | claude-code-dartonx-pc |
 | T-0082 | 2 | M3 | settings | game | Settings menu, and every bible section 11 option working (functional part of T-0037) | - | claude-code-dartonx-pc |
 | T-0032 | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
