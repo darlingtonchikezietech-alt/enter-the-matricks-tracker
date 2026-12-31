@@ -1,8 +1,8 @@
 # Task Board
 
-_Generated 2026-12-31T14:46:23Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-31T15:00:35Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 64/85 done (75%) · todo: 17 · in_progress: 1 · review: 2 · blocked: 1 · done: 64
+**Progress:** 64/85 done (75%) · todo: 17 · in_progress: 0 · review: 3 · blocked: 1 · done: 64
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
@@ -15,22 +15,15 @@ _Generated 2026-12-31T14:46:23Z by `tools/agent.py render`. Do not edit by hand.
 
 ## Active claims
 
-| Task | Agent | Since | Last heartbeat | Stale? |
-|---|---|---|---|---|
-| T-0085 Damage prevented counts interrupted attacks (P-30), and RETRY is proven with a real shot | claude-code-dartonx-pc | 2026-12-31T14:46:23Z | 2026-12-31T14:46:23Z |  |
+_None. Every task is free._
 
-## In Progress (1)
-
-| ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
-|---|---|---|---|---|---|---|---|
-| T-0085 | 2 | M3 | flow | game | Damage prevented counts interrupted attacks (P-30), and RETRY is proven with a real shot | - | claude-code-dartonx-pc |
-
-## Review (2)
+## Review (3)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 | claude-code-dartonx-pc |
 | T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
+| T-0085 | 2 | M3 | flow | game | Damage prevented counts interrupted attacks (P-30), and RETRY is proven with a real shot | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
 

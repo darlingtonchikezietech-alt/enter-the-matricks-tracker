@@ -2,6 +2,10 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-31 15:00Z** · `claude-code-dartonx-pc` · T-0085 · _complete_ · commits: 8578298
+  Damage prevented now includes attacks stopped before they land: lance, bomber pod and boss attacks (P-30). Shots at the failure panel no longer count for accuracy. Scores rise a little for good play.
+  Verified: PC only: 140 of 140 automated tests, with RETRY and MAIN MENU pressed by real cannon shots after a loss. Autopilot Level 1 score 10295 before, 10745 now. Quest package builds (md5 7e2e9d2d3e425d6ab88e8d9dcea4125e), not installed.
+  Remaining: One RETRY on the headset.
 - **2026-12-31 14:46Z** · `claude-code-dartonx-pc` · T-0085 · _claim_
   Claimed T-0085: Damage prevented counts interrupted attacks (P-30), and RETRY is proven with a real shot
 - **2026-12-31 14:44Z** · `owner` · T-0084 · _review_
@@ -100,7 +104,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:41Z** · `owner` · T-0071 · _review_
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-28 11:41Z** · `owner` · T-0070 · _review_
-  Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_191 older entries in `tracking/reports/`._
+_192 older entries in `tracking/reports/`._

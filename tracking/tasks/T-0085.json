@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "flow",
   "repo": "game",
-  "status": "in_progress",
+  "status": "review",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -20,6 +20,19 @@
       "time": "2026-12-31T14:46:23Z",
       "agent": "claude-code-dartonx-pc",
       "event": "claimed"
+    },
+    {
+      "time": "2026-12-31T15:00:35Z",
+      "agent": "claude-code-dartonx-pc",
+      "event": "completed"
     }
-  ]
+  ],
+  "result": {
+    "summary": "Damage prevented now includes attacks stopped before they land: lance, bomber pod and boss attacks (P-30). Shots at the failure panel no longer count for accuracy. Scores rise a little for good play.",
+    "commits": "8578298",
+    "verification": "PC only: 140 of 140 automated tests, with RETRY and MAIN MENU pressed by real cannon shots after a loss. Autopilot Level 1 score 10295 before, 10745 now. Quest package builds (md5 7e2e9d2d3e425d6ab88e8d9dcea4125e), not installed.",
+    "remaining": "One RETRY on the headset.",
+    "next": "",
+    "completed_at": "2026-12-31T15:00:35Z"
+  }
 }
