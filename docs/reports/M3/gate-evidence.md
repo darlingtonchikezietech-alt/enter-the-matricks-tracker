@@ -1,14 +1,16 @@
 # M3 gate evidence (T-0033)
 
-**State on 29 December 2026: not passed yet.** Both missions play from the title to the ending. The newest parts (settings, continue, failure panel) have been checked on a PC only, and the gate asks for a packaged build.
+**State on 31 December 2026: not passed yet.** Both missions play from the title to the ending in the packaged build. Pressing RETRY on the headset has not been seen in a log, and the M2 gate (T-0025) is still open.
 
 | Gate condition | On PC | In the packaged build, on Quest 3 |
 |---|---|---|
-| Campaign completable | **Met** | **Met** by the owner on 29 December 2026 with the T-0029 build: Level 1 in 2:33, Level 2 in 2:15, 91% accuracy in both |
-| Bosses | **Met** | **Met** in the same run |
-| Checkpoints survive closing the game | **Met** (T-0083) | Open |
-| Failure and retry | **Met** (T-0083) | Open: the owner's run had no failure, and the failure panel is new |
-| Ending | **Met** | Open: the owner's run was not checked for it separately |
+| Campaign completable | **Met** | **Met** on 29 December 2026 (T-0029 build), Level 1 in 2:33 and Level 2 in 2:15 |
+| Bosses | **Met** | **Met**, both dates |
+| Checkpoints survive closing the game | **Met** (T-0083) | **Met** on 31 December 2026: CONTINUE went back to the Conductor, and the level was finished from there |
+| Failure and retry | **Met** (T-0083) | Partly: Level 2 was lost on 31 December 2026 at the first checkpoint. The log ends without a retry |
+| Ending | **Met** | **Met** on 31 December 2026: the ending, then the campaign results, then the title |
+
+The session of 31 December was played by the owner on Standard, with the package below. The owner's verdict: "Everything works". The log shows no error, and 72 Hz. Level 1 took 2:35 at 88% accuracy.
 
 ## PC checks, 29 December 2026
 
@@ -24,16 +26,12 @@ These runs say nothing about headset performance, comfort or readability.
 
 ## Quest package
 
-It builds: `ETM-arm64.apk`, md5 `e7332fd7376940c0b6153c4104bcc7c0`. It is not installed yet.
+It builds: `ETM-arm64.apk`, md5 `e7332fd7376940c0b6153c4104bcc7c0`. Installed on the owner's Quest 3 on 29 December 2026.
 
 ## Still needed to pass
 
 1. T-0025 (M2 gate): testers other than the owner, or the owner's decision to go ahead without them.
-2. T-0029 approved, with proposal P-38.
-3. One headset session with the package above:
-   - finish both levels and watch the ending;
-   - lose once, read the panel, and press RETRY;
-   - close the game in the middle of a level, open it again, and press CONTINUE.
+2. One RETRY after losing, on the headset.
 
 ## Worth knowing
 
