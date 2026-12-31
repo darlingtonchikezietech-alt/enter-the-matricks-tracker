@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-31 14:44Z** · `owner` · T-0029 · _review_
+  Approved. Owner approved in chat on 2026-12-31 after playing on Quest 3: "Everything works, approve all four". Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-29 00:59Z** · `claude-code-dartonx-pc` · T-0084 · _complete_ · commits: 90590f9
   docs/reports/M3/gate-evidence.md: what the M3 gate needs, what is met and what is open. The gate is not passed.
   Verified: Figures taken from the PC runs of 29 December 2026
@@ -100,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:41Z** · `owner` · T-0060 · _review_
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-28 11:40Z** · `owner` · T-0049 · _review_
-  Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_186 older entries in `tracking/reports/`._
+_187 older entries in `tracking/reports/`._
