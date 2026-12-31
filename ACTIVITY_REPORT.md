@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-31 14:46Z** · `claude-code-dartonx-pc` · T-0085 · _claim_
+  Claimed T-0085: Damage prevented counts interrupted attacks (P-30), and RETRY is proven with a real shot
 - **2026-12-31 14:44Z** · `owner` · T-0084 · _review_
   Approved. Owner approved in chat on 2026-12-31 after playing on Quest 3: "Everything works, approve all four". Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-31 14:44Z** · `owner` · T-0083 · _review_
@@ -100,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:41Z** · `owner` · T-0070 · _review_
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-28 11:41Z** · `owner` · T-0069 · _review_
-  Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_190 older entries in `tracking/reports/`._
+_191 older entries in `tracking/reports/`._
