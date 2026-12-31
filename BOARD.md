@@ -1,15 +1,15 @@
 # Task Board
 
-_Generated 2026-12-31T14:44:42Z by `tools/agent.py render`. Do not edit by hand._
+_Generated 2026-12-31T14:44:57Z by `tools/agent.py render`. Do not edit by hand._
 
-**Progress:** 63/84 done (75%) · todo: 17 · in_progress: 0 · review: 3 · blocked: 1 · done: 63
+**Progress:** 64/84 done (76%) · todo: 17 · in_progress: 0 · review: 2 · blocked: 1 · done: 64
 
 | Milestone | Done | Total | Progress |
 |---|---:|---:|---|
 | M0 | 6 | 10 | `██████░░░░` |
 | M1 | 15 | 18 | `████████░░` |
 | M2 | 32 | 35 | `█████████░` |
-| M3 | 10 | 13 | `████████░░` |
+| M3 | 11 | 13 | `████████░░` |
 | M4 | 0 | 5 | `░░░░░░░░░░` |
 | M5 | 0 | 3 | `░░░░░░░░░░` |
 
@@ -17,13 +17,12 @@ _Generated 2026-12-31T14:44:42Z by `tools/agent.py render`. Do not edit by hand.
 
 _None. Every task is free._
 
-## Review (3)
+## Review (2)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
 | T-0065 | 1 | M2 | qa | tracker | Headset playtest of the guided missiles on Quest 3 | T-0060, T-0063, T-0064 | claude-code-dartonx-pc |
 | T-0080 | 2 | M3 | art | tracker | Quest visual techniques guide, linked to the art tasks | - | claude-code-dartonx-pc |
-| T-0084 | 2 | M3 | qa | tracker | M3 gate evidence collected so far | - | claude-code-dartonx-pc |
 
 ## Blocked (1)
 
@@ -53,7 +52,7 @@ _None. Every task is free._
 | T-0040 | 1 | M5 | qa | tracker | Release candidate: regression, soak, acceptance criteria evidence | T-0039 |  |
 | T-0041 | 1 | M5 | release | tracker | Store submission package (before Quest 2 cutoff, P-15) | T-0040, T-0003 |  |
 
-## Done (63)
+## Done (64)
 
 | ID | P | Milestone | Area | Repo | Title | Depends on | Owner |
 |---|---|---|---|---|---|---|---|
@@ -119,5 +118,6 @@ _None. Every task is free._
 | T-0083 | 1 | M3 | flow | game | Continue a saved campaign from the title, and a failure screen with Retry and Main menu | - | claude-code-dartonx-pc |
 | T-0031 | 2 | M3 | flow | game | Campaign flow: menus, relocation fade, results, ending | T-0019 | claude-code-dartonx-pc |
 | T-0082 | 2 | M3 | settings | game | Settings menu, and every bible section 11 option working (functional part of T-0037) | - | claude-code-dartonx-pc |
+| T-0084 | 2 | M3 | qa | tracker | M3 gate evidence collected so far | - | claude-code-dartonx-pc |
 | T-0032 | 3 | M3 | audio | game | Placeholder VO (Mara, RIG-6) and subtitles with speaker labels | T-0031 | claude-code-dartonx-pc |
 

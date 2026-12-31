@@ -4,7 +4,7 @@
   "milestone": "M3",
   "area": "qa",
   "repo": "tracker",
-  "status": "review",
+  "status": "done",
   "priority": 2,
   "depends_on": [],
   "paths": [
@@ -25,6 +25,12 @@
       "time": "2026-12-29T00:59:11Z",
       "agent": "claude-code-dartonx-pc",
       "event": "completed"
+    },
+    {
+      "time": "2026-12-31T14:44:57Z",
+      "agent": "owner",
+      "event": "approved",
+      "note": "Owner approved in chat on 2026-12-31 after playing on Quest 3: \"Everything works, approve all four\". Recorded on the owner's behalf by claude-code-dartonx-pc."
     }
   ],
   "result": {

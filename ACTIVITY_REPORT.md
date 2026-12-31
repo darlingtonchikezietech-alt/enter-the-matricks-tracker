@@ -2,6 +2,8 @@
 
 _Brief log of what happened, newest first. Generated from `tracking/reports/`. Add entries with `tools/agent.py log` or `complete`._
 
+- **2026-12-31 14:44Z** · `owner` · T-0084 · _review_
+  Approved. Owner approved in chat on 2026-12-31 after playing on Quest 3: "Everything works, approve all four". Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-31 14:44Z** · `owner` · T-0083 · _review_
   Approved. Owner approved in chat on 2026-12-31 after playing on Quest 3: "Everything works, approve all four". Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-31 14:44Z** · `owner` · T-0082 · _review_
@@ -100,7 +102,5 @@ _Brief log of what happened, newest first. Generated from `tracking/reports/`. A
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 - **2026-12-28 11:41Z** · `owner` · T-0069 · _review_
   Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
-- **2026-12-28 11:41Z** · `owner` · T-0068 · _review_
-  Approved. Owner approved in chat on 28 Dec 2026 ('Approve all eleven'). Recorded on the owner's behalf by claude-code-dartonx-pc.
 
-_189 older entries in `tracking/reports/`._
+_190 older entries in `tracking/reports/`._
